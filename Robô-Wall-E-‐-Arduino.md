@@ -1,6 +1,9 @@
-O projeto foi esquematizado para ser desevolvido pelo grupo de robótica do ensino médio.
+O projeto foi esquematizado para ser desenvolvido pelo grupo de robótica do ensino médio.
 
-Material:
+Material de construção: 
 
-- oi
+- Palitos para Picolé;
+- Arame cozido (fixação);
+- Pistola de cola quente;
+- Bastões de cola quente; 
 
