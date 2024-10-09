@@ -7,3 +7,11 @@ Material de construção:
 - Pistola de cola quente;
 - Bastões de cola quente; 
 
+Material de construção do circuito:
+
+- 01 Mini protoboard;
+- 01 Placa de Arduino Uno;
+- 02 Servos Motores;
+- 02 Motores DC (3v- 6V);
+- 01 Led verde;
+- 01 Sensor Ultrassônico.
