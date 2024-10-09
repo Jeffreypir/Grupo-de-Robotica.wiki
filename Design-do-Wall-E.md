@@ -1,1 +1,1 @@
-![Link da Imagem](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/wall-E.png)
+![Link da Imagem](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Frente.jpep)
