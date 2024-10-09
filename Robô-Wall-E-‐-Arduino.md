@@ -1,1 +1,1 @@
-# Projeto do Robô Wall-E em Arduino
+O projeto foi esquematizado para ser desevolvido pelo grupo de robótica do ensino médio.
