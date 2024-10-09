@@ -1,1 +1,1 @@
-![link da imagem] (https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/WhatsApp%20Image%202024-10-09%20at%2010.58.22.jpeg)
+![link da imagem] (https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Frente.jpep)
