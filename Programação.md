@@ -1,3 +1,5 @@
 ### Programação do Wall E
 
-Vamos testa
+Nessa secção é feita a discrição da programação do projeto.
+
+## Bibliotecas, Macros e Variáveis
