@@ -3,3 +3,6 @@
 * [Bem-vindos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki)
   * [Robô Wall E](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Design-e-Circuitos)
   * [Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Design-e-Circuitos)
+  * [Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o#programa%C3%A7%C3%A3o-do-rob%C3%B4-wall-e)
+    * [Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o#bibliotecas-vari%C3%A1veis-e-macros)
+    * [Estrutura de funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o#estrutura-de-funcionamento)
