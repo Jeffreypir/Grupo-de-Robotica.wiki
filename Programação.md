@@ -8,7 +8,7 @@ Essa secção descreve a programação do robô Wall E
 Primeiramente vejamos a programação relacionada a configuração do robo. Para o projeto foram utilizadas as biblioteas: 
 
 
-```arduino
+```
 
 #include <Arduino.h>
 #include <Servo.h>
