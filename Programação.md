@@ -3,9 +3,9 @@
 
 Essa secção descreve a programação do robô Wall E 
 
-## Bibliotecas, Variavéis e Macros
+## Bibliotecas, Variáveis e Macros
 
-Primeiramente vejamos a programação relacionada a configuração do robo. Para o projeto foram utilizadas as biblioteas: 
+Primeiramente vejamos a programação relacionada a configuração do robô. Para o projeto foram utilizadas as bibliotecas: 
 
 
 ```arduino
@@ -14,7 +14,7 @@ Primeiramente vejamos a programação relacionada a configuração do robo. Para
 #include <Servo.h>
 
 ```
-Nas bibliotecas acima tem-se o básico para programa o Arduino. E na biblioteca Servo tem-se as funções para controle dos servos motores. Os servos motores do projeto foram definidos como se segue: 
+Nas bibliotecas acima tem-se o básico para programa o Arduino. E na biblioteca Servo têm-se as funções para controle dos servos motores. Os servos motores do projeto foram definidos como se segue: 
 
 ```arduino 
 Servo headServo;     // Criacao do objeto cabeca 
@@ -29,7 +29,7 @@ Servo armServoLeft;  // Criacao do objeto braco esquerdo
 #define TIMEHEAD 5000
 
 ```
-Note que utilizamos a diretriva define para definir a porta que vai controla o movimento de rotação da cabeça de nosso robô como sendo a porta de número 9 com um tempo de movimentação de 5 segundos. Para o controle dos braços foi utilizada a seguinte configuração no projeto.
+Note que utilizamos a diretiva define para definir a porta que vai controla o movimento de rotação da cabeça de nosso robô como sendo a porta de número 9 com um tempo de movimentação de 5 segundos. Para o controle dos braços foi utilizada a seguinte configuração no projeto.
 
 ```arduino
 
@@ -56,7 +56,7 @@ Para o controle do ultrassônico foi utilizou-se a seguintes definições:
 ```
 
 - TRIG porta responsável por enviar o sinal; 
-- ECHO porta responsável por receve o sinal.
+- ECHO porta responsável por recebe o sinal.
 
 
 As demais variáveis utilizadas foram definidas da seguinte forma:
@@ -75,7 +75,7 @@ unsigned int rightLeg = 6;
 
 ## Estrutura de funcionamento
 
-A estrutura básica de programação do arduino é dada pelas instruções setup e loop. Sendo a setup utilizada para a configuração e loop utilizada para a repetição de comandos. No projeto tem-se a seguinte configuração:
+A estrutura básica de programação do Arduíno é dada pelas instruções setup e loop. Sendo o setup utilizada para a configuração e loop utilizada para a repetição de comandos. No projeto tem-se a seguinte configuração:
 
 ```arduino
 
@@ -98,7 +98,7 @@ void setup() {
 
 A configuração básica setada para o funcionamento do projeto.
 
-Em loop tem-se as seguintes funções:  
+Em loop têm-se as seguintes funções:  
 
 ```arduino 
 
@@ -143,7 +143,7 @@ Em nosso código temos a função
 motorMovimentation(leftLeg, rightLeg,  500);  
 ```
 
-Recebendo como parâmetros o motor esquerdo,  direito e o tempo para funcionamento do robô. A sua implementação é dada abaixo. 
+Recebendo como parâmetros o motor esquerdo, direito e o tempo para funcionamento do robô. A sua implementação é dada abaixo. 
 
 ```arduino 
 
@@ -187,7 +187,7 @@ Sua implementação completa é dada por:
         }
 ```
 
-Por fim, temos as funções que controlam os braços esquerdo e direito que recebem como entrada  o tempo definido.
+Por fim, temos as funções que controlam os braços esquerdo e direito que recebem como entrada o tempo definido.
 
 
 ```arduino
