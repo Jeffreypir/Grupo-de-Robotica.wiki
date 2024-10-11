@@ -223,6 +223,7 @@ void armMovimentLeft(int time){
 
 
 ```
-# Código Completo para acesso veja
+# Código Completo 
+Acesso link abaixo para o código completo.
 
-[Link](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/programacao.ino)
+[Código completo](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/programacao.ino)
