@@ -1,5 +1,3 @@
-![Link da Imagem](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Frente-Menor.jpeg)
-
 | ![Imagem 1](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Frente-Menor.jpeg) | ![Imagem 2](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Lado-Menor.jpeg) |
 |:------------------------------------:|:------------------------------------:|
 | Wall E Frente                        | Wall E Lado                          |
