@@ -1,6 +1,8 @@
 
 ## Bibliotecas, Macros e Variáveis 
 
+<div align="justify">
+
 Para a programação do animatrônico foi utilizado a biblioteca básica do arduino e a biblioteca para controle de servo motores.
 
 ```arduino
@@ -103,5 +105,7 @@ Basicamente a variável tempo guarda o tempo de sinal de resposta do ultrassôni
 
 ## Código Completo
 Para o código completo do programa acesse o link:
+
+</div>
 
 
