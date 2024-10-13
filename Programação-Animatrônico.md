@@ -102,6 +102,6 @@ void loop() {
 Basicamente a variável tempo guarda o tempo de sinal de resposta do ultrassônico. Depois essa informação é utilizada para o cálculo da distância. Por fim,  quando o programa identifica que a distância de aproximação é menor ou igual a 30 centímetros inicia-se a movimentação dos olhos do anitmatrônio.
 
 ## Código Completo
-                Para o código completo do programa acesse o link:
+Para o código completo do programa acesse o link:
 
 
