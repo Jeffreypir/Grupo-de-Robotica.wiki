@@ -18,7 +18,6 @@ Primeiramente vejamos a programação relacionada a configuração do robô. Par
 Nas bibliotecas acima tem-se o básico para programa o Arduino. E na biblioteca Servo têm-se as funções para controle dos servos motores. Os servos motores do projeto foram definidos como se segue: 
 
 ```C++
-#include <Servo.h>
 
 Servo headServo;     // Criacao do objeto cabeca 
 Servo armServoRigh;  // Cracao  do objeto braco direito 
