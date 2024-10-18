@@ -13,12 +13,12 @@ Por fim, este estudo fundamenta-se na necessidade de integração entre tecnolog
 # Objetivo Geral:
 Desenvolver habilidades na programação e montagem de robôs utilizando Arduino.
 
-# Objetivo Específicos: 
+# Objetivo Específicos: h
 - Desenvolver a consciência ambiental dos estudantes, destacando a importância da sustentabilidade na tecnologia.
-- Incentivar a utilização de práticas sustentáveis na pro-gramação e construção de robôs. 
+- Incentivar a utilização de práticas sustentáveis na programação e construção de robôs. 
 - Fomentar a inovação em soluções de robótica que minimizem o desperdício e promovam a eficiência.
 
 | ![Imagem 1](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Frente-Menor.jpeg) | ![Imagem 2](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Lado-Menor.jpeg) |
 |:-----------------------------------------------------:|:------------------------------------:|
-| Wall E Frente - Elaboração própria                    | Wall E Lado  - Elaboração Própria                        |
+| Wall E Frente - Elaboração própria                    | Wall E Lado - Elaboração própria                        |
  
