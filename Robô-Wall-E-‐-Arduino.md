@@ -36,7 +36,7 @@ A implementação de práticas sustentáveis na programação e robótica trouxe
 
 ## Referências 
 
-E=MC<sup>2sup>
+E=MC<sup>2<\sup>
 
 <sup> 1 sup> Silva L, Carvalho F. Pensando a Robótica na Educação Básica. Rev Investig Divulg Educ Mat. 2019;2:27369. doi:10.34019/2594-4673.2018.v2.27369.
 
