@@ -30,7 +30,7 @@ Os estudantes demonstraram aprimoramento significativo em raciocínio lógico e 
 
 | ![Imagem 1](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Frente-Menor.jpeg) | ![Imagem 2](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Lado-Menor.jpeg) |
 |:-----------------------------------------------------:|:------------------------------------:|
-| Wall E Frente - Elaboração própria                    | Wall E Lado - Elaboração própria                        |
+| Wall E Frente - Elaboração própria                    | Wall E Lado - Elaboração própria     |
  
 
 </div>
