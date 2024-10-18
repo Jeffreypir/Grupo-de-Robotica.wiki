@@ -9,7 +9,7 @@ Essa secção descreve a programação do robô Wall E.
 Primeiramente vejamos a programação relacionada a configuração do robô. Para o projeto foram utilizadas as bibliotecas: 
 
 
-```Arduino
+```C++
 
 #include <Arduino.h>
 #include <Servo.h>
@@ -17,13 +17,13 @@ Primeiramente vejamos a programação relacionada a configuração do robô. Par
 ```
 Nas bibliotecas acima tem-se o básico para programa o Arduino. E na biblioteca Servo têm-se as funções para controle dos servos motores. Os servos motores do projeto foram definidos como se segue: 
 
-```arduino 
+```C++
 Servo headServo;     // Criacao do objeto cabeca 
 Servo armServoRigh;  // Cracao  do objeto braco direito 
 Servo armServoLeft;  // Criacao do objeto braco esquerdo 
 
 ```
-```arduino
+```C++
 
 //Configuracao da cabeca
 #define PORTHEAD 9
@@ -32,7 +32,7 @@ Servo armServoLeft;  // Criacao do objeto braco esquerdo
 ```
 Note que utilizamos a diretiva define para definir a porta que vai controla o movimento de rotação da cabeça de nosso robô como sendo a porta de número 9 com um tempo de movimentação de 5 segundos. Para o controle dos braços foi utilizada a seguinte configuração no projeto.
 
-```arduino
+```C++
 
 //Configuracao dos bracos  
 #define PORTARMRIGHT 10
@@ -48,7 +48,7 @@ Note que utilizamos a diretiva define para definir a porta que vai controla o mo
 
 Para o controle do ultrassônico foi utilizou-se a seguintes definições:
 
-```arduino
+```C++
 
 // Configuracao ultrassonico,  os olhos do robô
 #define TRIG  12 
@@ -62,7 +62,7 @@ Para o controle do ultrassônico foi utilizou-se a seguintes definições:
 
 As demais variáveis utilizadas foram definidas da seguinte forma:
 
-```arduino
+```C++
 
 // Calculo da distancia do ultrassonico 
 unsigned long int tempo;
@@ -78,7 +78,7 @@ unsigned int rightLeg = 6;
 
 A estrutura básica de programação do Arduíno é dada pelas instruções setup e loop. Sendo o setup utilizada para a configuração e loop utilizada para a repetição de comandos. No projeto tem-se a seguinte configuração:
 
-```arduino
+```C++
 
 void setup() {
     headServo.attach(PORTHEAD);         // Diz que o objeto servo está ligado a PORTHEAD 
@@ -101,7 +101,7 @@ A configuração básica setada para o funcionamento do projeto.
 
 Em loop têm-se as seguintes funções:  
 
-```arduino 
+```C++
 
 void loop() {
 
@@ -125,7 +125,7 @@ void loop() {
 
 Foi inserido um controle baseado na distância que o robô recebe pela análise do ultrassônico.
 
-```arduino
+```C++
 
 digitalWrite(TRIG, HIGH);             // Definindo TRIG como ligada 
 delay(10);                            // Espera de 10 millisegundos
@@ -140,13 +140,13 @@ if (distancia <= 30){                            // Controle  baseado na distanc
 ```
 Em nosso código temos a função 
 
-```arduino
+```C++
 motorMovimentation(leftLeg, rightLeg,  500);  
 ```
 
 Recebendo como parâmetros o motor esquerdo, direito e o tempo para funcionamento do robô. A sua implementação é dada abaixo. 
 
-```arduino 
+```C++
 
 void motorMovimentation(int motor1,  int motor2, int time){
     digitalWrite(motor1, HIGH);
@@ -164,7 +164,7 @@ void motorMovimentation(int motor1,  int motor2, int time){
 
 Na movimentação da cabeça utiliza-se basicamente a programação de um servo motor recebendo como entrada o tempo de espera definido.
 
-```arduino
+```C++
 
         headMoviment(TIMEHEAD);                      // Movimentacao da cabeca 
 
@@ -173,7 +173,7 @@ Na movimentação da cabeça utiliza-se basicamente a programação de um servo 
 Sua implementação completa é dada por:
 
 
-```arduino
+```C++
         void headMoviment(int time){
             headServo.write(110); // Comando para mandar o servo para posição 110
             delay(time);          // Espera de time ms
@@ -191,7 +191,7 @@ Sua implementação completa é dada por:
 Por fim, temos as funções que controlam os braços esquerdo e direito que recebem como entrada o tempo definido.
 
 
-```arduino
+```C++
 
     armMovimentRight(TIMEARM);                   // Movimentacao do braco direito
     armMovimentLeft(TIMEARM);                    // Movimentacao do braco esquerdo
@@ -200,7 +200,7 @@ Por fim, temos as funções que controlam os braços esquerdo e direito que rece
 
 Essas funções são implementadas de forma completa por: 
 
-```arduino
+```C++
 
 void armMovimentRight(int time){
     armServoRigh.write(40); // Comando para mandar o servo para posição 0
