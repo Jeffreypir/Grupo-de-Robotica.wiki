@@ -10,10 +10,10 @@ O aspecto computacional também foi amplamente desenvolvido, com a programação
 Por fim, este estudo fundamenta-se na necessidade de integração entre tecnologia e meio ambiente, reconhecendo a robótica como uma área de grande relevância por permitir a interdisciplinaridade entre diversas áreas do conhecimento na formulação e construção de soluções inovadoras.
 
 ## Objetivos 
-# Objetivo Geral:
+### Objetivo Geral:
 Desenvolver habilidades na programação e montagem de robôs utilizando Arduino.
 
-# Objetivo Específicos: h
+### Objetivo Específicos: 
 - Desenvolver a consciência ambiental dos estudantes, destacando a importância da sustentabilidade na tecnologia.
 - Incentivar a utilização de práticas sustentáveis na programação e construção de robôs. 
 - Fomentar a inovação em soluções de robótica que minimizem o desperdício e promovam a eficiência.
