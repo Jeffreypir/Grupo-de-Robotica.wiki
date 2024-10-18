@@ -1,5 +1,7 @@
 O projeto foi esquematizado para ser desenvolvido pelo grupo de robótica do ensino médio.
 
+<div align="justify">
+
 ## Introdução
 
 O avanço tecnológico tem transformado a sociedade de maneiras profundas e diversas, evidenciando a crescente demanda por profissionais qualificados nas áreas de programação e robótica¹. Este estudo explora o conceito de robótica sustentável utilizando a plataforma Arduino³, destacando a importância de soluções tecnológicas ecológicas e eficientes. O objetivo principal é integrar práticas sustentáveis ao desenvolvimento de sistemas de programação e robótica, de modo a gerar um impacto positivo no meio ambiente e preparar os estudantes do Ensino Médio para um futuro mais sustentável.
@@ -22,3 +24,4 @@ Desenvolver habilidades na programação e montagem de robôs utilizando Arduino
 |:-----------------------------------------------------:|:------------------------------------:|
 | Wall E Frente - Elaboração própria                    | Wall E Lado - Elaboração própria                        |
  
+</div>
