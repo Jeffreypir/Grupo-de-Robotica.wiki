@@ -36,7 +36,7 @@ A implementação de práticas sustentáveis na programação e robótica trouxe
 
 ## Referências 
 
-<sup>1sup>Silva L, Carvalho F. Pensando a Robótica na Educação Básica. Rev Investig Divulg Educ Mat. 2019;2:27369. doi:10.34019/2594-4673.2018.v2.27369.
+<sup> 1 sup> Silva L, Carvalho F. Pensando a Robótica na Educação Básica. Rev Investig Divulg Educ Mat. 2019;2:27369. doi:10.34019/2594-4673.2018.v2.27369.
 
 2Camargo F, Daros T. A sala de aula digital: estratégias pedagógicas para fomentar o aprendizado ativo, on-line e híbrido. Porto Alegre: Penso; 2021.
 
