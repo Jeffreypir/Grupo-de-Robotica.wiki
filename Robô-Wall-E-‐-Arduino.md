@@ -32,5 +32,16 @@ Os estudantes demonstraram aprimoramento significativo em raciocínio lógico e 
 |:-----------------------------------------------------:|:------------------------------------:|
 | Wall E Frente - Elaboração própria                    | Wall E Lado - Elaboração própria     |
  
+A implementação de práticas sustentáveis na programação e robótica trouxe benefícios substanciais para os estudantes, ampliando suas habilidades técnicas e promovendo a conscientização ambiental. O trabalho em equipe e os debates sobre soluções ecológicas contribuíram para o desenvolvimento de habilidades práticas e uma compreensão mais profunda da importância da sustentabilidade na tecnologia.
+
+## Referências 
+
+1Silva L, Carvalho F. Pensando a Robótica na Educação Básica. Rev Investig Divulg Educ Mat. 2019;2:27369. doi:10.34019/2594-4673.2018.v2.27369.
+2Camargo F, Daros T. A sala de aula digital: estratégias pedagógicas para fomentar o aprendizado ativo, on-line e híbrido. Porto Alegre: Penso; 2021.
+3Neto A, Oliveira Y. Eletrônica Analógica e Digital Aplicada à IOT: aprenda de maneira descomplicada. Rio de Janeiro: Alta Books; 2019.
+4Deitel P, Deitel H. C: como programar. 6ª ed. São Paulo: Pear-son; 2011. 818 p. ISBN: 9788576059349.
+McRoberts M. Arduino. São Paulo: Novatec Editora; 2011.
+
+
 
 </div>
