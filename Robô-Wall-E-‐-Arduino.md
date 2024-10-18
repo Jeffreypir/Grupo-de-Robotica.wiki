@@ -36,9 +36,12 @@ A implementação de práticas sustentáveis na programação e robótica trouxe
 
 ## Referências 
 
-1Silva L, Carvalho F. Pensando a Robótica na Educação Básica. Rev Investig Divulg Educ Mat. 2019;2:27369. doi:10.34019/2594-4673.2018.v2.27369.
+<sup>1<sup>Silva L, Carvalho F. Pensando a Robótica na Educação Básica. Rev Investig Divulg Educ Mat. 2019;2:27369. doi:10.34019/2594-4673.2018.v2.27369.
+
 2Camargo F, Daros T. A sala de aula digital: estratégias pedagógicas para fomentar o aprendizado ativo, on-line e híbrido. Porto Alegre: Penso; 2021.
+
 3Neto A, Oliveira Y. Eletrônica Analógica e Digital Aplicada à IOT: aprenda de maneira descomplicada. Rio de Janeiro: Alta Books; 2019.
+
 4Deitel P, Deitel H. C: como programar. 6ª ed. São Paulo: Pear-son; 2011. 818 p. ISBN: 9788576059349.
 McRoberts M. Arduino. São Paulo: Novatec Editora; 2011.
 
