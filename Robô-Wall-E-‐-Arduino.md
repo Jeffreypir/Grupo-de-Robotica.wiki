@@ -20,6 +20,12 @@ Desenvolver habilidades na programação e montagem de robôs utilizando Arduino
 - Incentivar a utilização de práticas sustentáveis na programação e construção de robôs. 
 - Fomentar a inovação em soluções de robótica que minimizem o desperdício e promovam a eficiência.
 
+## Metodologia 
+
+O projeto foi realizado na EREFEM Monsenhor José Kehrle, na disciplina de Robótica IV, com um foco específico em práticas sustentáveis. Os estudantes foram divididos em grupos e enfrentaram desafios que envolviam a criação de robôs com Arduino, utilizando componentes recicláveis e técnicas que visam a eficiência energética. A abordagem envolveu a modelagem matemática e a programação de robôs, enfatizando o uso de tecnologias e práticas que reduzam o impacto ambiental.
+
+## Evidências
+
 | ![Imagem 1](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Frente-Menor.jpeg) | ![Imagem 2](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Wall-Lado-Menor.jpeg) |
 |:-----------------------------------------------------:|:------------------------------------:|
 | Wall E Frente - Elaboração própria                    | Wall E Lado - Elaboração própria                        |
