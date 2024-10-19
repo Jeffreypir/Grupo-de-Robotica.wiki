@@ -23,7 +23,7 @@ Primeiramente, a movimentação dos braços foi utilizado servos motores. O serv
 
 [![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/aCytXrIxA7l-exemple-of-serve)
 
-Clique [aqui](https://www.tinkercad.com/things/aCytXrIxA7l-exemple-of-serve) para ver a simulação no Tinkercad.
+Clique [aqui](https://www.tinkercad.com/things/aCytXrIxA7l-exemple-of-serve) para ver a simulação do servo moto no Tinkercad.
 
 
 
