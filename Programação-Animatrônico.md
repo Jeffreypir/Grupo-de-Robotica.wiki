@@ -1,20 +1,19 @@
-
 ## Bibliotecas, Macros e Variáveis 
 
 <div align="justify">
 
-Para a programação do animatrônico foi utilizado a biblioteca básica do arduino e a biblioteca para controle de servo motores.
+Para a programação do animatrônico foi utilizado a biblioteca básica do cpp e a biblioteca para controle de servo motores.
 
-```arduino
+```cpp
 // Library of project 
-#include <Arduino.h>
+#include <cpp.h>
 #include <Servo.h> 
 
 ```
 
 Na movimentação dos olhos do animatrônico foi utilizada a biblioteca Servo criando os objetos olho esquerdo e direito e definindo as portas utilizadas:
 
-```arduino
+```cpp
 // Declaration of Eyes of animatronic
 Servo lefthEye;
 Servo righEye;
@@ -27,7 +26,7 @@ Servo righEye;
 
 Para da uma perspectiva de animação foi utilizado um ultrassônico para detectar aproximação. As portas utlizadas para o envio e recebimento de dados foram:
 
-```arduino 
+```cpp 
 
 // Configuration of Eyes
 #define TRIG  12
@@ -37,7 +36,7 @@ Para da uma perspectiva de animação foi utilizado um ultrassônico para detect
 
 Para finalizara essa etapa tem-se as variáveis utilizadas para guarda o tempo e a distância no cálculo de aproximação do ultrassônico.
 
-```arduino
+```cpp
 // calculate of distance ultrassonic
 unsigned long int tempo;
 unsigned long int distancia;
@@ -47,7 +46,7 @@ unsigned long int distancia;
 
 Para o funcionamento do projeto utiliza-se a funções setup para configuração inicial do programa e loop para a repeticão de instruções. No program do animatrônico foi utilizado o seguinte setup:  
 
-```arduino
+```cpp
 
 void setup() {
     lefthEye.attach(LEFTHEYE);  // Definition of port of Lefth Eye 
@@ -62,7 +61,7 @@ void setup() {
 
 Iniciamos ativando as portas de nossos servos motores:
 
-```arduino
+```cpp
 lefthEye.attach(LEFTHEYE);  // Definition of port of Lefth Eye 
 righEye.attach(RIGHEYE);    // Definition of port of Right Eye
 
@@ -78,7 +77,7 @@ pinMode(TRIG, OUTPUT);     // Output of Ultrassonic
 
 Em loop colocamos a lógica de nosso programa: 
 
-```arduino
+```cpp
 void loop() {
 
     digitalWrite(TRIG, HIGH); // Port Trig in HIGH
@@ -101,7 +100,7 @@ void loop() {
  }
 ```
 
-Basicamente a variável tempo guarda o tempo de sinal de resposta do ultrassônico. Depois essa informação é utilizada para o cálculo da distância. Por fim,  quando o programa identifica que a distância de aproximação é menor ou igual a 30 centímetros inicia-se a movimentação dos olhos do anitmatrônio.
+Basicamente a variável tempo guarda o tempo de sinal de resposta do ultrassônico. Depois essa informação é utilizada para o cálculo da distância. Por fim, quando o programa identifica que a distância de aproximação é menor ou igual a 30 centímetros, inicia-se a movimentação dos olhos do animatrônico.
 
 ## Código Completo
 Para o código completo do programa acesse o link:
@@ -109,5 +108,3 @@ Para o código completo do programa acesse o link:
 [Código Completo](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Animatronico.ino)
 
 </div>
-
-
