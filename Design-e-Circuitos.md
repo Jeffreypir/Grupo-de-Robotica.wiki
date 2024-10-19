@@ -16,6 +16,9 @@ Material de construção do circuito:
 - 01 Sensor Ultrassônico.
 
 
+## Circuito 
+
+Primeiramente, a movimentação dos braços foi utilizado servos motores. O servo motor possui três entradas: aterramento, voltagem e porta de controle. É pela porta de controle que a programação irá controlar o servo motor. Veja o exemplo do funcionamento do servo motor com porta de controle número 8. 
 
 [Link do circuito](https://www.tinkercad.com/things/aCytXrIxA7l-exemple-of-serve-)
 
