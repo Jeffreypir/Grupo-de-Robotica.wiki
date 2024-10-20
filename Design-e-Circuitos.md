@@ -38,4 +38,4 @@ Para que o robô reajar ou tem determinada ação foi utilizado um ultrassônico
 
 [![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia)
 
-Clique [aqui](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia) para ver a simulação do servo moto no Tinkercad.
+Clique [aqui](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia) para ver a simulação do ultrassônico e do servo moto no Tinkercad.
