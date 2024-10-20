@@ -13,9 +13,10 @@ Material de construção do circuito:
 - 01 x Protoboard;
 - 01 x Placa de Arduino Uno;
 - 04 x Servos Motores;
-- 01 x Sensor Ultrassônico.
+- 01 x Sensor Ultrassônico;
+- Resistores;
+- Jumpers.
 
-</div>
 
 ## Circuito 
 ### Servo Motor
@@ -40,3 +41,5 @@ Para que o robô reajar ou tenha determinada ação foi utilizado um ultrassôni
 [![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia)
 
 Clique [aqui](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia) para ver a simulação do ultrassônico e do servo moto no Tinkercad.
+
+</div>
