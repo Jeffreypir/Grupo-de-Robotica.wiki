@@ -49,3 +49,5 @@ O próximo passo foi adicionar a locomoção do robô. Para o controle da movime
 [![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/lXoucspH4Vk-exemple-of-motor-dc-arduino)
 
 Clique [aqui](https://www.tinkercad.com/things/lXoucspH4Vk-exemple-of-motor-dc-arduino) para ver a simulação do ultrassônico e do servo moto no Tinkercad.
+
+Contudo, o robô precisa ter um controle de parada, não sendo viável que esse fique em sua movimentação por tempo indeterminado. Desta forma, foi necessário adicionar um transistor para que a porta do Arduíno controlasse a corrente do motor. O transistor é basicamente: porta de controle, aterramento com a placa e aterramento como o motor DC. Na porta do transistor foi adicionado um tempo com o delay() configurado de acordo com os testes feitos para a melhor  movimentação.
