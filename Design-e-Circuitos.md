@@ -29,7 +29,9 @@ Primeiramente, a movimentação dos braços foi utilizado servos motores. O serv
 Clique [aqui](https://www.tinkercad.com/things/aCytXrIxA7l-exemple-of-serve) para ver a simulação do servo moto no Tinkercad.
 
 
-## Ultrassônico e Servo Motor
+### Ultrassônico e Servo Motor
+
+Para que o robô reajar ou tem determinada ação foi utilizado um ultrassônico para detectar quando algo se aproxima. Abaixo tem-se o exemplo do seu funcionamento em conjunto com o servo motor. O moto é adicionado quando $distancia \leq 30$
 
 ![Tinkercad Simulation Screenshot](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/UltrassonicoServo.gif)
 
