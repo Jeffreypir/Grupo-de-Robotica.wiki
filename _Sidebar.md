@@ -7,7 +7,7 @@
     * [Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o#bibliotecas-vari%C3%A1veis-e-macros)
     * [Estrutura de funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o#estrutura-de-funcionamento)
 * [Animatrônico](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Animatr%C3%B4nio)
-  * [Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Animatr%C3%B4nio)
+  * [Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Design-e-Circuitos-Animatronico)
   * [Programação Animatrônico](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico)
     * [Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico#bibliotecas-macros-e-vari%C3%A1veis)
     * [Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico#estrutura-de-funcionamento)
