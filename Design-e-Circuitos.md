@@ -8,12 +8,12 @@ Material de construção:
 
 Material de construção do circuito:
 
-- 01 Mini protoboard;
-- 01 Placa de Arduino Uno;
-- 02 Servos Motores;
-- 02 Motores DC (3v- 6V);
-- 01 Led verde;
-- 01 Sensor Ultrassônico.
+- 01 x Mini protoboard;
+- 01 x Placa de Arduino Uno;
+- 02 x Servos Motores;
+- 02 x Motores DC (3v- 6V);
+- 01 x Led verde;
+- 01 x Sensor Ultrassônico.
 
 
 ## Circuito 
@@ -29,4 +29,11 @@ Primeiramente, a movimentação dos braços foi utilizado servos motores. O serv
 Clique [aqui](https://www.tinkercad.com/things/aCytXrIxA7l-exemple-of-serve) para ver a simulação do servo moto no Tinkercad.
 
 
+## Ultrassônico e Servo Motor
 
+![Tinkercad Simulation Screenshot](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/UltrassonicoServo.gif)
+
+
+[![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia)
+
+Clique [aqui](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia) para ver a simulação do servo moto no Tinkercad.
