@@ -31,7 +31,7 @@ Clique [aqui](https://www.tinkercad.com/things/aCytXrIxA7l-exemple-of-serve) par
 
 ### Ultrassônico e Servo Motor
 
-Para que o robô reajar ou tem determinada ação foi utilizado um ultrassônico para detectar quando algo se aproxima. Abaixo tem-se o exemplo do seu funcionamento em conjunto com o servo motor. O motor é adicionado quando $distancia \leq 30$. 
+Para que o robô reajar ou tenha determinada ação foi utilizado um ultrassônico para detectar quando algo se aproxima. Abaixo tem-se o exemplo do seu funcionamento em conjunto com o servo motor. O motor é adicionado quando $distancia \leq 30$. 
 
 ![Tinkercad Simulation Screenshot](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/UltrassonicoServo.gif)
 
@@ -39,3 +39,5 @@ Para que o robô reajar ou tem determinada ação foi utilizado um ultrassônico
 [![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia)
 
 Clique [aqui](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia) para ver a simulação do ultrassônico e do servo moto no Tinkercad.
+
+O próximo passo foi adicionar a locomoção do robô. Para o controle da movimentação da frente do robô foi utilizado motores DC (3V - 6V). 
