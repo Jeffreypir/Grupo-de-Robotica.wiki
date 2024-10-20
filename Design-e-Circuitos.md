@@ -1,4 +1,7 @@
 ## Material 
+
+<div align="justify">
+
 Material de construção: 
 
 - Palitos para Picolé;
@@ -70,3 +73,5 @@ Por fim, tem-se o circuito completo com todos os componentes.
 [![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/45lV4ljDdVk-servo-motor-e-dc-com-controle-de-distancia-)
 
 Clique [aqui](https://www.tinkercad.com/things/45lV4ljDdVk-servo-motor-e-dc-com-controle-de-distancia-) para ver a simulação do circuito completo.
+
+</div>
