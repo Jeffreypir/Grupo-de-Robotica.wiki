@@ -52,7 +52,7 @@ Clique [aqui](https://www.tinkercad.com/things/lXoucspH4Vk-exemple-of-motor-dc-a
 
 ### Motor DC com controle de movimentação por meio de transistor
 
-O robô precisa ter um controle de parada, não sendo viável que esse fique em sua movimentação por tempo indeterminado. Desta forma, foi necessário adicionar um transistor para que a porta do Arduíno controlasse a corrente do motor. O transistor é basicamente: porta de controle, aterramento com a placa e aterramento como o motor DC. Na porta do transistor foi adicionado um tempo com o delay() configurado conforme os testes feitos para a melhor movimentação.
+O robô precisa ter um controle de parada, não sendo viável que esse fique em sua movimentação por tempo indeterminado. Desta forma, foi necessário adicionar um transistor para que a porta do Arduíno controlasse a corrente do motor. O transistor é basicamente: porta de controle, aterramento com a placa e aterramento como o motor DC. Na porta do transistor foi adicionado um tempo com o delay() configurado conforme os testes feitos para a melhor movimentação. Além disso foi colocado um resistor na conexão da porta para evitar que a porta seja sobrecarregada.
 
 ![Tinkercad Simulation Screenshot](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/exemploDcMov.gif)
 
@@ -62,7 +62,7 @@ O robô precisa ter um controle de parada, não sendo viável que esse fique em 
 Clique [aqui](https://www.tinkercad.com/things/0rilwqEw5sn-exemple-of-motor-dc-arduino-com-transistor) para ver a simulação do motor DC com o controle de movimentação.
 
 ### Circuito completo
-Por fim, tem-se o circuito completo com todo os componentes.
+Por fim, tem-se o circuito completo com todos os componentes.
 
 ![Tinkercad Simulation Screenshot](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/ExempleDCServoCompleto.gif)
 
