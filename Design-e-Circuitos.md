@@ -40,4 +40,12 @@ Para que o robô reajar ou tenha determinada ação foi utilizado um ultrassôni
 
 Clique [aqui](https://www.tinkercad.com/things/fpTx5FYaJKn-servo-motor-com-controle-de-distancia) para ver a simulação do ultrassônico e do servo moto no Tinkercad.
 
-O próximo passo foi adicionar a locomoção do robô. Para o controle da movimentação da frente do robô foi utilizado motores DC (3V - 6V). 
+### Motor DC 
+O próximo passo foi adicionar a locomoção do robô. Para o controle da movimentação da frente do robô foi utilizado motores DC (3V - 6V).
+ 
+![Tinkercad Simulation Screenshot](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/exemploDc.gif)
+
+
+[![Tinkercad Simulation](https://img.shields.io/badge/Tinkercad-Simulation-blue)](https://www.tinkercad.com/things/lXoucspH4Vk-exemple-of-motor-dc-arduino)
+
+Clique [aqui](https://www.tinkercad.com/things/lXoucspH4Vk-exemple-of-motor-dc-arduino) para ver a simulação do ultrassônico e do servo moto no Tinkercad.
