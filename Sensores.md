@@ -31,7 +31,7 @@ graph LR
   A -->|Sinal| B
 ```
 
-## 🎯 Princípio de Funcionamento do HC-SR04
+## 🎯 Princípio de Funcionamento do Ultrassônico 
 
 O sensor HC-SR04 opera baseado no princípio de **ecolocalização**, similar ao usado por morcegos e sonares marinhos. Vamos decompor cada etapa:
 
