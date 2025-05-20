@@ -91,3 +91,20 @@ Dica: Use superfícies planas como alvo
    - Outros sensores ultrassônicos próximos
    - Ruídos mecânicos na mesma frequência
 
+4. **Diagrama**
+```mermaid
+sequenceDiagram
+    participant Arduino
+    participant HC-SR04
+    participant Ambiente
+    
+    Arduino->>HC-SR04: TRIG (Pulso de 10µs)
+    HC-SR04->>Ambiente: Emite 8 ciclos @40kHz
+    loop Until Timeout
+        Ambiente-->>HC-SR04: Eco detectado?
+        HC-SR04-->>HC-SR04: Filtro de ruído
+    end
+    HC-SR04->>Arduino: ECHO (Pulso de 150µs-25ms)
+    Note right of Arduino: pulseIn() mede a duração
+```
+
