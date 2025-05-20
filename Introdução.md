@@ -1,5 +1,3 @@
-### **Introdução ao Arduino: Principais Pontos**  
-
 O **Arduino** é uma plataforma de prototipagem eletrônica de código aberto, baseada em hardware e software fáceis de usar. Ele é ideal para iniciantes em eletrônica e programação, além de ser amplamente utilizado em projetos de automação, robótica e IoT.  
 
 #### **1. O que é o Arduino?**  
