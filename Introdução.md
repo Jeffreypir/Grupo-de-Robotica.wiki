@@ -32,15 +32,9 @@ O **Arduino** é uma plataforma de prototipagem eletrônica de código aberto, b
     delay(1000);            // Espera 1 segundo
   }
   ```  
-- **Bibliotecas**: Facilitam o uso de sensores e módulos (ex: `Servo.h`, `DHT.h`).  
+- **Bibliotecas**: Facilitam o uso de sensores e módulos (ex: `Servo.h`, `DHT.h`).   
 
-#### **5. Aplicações Comuns**  
-- Controle de LEDs e motores.  
-- Leitura de sensores (temperatura, umidade, movimento).  
-- Automação residencial e robótica.  
-- Projetos de IoT (com Wi-Fi/Bluetooth).  
-
-#### **6. Vantagens do Arduino**  
+#### **5. Vantagens do Arduino**  
 - **Fácil aprendizado**: Comunidade ativa e muitos tutoriais.  
 - **Baixo custo**: Placas acessíveis e componentes baratos.  
 - **Modular**: Expansível com shields (módulos extras).  
