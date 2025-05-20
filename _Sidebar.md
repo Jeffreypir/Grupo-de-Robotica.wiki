@@ -1,7 +1,7 @@
 ## Navegação 
 
 * [Bem-vindos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki)
-* [Introdução] (https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Introdu%C3%A7%C3%A3o)
+* [Introdução](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Introdu%C3%A7%C3%A3o)
 * [Robô Wall E](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Rob%C3%B4-Wall-E-%E2%80%90-Arduino)
   * [Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Design-e-Circuitos)
   * [Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o#programa%C3%A7%C3%A3o-do-rob%C3%B4-wall-e)
