@@ -125,7 +125,7 @@ void loop() {
    ```
 
 2. **Compensação de Temperatura**:
-   ```arduino
+   ```cpp
    #include <OneWire.h>
    #include <DallasTemperature.h>
    
