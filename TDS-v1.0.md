@@ -1,4 +1,4 @@
-# Documentação Completa do Sensor TDS Meter V1.0
+# Sensor TDS Meter V1.0
 
 ## 1. Introdução
 O sensor TDS Meter V1.0 é um dispositivo utilizado para medir a concentração de sólidos dissolvidos totais (TDS - Total Dissolved Solids) em líquidos, principalmente em água. É amplamente utilizado em aplicações de monitoramento de qualidade da água, hidroponia, aquários e sistemas de filtragem.
