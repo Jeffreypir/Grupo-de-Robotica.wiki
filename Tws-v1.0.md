@@ -108,12 +108,12 @@ AOUT ───┤ 3          4 ├─── DOUT  (Saída digital TTL)
 2. **Solução Padrão (100 NTU)**:  
    - Ajustar para saída **0.5V**.  
 
----
+
 
 ### **6. PROGRAMAÇÃO BÁSICA (ARDUINO)**  
 
 #### **6.1 Leitura Analógica**  
-```arduino
+```cpp
 void setup() {
   Serial.begin(9600);
 }
@@ -132,7 +132,7 @@ void loop() {
 ```
 
 #### **6.2 Comunicação UART**  
-```arduino
+```cpp
 #include <SoftwareSerial.h>
 SoftwareSerial TWS(10, 11);  // RX, TX
 
@@ -157,7 +157,6 @@ void loop() {
 }
 ```
 
----
 
 ### **7. TABELAS DE REFERÊNCIA**  
 
@@ -170,7 +169,7 @@ void loop() {
 | 50-100| Poluída                 | Tratamento necessário    |  
 | >100  | Altamente poluída       | Evitar contato           |  
 
----
+
 
 ### **8. MANUTENÇÃO E SOLUÇÃO DE PROBLEMAS**  
 
@@ -188,7 +187,7 @@ void loop() {
 | Valores instáveis     | Bolhas de ar          | Aguardar estabilização |  
 | Corrosão              | Água salgada          | Vedação com resina     |  
 
----
+
 
 ### **9. CONCLUSÃO**  
 O **TWS V1.0** é uma ferramenta essencial para quem precisa de medições precisas de turbidez em tempo real. Com sua fácil integração a microcontroladores e robustez para ambientes desafiadores, ele é ideal para projetos de **monitoramento ambiental, tratamento de água e aquicultura**.  
