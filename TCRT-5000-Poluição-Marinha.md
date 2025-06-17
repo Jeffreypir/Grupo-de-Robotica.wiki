@@ -118,11 +118,14 @@ void loop() {
 ---
 
 ## **🌍 Aplicações em Monitoramento Marinho**  
-1. **Boias de Monitoramento**  
+
+1. **Monitoramento de amostra**  
+   - Sistema para análise de dados sobre água.  
+2. **Boias de Monitoramento**  
    - Integração com LoRa/Wi-Fi para envio remoto de dados.  
-2. **Drones Aquáticos**  
+3. **Drones Aquáticos**  
    - Mapeamento de áreas contaminadas.  
-3. **Sistemas de Alerta Precoce**  
+4. **Sistemas de Alerta Precoce**  
    - Detecção de vazamentos de óleo em portos.  
 
 ---
