@@ -1,4 +1,4 @@
-# **Documentação do Sensor TCRT5000 para Detecção de Poluição Marinha**  
+# **Sensor TCRT5000 para Detecção de Poluição Marinha**  
 
 ---
 ## **🌊 Introdução**  
