@@ -7,6 +7,7 @@
     * [TCRT 5000](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/introducaoTCRT5000)
       * [TCRT 5000 Poluição Marinha](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/TCRT-5000-Polui%C3%A7%C3%A3o-Marinha) 
     * [TWS V1.0](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Tws-v1.0)
+      * [TDS Poluição Marinha](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Tds-Polui%C3%A7%C3%A3o-Marinha)
 * [Robô Wall E](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Rob%C3%B4-Wall-E-%E2%80%90-Arduino)
   * [Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Design-e-Circuitos)
   * [Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o#programa%C3%A7%C3%A3o-do-rob%C3%B4-wall-e)
