@@ -1,7 +1,5 @@
 **SENSOR DE TURBIDEZ TWS V1.0**
 
----
-
 ### **1. INTRODUÇÃO AO SENSOR TWS V1.0**
 
 #### **O Que é o TWS V1.0?**
@@ -17,8 +15,6 @@ O **Turbidity Water Sensor (TWS) V1.0** é um dispositivo eletrônico projetado 
 ✔ **Versatilidade**: Funciona em água doce e salgada (com proteção adequada).  
 ✔ **Saídas múltiplas**: Oferece saída analógica (0-4.5V) e comunicação serial (UART).  
 ✔ **Robusto**: Carcaça em ABS resistente à corrosão.  
-
----
 
 ### **2. COMO FUNCIONA O SENSOR?**  
 *(Princípio Nefelométrico)*  
@@ -39,7 +35,6 @@ O TWS V1.0 utiliza um **método óptico** para detectar partículas na água:
    - \( I_{90} \): Intensidade da luz a 90°  
    - \( I_{180} \): Intensidade da luz a 180°  
 
----
 
 ### **3. DIAGRAMAS E ESQUEMAS**  
 
@@ -62,7 +57,7 @@ AOUT ───┤ 3          4 ├─── DOUT  (Saída digital TTL)
         └───────────────┘
 ```
 
----
+
 
 ### **4. APLICAÇÕES PRÁTICAS**  
 
@@ -88,7 +83,7 @@ AOUT ───┤ 3          4 ├─── DOUT  (Saída digital TTL)
   SE turbidez > 80 NTU → Para alimentação automática
   ```
 
----
+
 
 ### **5. PASSO A PASSO DE USO**  
 
