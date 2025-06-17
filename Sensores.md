@@ -1,7 +1,7 @@
 ## 🔍 O que são Sensores Arduino?
 Dispositivos que convertem grandezas físicas (temperatura, luz, movimento) em sinais elétricos que o Arduino pode interpretar.
 
-```arduino
+```cpp
 // Exemplo mínimo de leitura analógica
 void setup() {
   Serial.begin(9600);
