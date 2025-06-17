@@ -27,7 +27,7 @@ O sensor TCRT5000 pode ser adaptado para medição indireta de turbidez em água
 
 ## 📐 Circuito para Turbidimetria
 
-```arduino
+```cpp
 const int turbidityPin = A0;
 float ntuValue = 0;
 float cleanWaterValue = 400; // Calibrar com água destilada
