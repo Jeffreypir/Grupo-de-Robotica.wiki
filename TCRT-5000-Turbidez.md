@@ -59,7 +59,7 @@ void loop() {
    - Solução de formazina (4000 NTU) para calibração
 
 2. **Curva de Calibração**:
-   ```arduino
+   ```cpp
    void calibrateTurbidity() {
      float knownNTUs[] = {0, 10, 50, 100, 200, 400};
      float sensorReadings[6];
