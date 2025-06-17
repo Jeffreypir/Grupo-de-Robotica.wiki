@@ -28,12 +28,11 @@ O TWS V1.0 utiliza um **método óptico** para detectar partículas na água:
    - **Fotodetector a 180°**: Mede a luz transmitida (para compensar variações).  
 4. **Processamento**: Um microcontrolador calcula a turbidez usando a fórmula:  
 
-   \[
-   \text{NTU} = K \times \frac{I_{90} - I_{180}}{I_{180}}
-   \]
-   - \( K \): Fator de calibração  
-   - \( I_{90} \): Intensidade da luz a 90°  
-   - \( I_{180} \): Intensidade da luz a 180°  
+   $$\text{NTU} = K \times \frac{I_{90} - I_{180}}{I_{180}}$$
+
+   - $K$: Fator de calibração  
+   - $I_{90}$: Intensidade da luz a 90°  
+   - $I_{180}$: Intensidade da luz a 180°  
 
 
 ### **3. DIAGRAMAS E ESQUEMAS**  
