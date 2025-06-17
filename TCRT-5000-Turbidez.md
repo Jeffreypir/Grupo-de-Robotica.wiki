@@ -111,7 +111,7 @@ void loop() {
 ## 🛠️ Melhorias para Aplicação Aquática
 
 1. **Sistema de Fluxo Contínuo**:
-   ```arduino
+   ```cpp
    // Adicionar bomba de água e válvula solenoide
    const int pumpPin = 3;
    
@@ -167,7 +167,7 @@ Leitura: 287 | NTU: 34.2 | Temp: 22.5°C | Status: Regular
 ## 💡 Dicas para Projetos Reais
 
 1. Use média móvel para estabilizar leituras:
-   ```arduino
+   ```cpp
    #define SAMPLES 10
    
    float movingAverage() {
@@ -185,7 +185,7 @@ Leitura: 287 | NTU: 34.2 | Temp: 22.5°C | Status: Regular
    ```
 
 2. Implemente auto-calibração periódica:
-   ```arduino
+   ```cpp
    void autoCalibrate() {
      Serial.println("Auto-calibração: insira água destilada");
      delay(30000); // Tempo para inserir amostra
