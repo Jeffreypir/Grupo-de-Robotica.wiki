@@ -2,19 +2,6 @@
 *(Versão 1.0 - GitHub README.md)*  
 
 ---
-
-## **📌 Índice**  
-1. [Introdução](#-introdução)  
-2. [Princípio de Funcionamento](#-princípio-de-funcionamento)  
-3. [Configuração do Hardware](#-configuração-do-hardware)  
-4. [Programação com Arduino](#-programação-com-arduino)  
-5. [Interpretação dos Dados](#-interpretação-dos-dados)  
-6. [Aplicações em Monitoramento Marinho](#-aplicações-em-monitoramento-marinho)  
-7. [Limitações e Soluções](#-limitações-e-soluções)  
-8. [Referências](#-referências)  
-
----
-
 ## **🌊 Introdução**  
 O **TCRT5000** é um sensor óptico de refletância infravermelha que pode ser adaptado para detectar poluição marinha, como:  
 ✔ **Manchas de óleo** na superfície da água  
@@ -68,7 +55,7 @@ C --> D[Saída analógica/digital]
 
 ## **💻 Programação com Arduino**  
 ### **Código Básico para Leitura**  
-```arduino
+```cpp
 const int sensorPin = A0;  // Pino analógico
 
 void setup() {
@@ -96,7 +83,7 @@ void loop() {
 ```
 
 ### **Código Avançado (com Média Móvel)**  
-```arduino
+```cpp
 #define AMOSTRAS 10
 int leituras[AMOSTRAS];
 
