@@ -1,5 +1,3 @@
-**SENSOR DE TURBIDEZ TWS V1.0**
-
 ### **1. INTRODUÇÃO AO SENSOR TWS V1.0**
 
 #### **O Que é o TWS V1.0?**
