@@ -6,7 +6,7 @@
 ### 🧪 Introdução e Conceitos
 - [📚 Introdução](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Introdu%C3%A7%C3%A3o)
   - [🔍 Sensores](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensores)
-    - [📡 Sensor Ultrassônico](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensores#-princ%C3%ADpio-de-funcionamento-do-ultrass%C3%B4nico)
+    - [📡 Sensor Ultrassônico](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensores#-funcionamento-do-sensor-ultrass%C3%B4nico-hc-sr04)
     - [🧭 TCRT 5000](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/TCRT-5000)
       - [🌊 TCRT 5000 e Poluição Marinha](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/TCRT-5000-Polui%C3%A7%C3%A3o-Marinha)
     - [💧 TDS V1.0](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/TDS-v1.0)
