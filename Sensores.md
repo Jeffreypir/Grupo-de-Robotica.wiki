@@ -1,5 +1,6 @@
-## 🔍 O que são Sensores Arduino?
-Dispositivos que convertem grandezas físicas (temperatura, luz, movimento) em sinais elétricos que o Arduino pode interpretar.
+# 🔍 O que são Sensores no Arduino?
+
+Sensores são dispositivos capazes de **converter grandezas físicas** (como temperatura, luz, distância, movimento etc.) em **sinais elétricos** que podem ser interpretados pelo Arduino.
 
 ```cpp
 // Exemplo mínimo de leitura analógica
@@ -13,17 +14,24 @@ void loop() {
   delay(100);
 }
 ```
+
+---
+
 ## 🧩 Tipos de Sensores
 
-### Tabela Comparativa
-| Sensor       | Tipo      | Pino   | Biblioteca | Aplicação Típica |
-|--------------|-----------|--------|------------|------------------|
-| DHT11        | Digital   | Digital| DHT.h      | Medição de umidade |
-| HC-SR04      | Digital   | Digital| -          | Medição de distância |
-| LDR          | Analógico | A0-A5  | -          | Detecção de luz |
-| MPU-6050     | I2C       | A4/A5  | Wire.h     | Acelerômetro/Giroscópio |
+### 📋 Tabela Comparativa
 
-### Diagrama de Conexão Genérico
+| Sensor       | Tipo      | Pino      | Biblioteca | Aplicação Típica                     |
+|--------------|-----------|-----------|------------|--------------------------------------|
+| **DHT11**    | Digital   | Digital   | DHT.h      | Medição de umidade e temperatura     |
+| **HC-SR04**  | Digital   | Digital   | —          | Medição de distância                 |
+| **LDR**      | Analógico | A0–A5     | —          | Detecção de intensidade luminosa     |
+| **MPU-6050** | I2C       | A4/A5     | Wire.h     | Acelerômetro e giroscópio            |
+
+---
+
+### 🔌 Diagrama de Conexão Genérico
+
 ```mermaid
 graph LR
   A[Arduino] -->|5V| B(Sensor)
@@ -31,80 +39,85 @@ graph LR
   A -->|Sinal| B
 ```
 
-## 🎯 Princípio de Funcionamento do Ultrassônico 
+---
 
-O sensor HC-SR04 opera baseado no princípio de **ecolocalização**, similar ao usado por morcegos e sonares marinhos. Vamos decompor cada etapa:
+## 🎯 Funcionamento do Sensor Ultrassônico (HC-SR04)
 
-### 🔄 Ciclo Completo de Operação
+O **HC-SR04** utiliza o princípio da **ecolocalização**, semelhante ao dos morcegos e sonares. Ele mede a **distância até objetos** com base no tempo que um som leva para ir e voltar após ser refletido.
 
-1. **Inicialização (Trigger)**  
-   - O Arduino envia um pulso elétrico de **10μs** no pino TRIG
-   - Este pulso ativa o circuito transmissor do sensor
+---
 
-2. **Emissão Ultrassônica**  
-   - O sensor emite um *burst* de **8 pulsos sonoros** a **40kHz** (inaudíveis para humanos)
-   - Frequência escolhida por:
-     - Boa reflexão em materiais sólidos
-     - Baixa interferência com sons ambientais
+### 🔄 Ciclo de Operação
 
-3. **Propagação no Ambiente**  
-   - As ondas se propagam a **343 m/s** (em ar a 20°C)
-   - Encontram obstáculos e sofrem:
-     - Reflexão (superfícies duras)
-     - Absorção (materiais porosos)
-     - Difração (bordas)
+1. **🔹 Trigger (Disparo)**  
+   O Arduino envia um pulso de **10µs** no pino `TRIG`, ativando o transmissor.
 
-4. **Recepção do Eco**  
-   - O microfone piezoelétrico detecta o retorno do sinal
-   - Circuito interno filtra:
-     - Ruídos de outras frequências
-     - Ecos múltiplos (rejeição a reverberações)
+2. **🔸 Emissão Ultrassônica**  
+   O sensor emite um *burst* de **8 pulsos a 40kHz**, uma frequência inaudível para humanos.
 
-5. **Cálculo da Distância**  
-   - O sensor mede o **intervalo de tempo** entre emissão e recepção
-   - Fórmula aplicada:  
-     ```
-     Distância (cm) = (Tempo de Echo × Velocidade do Som) / 2
-     ```
-     - Divisão por 2 porque o som percorre o trajeto de ida e volta
+3. **🌬️ Propagação**  
+   As ondas sonoras se propagam a **~343 m/s** (em ar a 20 °C) e interagem com obstáculos:
+   - **Reflexão**: superfícies rígidas
+   - **Absorção**: materiais porosos
+   - **Difração**: bordas e cantos
 
-### 📊 Física do Funcionamento
-| Parâmetro        | Cálculo                      | Exemplo Prático              |
-|------------------|------------------------------|------------------------------|
-| Velocidade do som| 331.4 + (0.606 × Temp°C) m/s | 343 m/s a 20°C               |
-| Tempo de eco     | pulseIn(echoPin, HIGH)       | 588μs para 10cm              |
-| Resolução        | 1/58us por cm                | ±0.3cm de precisão           |
+4. **🎙️ Recepção do Eco**  
+   O microfone piezoelétrico detecta o retorno. O circuito embutido filtra:
+   - Ruídos de outras frequências
+   - Ecos múltiplos (reverberações)
 
-### ⚠️ Fatores que Afetam a Precisão
-1. **Temperatura do Ar**  
-   - Variação de 0.6% na velocidade do som por °C
-   - Solução: Implementar compensação térmica
+5. **📏 Cálculo da Distância**  
+   O tempo entre emissão e recepção é medido.  
+   A fórmula aplicada é:
 
-2. **Ângulo de Incidência**
+   ```
+   Distância (cm) = (Tempo do Eco × Velocidade do Som) / 2
+   ```
 
-Superfícies inclinadas > 15° podem não refletir corretamente
+   A divisão por 2 ocorre porque o som percorre ida e volta.
 
-Dica: Use superfícies planas como alvo
+---
 
-3. **Interferências**
+### ⚙️ Tabela Física de Referência
 
-   - Outros sensores ultrassônicos próximos
-   - Ruídos mecânicos na mesma frequência
+| Parâmetro           | Cálculo                               | Exemplo                   |
+|---------------------|----------------------------------------|---------------------------|
+| Velocidade do som   | 331.4 + (0.606 × Temp[°C]) m/s         | 343 m/s (a 20 °C)         |
+| Tempo de eco        | `pulseIn(echoPin, HIGH)`               | 588µs para 10 cm          |
+| Resolução típica    | ~58µs por cm                           | Precisão de ±0.3 cm       |
 
-4. **Diagrama**
+---
+
+### ⚠️ Fatores que Afetam a Medição
+
+1. **🌡️ Temperatura do Ar**  
+   - Variações de ~0,6% na velocidade do som por grau Celsius.
+   - ✅ Solução: adicionar sensor de temperatura para compensação.
+
+2. **📐 Ângulo de Incidência**  
+   - Superfícies inclinadas (>15°) podem refletir fora do eixo.
+   - ✅ Dica: usar superfícies planas ou normais ao sensor.
+
+3. **🔊 Interferência Externa**  
+   - Sensores próximos podem causar leituras cruzadas.
+   - Motores ou ruídos mecânicos na mesma faixa de frequência (40kHz).
+
+---
+
+### 🧬 Diagrama Sequencial do Funcionamento
+
 ```mermaid
 sequenceDiagram
     participant Arduino
     participant HC-SR04
     participant Ambiente
     
-    Arduino->>HC-SR04: TRIG (Pulso de 10µs)
-    HC-SR04->>Ambiente: Emite 8 ciclos @40kHz
-    loop Until Timeout
-        Ambiente-->>HC-SR04: Eco detectado?
+    Arduino->>HC-SR04: Envia pulso TRIG (10µs)
+    HC-SR04->>Ambiente: Emite 8 pulsos a 40kHz
+    loop Até Timeout ou Detecção
+        Ambiente-->>HC-SR04: Retorno do eco
         HC-SR04-->>HC-SR04: Filtro de ruído
     end
-    HC-SR04->>Arduino: ECHO (Pulso de 150µs-25ms)
-    Note right of Arduino: pulseIn() mede a duração
+    HC-SR04->>Arduino: Pulso ECHO (proporcional à distância)
+    Note right of Arduino: `pulseIn()` mede o tempo de resposta
 ```
-
