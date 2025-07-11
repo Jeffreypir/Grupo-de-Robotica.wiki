@@ -30,6 +30,6 @@
 
 #### 🔸 Analizador de Água Arduino
 - [📐 Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Design-Analizador-de-%C3%81gua)
-- [💻 Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico)
+- [💻 Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Analizador-de-%C3%81gua#-programa%C3%A7%C3%A3o)
   - [📦 Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico#bibliotecas-macros-e-vari%C3%A1veis)
   - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico#estrutura-de-funcionamento)
