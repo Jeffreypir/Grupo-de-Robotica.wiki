@@ -24,20 +24,6 @@ Este projeto propõe a construção de uma **mão robótica sustentável**, feit
 - Os tendões são fixados nos dedos e puxados pelos servos.
 - Os servos estão conectados aos pinos digitais do Arduino (pinos 6 a 10).
 
-### 🔌 Esquema de Funcionamento
-   🖐️ Mão Humana  
-                    ⬇  
-   🎯 Python + OpenCV + MediaPipe  
-                    ⬇  
-        🔌 Comunicação Serial (USB)  
-                    ⬇  
-              🧠 Arduino UNO  
-                    ⬇  
-     ⚙️ Servomotores (pinos 6 a 10)  
-                    ⬇  
-     🧵 Barbante puxando os dedos  
-                    ⬇  
-  🦾 Mão Robótica (palitos, arame, cola)
 
 ---
 ## 💻 Programação
@@ -144,6 +130,51 @@ while True:
 ```
 
 ---
+
+## 📦 Bibliotecas, Variáveis e Macros
+
+### Bibliotecas usadas
+
+- `pyfirmata`: Para comunicação e controle dos servos via Arduino
+- `opencv-python` (cv2): Para captura e processamento de vídeo
+- `mediapipe`: Para detecção e rastreamento das mãos em vídeo
+
+### Variáveis principais
+
+- `board`: Objeto da placa Arduino conectado via pyFirmata
+- `pin1` a `pin5`: Pinos digitais aos quais os servomotores estão conectados (6 a 10)
+- `Hands`: Objeto da MediaPipe para rastrear uma mão por vez
+- `pontos`: Lista que armazena as coordenadas dos pontos detectados na mão
+
+### Macros/Funções principais
+
+- `rotateServo(pin, angle)`: Função que gira um servo para o ângulo especificado
+- `abrir_fechar(pin, on_off)`: Função que abre (1) ou fecha (0) um dedo específico pelo servo no pino `pin`
+
+## 🔁 Estrutura de Funcionamento
+
+1. A webcam captura imagens da mão do usuário.
+2. O OpenCV junto com o MediaPipe processa a imagem para identificar os pontos das articulações dos dedos.
+3. Com base na distância entre esses pontos, o programa determina se cada dedo está aberto ou fechado.
+4. O Python envia comandos para o Arduino via `pyfirmata` para controlar os servomotores.
+5. Os servos movimentam os dedos da mão robótica conforme os gestos detectados.
+6. O ciclo se repete continuamente para atualização em tempo real.
+
+### 🔌 Esquema de Funcionamento
+   🖐️ Mão Humana  
+                    ⬇  
+   🎯 Python + OpenCV + MediaPipe  
+                    ⬇  
+        🔌 Comunicação Serial (USB)  
+                    ⬇  
+              🧠 Arduino UNO  
+                    ⬇  
+     ⚙️ Servomotores (pinos 6 a 10)  
+                    ⬇  
+     🧵 Barbante puxando os dedos  
+                    ⬇  
+  🦾 Mão Robótica (palitos, arame, cola)
+> Assim, a mão robótica replica os movimentos da mão humana com precisão e em tempo real.
 
 ### 💡 Conclusão
 
