@@ -49,13 +49,12 @@ Armazenamento/Análise
 - `pyserial` – Comunicação serial
 - `sklearn`, `tensorflow` – (Opcional) Modelos de previsão
 
-**Variáveis importantes (exemplo em Arduino):**
-```cpp
-#define DHTPIN 2
-#define DHTTYPE DHT11
-DHT dht(DHTPIN, DHTTYPE);
-float temperatura, umidadeAr, umidadeSolo;
-```
+- **Variáveis Importantes**:
+  - `DHTPIN`, `SOIL_PIN`: Pinos dos sensores
+  - `LOG_INTERVAL`: Tempo entre leituras (5 minutos)
+  - `SAMPLE_SIZE`: Tamanho da amostra para estatísticas
+  - `CORR_THRESHOLD`: Limiar de correlação relevante
+  - `REFERENCE_YEAR`, `START_HOUR`: Referência temporal
 
 ---
 
@@ -68,6 +67,29 @@ float temperatura, umidadeAr, umidadeSolo;
 5. São calculadas medidas estatísticas:
    - Média, mediana, desvio padrão, variância e intervalo.
 6. Os resultados auxiliam na recomendação de culturas ideais.
+
+```cpp
+// 1. Inicialização
+setup(): Inicializa sensores, SD, configura pinos
+
+// 2. Loop principal
+loop():
+    - Aguarda 5 minutos (LOG_INTERVAL)
+    - Lê temperatura, umidade do ar e solo
+    - Atualiza buffers de amostragem
+    - Calcula estatísticas (média, desvio, quartis, outlier)
+    - Calcula correlação entre variáveis (Pearson)
+    - Gera data e hora relativa desde o início
+    - Registra todos os dados no cartão SD (em CSV)
+    - Emite alertas no monitor serial se houver outlier
+
+// 3. Funções auxiliares:
+- `mapSoilMoistureToPercent()`: Converte umidade do solo para %
+- `calcularEstatisticas()`: Calcula média, desvio, quartis, outlier
+- `calcularPearson()`: Correlação entre duas variáveis
+- `logData()`: Escreve dados no cartão SD
+- `atualizarCorrelacao()`: Gera coeficientes e detecta relevância
+```
 
 ---
 
