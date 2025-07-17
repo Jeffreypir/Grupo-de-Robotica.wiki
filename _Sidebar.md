@@ -34,6 +34,12 @@
   - [📦 Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-bibliotecas-vari%C3%A1veis-e-macros)
   - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-estrutura-de-funcionamento)
 
+#### 🔸 Animatrônico - AR-01 
+- [📐 Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Animatr%C3%B4nico-AR%E2%80%9001#-design-e-estrutura-mec%C3%A2nica)
+- [💻 Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Animatr%C3%B4nico-AR%E2%80%9001#-programa%C3%A7%C3%A3o)
+  - [📦 Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Animatr%C3%B4nico-AR%E2%80%9001#-bibliotecas-vari%C3%A1veis-e-macros)
+  - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Animatr%C3%B4nico-AR%E2%80%9001#-estrutura-de-funcionamento)
+
 #### 🔸 Mão Robótica Sustentável
 - [📐 Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/M%C3%A3o-Rob%C3%B3tica-Sustent%C3%A1vel#-design-e-circuitos)
 - [💻 Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/M%C3%A3o-Rob%C3%B3tica-Sustent%C3%A1vel#-programa%C3%A7%C3%A3o)
