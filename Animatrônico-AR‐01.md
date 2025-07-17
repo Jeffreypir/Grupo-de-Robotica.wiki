@@ -127,4 +127,4 @@ Integração com sons ou LED para expressividade
 
 Controle remoto via Bluetooth (HC-05)
 
-Controle por computador via Processing ou Python
+Controle por computador via Python.
