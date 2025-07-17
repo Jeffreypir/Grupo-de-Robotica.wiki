@@ -22,15 +22,34 @@ Projeto educacional voltado à construção de um animatrônico com materiais re
 
 A estrutura pode simular partes móveis como cabeça, olhos, boca ou braços. A montagem é flexível e usa peças leves e recicláveis:
 ```mermaid
-                  graph TB
-    A[Bolinha de Rolón (Cabeça)]
-    A --> B[Canudo]
-    B --> C[Servo X]
-    B --> D[Servo Y]
-    C --> E[Estrutura Lateral]
-    D --> F[Estrutura Frontal]
-```
+graph LR
+  %% Cabeça com bolinha rolón
+  Cabeça["Bolinha de Rolón (Cabeça)"]
+  
+  %% Canudos como alavancas
+  CanudoX["Canudo (Alavanca X)"]
+  CanudoY["Canudo (Alavanca Y)"]
+  
+  %% Servos que controlam os movimentos
+  ServoX["Servo Motor X"]
+  ServoY["Servo Motor Y"]
+  
+  %% Estruturas de suporte
+  EstruturaLateral["Estrutura Lateral"]
+  EstruturaFrontal["Estrutura Frontal"]
+  
+  %% Conexões
+  Cabeça --> CanudoX
+  Cabeça --> CanudoY
+  
+  CanudoX --> ServoX
+  CanudoY --> ServoY
+  
+  ServoX --> EstruturaLateral
+  ServoY --> EstruturaFrontal
 
+
+```
 
 - Canudos funcionam como alavancas e articulações.
 - Arame permite movimentos de abrir/fechar ou girar partes.
