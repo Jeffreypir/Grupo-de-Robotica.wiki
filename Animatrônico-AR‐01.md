@@ -21,22 +21,16 @@ Projeto educacional voltado à construção de um animatrônico com materiais re
 ### 🧩 Estrutura Mecânica
 
 A estrutura pode simular partes móveis como cabeça, olhos, boca ou braços. A montagem é flexível e usa peças leves e recicláveis:
+```mermaid
+                  graph TB
+    A[Bolinha de Rolón (Cabeça)]
+    A --> B[Canudo]
+    B --> C[Servo X]
+    B --> D[Servo Y]
+    C --> E[Estrutura Lateral]
+    D --> F[Estrutura Frontal]
+```
 
-arduino
-Copiar
-Editar
-          Cabeça (bolinha rolón)
-                 O
-                 |
-           [ canudo ]
-             /     \
-   Servo X         Servo Y
-      |               |
-   Estrutura     Estrutura
-   lateral         frontal
-arduino
-Copiar
-Editar
 
 - Canudos funcionam como alavancas e articulações.
 - Arame permite movimentos de abrir/fechar ou girar partes.
@@ -108,7 +102,21 @@ void loop() {
   }
 }
 ```
+### 🔁 Estrutura de Funcionamento
 
+A estrutura de funcionamento do animatrônico com Arduino e joystick consiste nos seguintes passos principais:
+
+1. **Leitura dos sinais do joystick:**
+   - Os potenciômetros do joystick enviam sinais analógicos variando entre 0 e 1023 nos pinos A0 (eixo X) e A1 (eixo Y).
+
+2. **Mapeamento dos valores analógicos para ângulos:**
+   - Os valores lidos são convertidos para ângulos entre 0° e 180° para controle dos servomotores, utilizando a função `map()` do Arduino.
+
+3. **Controle dos servomotores:**
+   - Os servos conectados aos pinos PWM recebem os ângulos calculados e ajustam suas posições em tempo real conforme o movimento do joystick.
+
+4. **Envio de dados para monitor serial (opcional):**
+   - Para depuração e monitoramento, os valores do joystick e dos ângulos dos servos são enviados via Serial para visualização.
 🧠 Aprendizados
 Conceitos de robótica animada
 
