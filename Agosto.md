@@ -1,5 +1,7 @@
 ## 🌿 AGOSTO – Pesquisa, Arquitetura e Primeiros Testes
 
+<div align"justify">
+
 ## 📅 Semana 1 (01–07/08) — Definição do Projeto e Arquitetura
 - Estudo inicial sobre monitoramento ambiental com Arduino.
 - Definição de que o sistema seria:
@@ -46,3 +48,5 @@
   - estatísticas  
   - status
 - Revisão do fluxograma do sistema (Figura 1).
+
+</div>
