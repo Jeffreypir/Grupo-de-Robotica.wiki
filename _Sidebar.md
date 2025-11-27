@@ -29,6 +29,11 @@
   - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico#estrutura-de-funcionamento)
 
 #### 🔸 Analizador de Solo Arduino 
+- [📘 Diário de bordo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-Bordo#-introdu%C3%A7%C3%A3o-do-projeto)
+  - [Agosto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Agosto#-agosto--pesquisa-arquitetura-e-primeiros-testes)
+  - [Setembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Setembro#-setembro--coleta-diagn%C3%B3stico-e-valida%C3%A7%C3%A3o)
+  - [Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro#-outubro--an%C3%A1lise-gr%C3%A1ficos-e-valida%C3%A7%C3%A3o-cient%C3%ADfica)
+  - [Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#-novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
 - [📐 Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-design-e-circuitos)
 - [💻 Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-programa%C3%A7%C3%A3o)
   - [📦 Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-bibliotecas-vari%C3%A1veis-e-macros)
