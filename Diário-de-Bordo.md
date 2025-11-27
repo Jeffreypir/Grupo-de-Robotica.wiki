@@ -1,6 +1,7 @@
 # 🌱 Introdução do Projeto
 
 <div align="justify">
+
 O presente projeto tem como objetivo desenvolver um **sistema autônomo, modular e de baixo custo para monitoramento ambiental**, utilizando a plataforma **Arduino** como núcleo de processamento. A iniciativa surgiu da necessidade de registrar, analisar e compreender variações ambientais ao longo do tempo, especialmente relacionadas à **temperatura, umidade do ar e umidade do solo**, fatores essenciais para o acompanhamento de espaços naturais, hortas e ambientes controlados.
 
 Ao longo do desenvolvimento, o sistema foi projetado para ser **preciso, simples de escalar e capaz de operar de forma contínua**, mesmo em ambientes com poucos recursos computacionais. Para isso, foram integrados sensores amplamente acessíveis — como o **DHT11** e o **HD-38** — juntamente com um **módulo de armazenamento em cartão SD**, permitindo a geração de registros permanentes em formato CSV.
