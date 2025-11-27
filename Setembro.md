@@ -1,5 +1,7 @@
 # 🌾 SETEMBRO – Coleta, Diagnóstico e Validação
 
+<div align="justify">
+
 ## 📅 Semana 1 (01–07/09) — Autodiagnóstico e Testes de Campo
 - Conclusão do módulo de autodiagnóstico no `setup()`.
 - Testes de:
@@ -30,3 +32,5 @@
   - Umidade do ar vs solo
 - Identificação das primeiras tendências ambientais.
 - Geração do primeiro conjunto de dados para análise em Python.
+
+</div>
