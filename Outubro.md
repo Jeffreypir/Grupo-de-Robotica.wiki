@@ -1,5 +1,7 @@
 ## 🌱 OUTUBRO – Análise, Gráficos e Validação Científica
 
+<div align="justify">
+
 ## 📅 Semana 1 (01–07/10) — Processamento Externo
 - Importação dos CSVs no Python usando Pandas.
 - Plotagem inicial com Matplotlib.
@@ -27,3 +29,5 @@
 - Organização do relatório técnico com metodologia estatística.
 - Revisão da documentação do sistema.
 - Estruturação dos conteúdos para publicação no GitHub.
+
+</div>
