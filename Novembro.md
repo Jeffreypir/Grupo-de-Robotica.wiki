@@ -1,5 +1,6 @@
 # 🌤 NOVEMBRO – Revisão, Otimização e Finalização
 
+<div align="justify">
 ## 📅 Semana 1 (01–07/11) — Revisão Final do Firmware
 - Otimização de memória e redução de latência.
 - Revisão do controle de erros e interrupções.
@@ -22,3 +23,4 @@
 - Inserção do Diário de Bordo na Wiki.
 - Ajustes finais de formatação e apresentação.
 - Projeto considerado concluído, validado e estável.
+</div>
