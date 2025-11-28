@@ -64,8 +64,6 @@ flowchart TD
     A[Organizar Metodologia] --> B[Revisar Documentação]
     B --> C[Montar Relatório Técnico]
     C --> D[Preparar Repositório]
-    D --> E[Publicar no GitHub]
-
 
 ```
 
