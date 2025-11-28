@@ -49,6 +49,11 @@
   - status
 - Revisão do fluxograma do sistema.
 
+<div align="center">
+  <embed src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/fluxograma1.pdf" width="800px" height="600px" type="application/pdf">
+</div>
+
+
 [Fluxograma do Sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/fluxograma1.png)
 
 </div>
