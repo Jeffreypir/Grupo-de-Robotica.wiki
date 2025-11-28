@@ -49,13 +49,6 @@
   - status
 - Revisão do fluxograma do sistema.
 
-<div align="center">
-  <a href="https://raw.githubusercontent.com/Jeffreypir/Grupo-de-Robotica/main/fluxograma1.pdf" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/📄_Abrir_Fluxograma-blue?style=for-the-badge" alt="Abrir PDF"/>
-  </a>
-</div>
-
-
 [Fluxograma do Sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/fluxograma1.png)
 
 </div>
