@@ -28,7 +28,7 @@ Demonstrar como **sensores acessíveis**, integrados a **técnicas estatísticas
 - **🌱 Demonstrar aplicações práticas**  
   Voltadas à **educação científica**, ao **monitoramento ambiental** e à **gestão sustentável** de recursos hídricos e agrícolas.
 
-
+---
 ## Registro 
 
 - [Agosto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Agosto#-agosto--pesquisa-arquitetura-e-primeiros-testes)
@@ -36,6 +36,9 @@ Demonstrar como **sensores acessíveis**, integrados a **técnicas estatísticas
 - [Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro#-outubro--an%C3%A1lise-gr%C3%A1ficos-e-valida%C3%A7%C3%A3o-cient%C3%ADfica)
 - [Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#-novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
 
+---
 Resultados 
+Os resultados parciais mostraram variações consistentes na temperatura ao longo do dia e estabilidade relativa na umidade do solo. A análise estatística permitiu identificar tendências diárias e valores atípicos pontuais, evidenciando a confiabilidade dos sensores e a precisão do sistema embarcado. A integração entre hardware acessível e métodos estatísticos demonstrou-se eficaz para monitoramento ambiental replicável, com potencial para aplicações em educação científica, gestão de irrigação e sustentabilidade agrícola.
+
 </div>
 
