@@ -7,6 +7,13 @@
 - Plotagem inicial com Matplotlib.
 - Avaliação de padrões cíclicos nas variáveis monitoradas.
 
+```mermaid
+flowchart TD
+    A[Importar CSVs com Pandas] --> B[Limpar e Preparar Dados]
+    B --> C[Plotar Gráficos Iniciais com Matplotlib]
+    C --> D[Observar Padrões Cíclicos]
+```
+
 ## 📅 Semana 2 (08–14/10) — Modelagem Estatística
 - Verificação da consistência das métricas geradas pelo Arduino.
 - Cálculos externos para confirmação de:
@@ -14,6 +21,15 @@
   - detecção de outliers  
   - correlação de Pearson
 - Todos os resultados confirmados.
+
+```mermaid
+flowchart TD
+    A[Carregar Dados no Python] --> B[Calcular Q1, Q3 e IQR]
+    B --> C[Confirmar Outliers]
+    C --> D[Calcular Correlação de Pearson]
+    D --> E[Comparar com Resultados do Arduino]
+    E --> F[Validar Precisão Final]
+```
 
 ## 📅 Semana 3 (15–21/10) — Gráficos e Relações Ambientais
 - Geração dos primeiros gráficos finais:
@@ -25,9 +41,32 @@
   - comportamentos repetitivos  
   - queda da umidade em períodos quentes
 
+```mermaid
+
+flowchart TD
+    A[Gerar Gráficos Finalizados] --> B[Temperatura]
+    A --> C[Umidade do Ar]
+    A --> D[Umidade do Solo]
+
+    B --> E[Identificar Ciclos Diurnos]
+    C --> F[Detectar Padrões Repetitivos]
+    D --> G[Relacionar Queda de Umidade com Horário Quente]
+
+```
+
 ## 📅 Semana 4 (22–31/10) — Preparação do Relatório
 - Organização do relatório técnico com metodologia estatística.
 - Revisão da documentação do sistema.
 - Estruturação dos conteúdos para publicação no GitHub.
+
+```mermaid
+flowchart TD
+    A[Organizar Metodologia] --> B[Revisar Documentação]
+    B --> C[Montar Relatório Técnico]
+    C --> D[Preparar Repositório]
+    D --> E[Publicar no GitHub]
+
+
+```
 
 </div>
