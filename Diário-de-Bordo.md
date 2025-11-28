@@ -37,7 +37,8 @@ Demonstrar como **sensores acessíveis**, integrados a **técnicas estatísticas
 - [Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#-novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
 
 ---
-Resultados 
+## Resultados
+ 
 Os resultados parciais mostraram variações consistentes na temperatura ao longo do dia e estabilidade relativa na umidade do solo. A análise estatística permitiu identificar tendências diárias e valores atípicos pontuais, evidenciando a confiabilidade dos sensores e a precisão do sistema embarcado. A integração entre hardware acessível e métodos estatísticos demonstrou-se eficaz para monitoramento ambiental replicável, com potencial para aplicações em educação científica, gestão de irrigação e sustentabilidade agrícola.
 
 </div>
