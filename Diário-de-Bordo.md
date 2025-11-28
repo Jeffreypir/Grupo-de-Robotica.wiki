@@ -29,5 +29,14 @@ Demonstrar como **sensores acessíveis**, integrados a **técnicas estatísticas
   Voltadas à **educação científica**, ao **monitoramento ambiental** e à **gestão sustentável** de recursos hídricos e agrícolas.
 
 
+## Registro 
+
+## Diário de Bordo
+
+- [Agosto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Agosto#-agosto--pesquisa-arquitetura-e-primeiros-testes)
+- [Setembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Setembro#-setembro--coleta-diagn%C3%B3stico-e-valida%C3%A7%C3%A3o)
+- [Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro#-outubro--an%C3%A1lise-gr%C3%A1ficos-e-valida%C3%A7%C3%A3o-cient%C3%ADfica)
+- [Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#-novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
+
 </div>
 
