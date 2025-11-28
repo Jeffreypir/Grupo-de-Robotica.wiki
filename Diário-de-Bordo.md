@@ -10,11 +10,11 @@ Além da coleta de dados, o projeto incorpora técnicas de **estatística descri
 
 Por fim, todo o ciclo de desenvolvimento — incluindo firmware, testes, cálculos estatísticos, geração de gráficos e análises em Python — está documentado em um **Diário de Bordo** que registra semana a semana o avanço do projeto. A iniciativa busca oferecer não apenas uma solução funcional, mas também um material formativo para quem deseja aprender sobre monitoramento ambiental, eletrônica, programação embarcada e análise de dados.
 
+---
+
 ## 🎯 Objetivo Geral
 
 Demonstrar como **sensores acessíveis**, integrados a **técnicas estatísticas fundamentais**, podem ser utilizados para monitorar e analisar dados ambientais em tempo real, promovendo soluções **educativas**, **sustentáveis** e **replicáveis** no contexto da **agricultura inteligente**.
-
----
 
 ## 📌 Objetivos Específicos
 
