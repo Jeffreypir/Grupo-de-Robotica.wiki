@@ -47,6 +47,8 @@
   - leituras  
   - estatísticas  
   - status
-- Revisão do fluxograma do sistema (Figura 1).
+- Revisão do fluxograma do sistema.
+
+[Fluxograma do Sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/fluxograma1.png)
 
 </div>
