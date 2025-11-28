@@ -1,23 +1,41 @@
-# 🌤 NOVEMBRO – Revisão, Otimização e Finalização
-
 <div align="justify">
-## 📅 Semana 1 (01–07/11) — Revisão Final do Firmware
-- Otimização de memória e redução de latência.
+
+# NOVEMBRO – Revisão, Otimização e Finalização
+
+## 📅 Semana 1 (01–07/11) — Revisão Final do projeto
+- Otimização de memória.
 - Revisão do controle de erros e interrupções.
-- Documentação final das funções principais.
+- Debug visual inserido.
+- Documentação do projeto.
 
 ## 📅 Semana 2 (08–14/11) — Geração do Conteúdo Teórico
-- Finalização das seções teóricas:
+- Finalização da teoria:
   - Estatística descritiva  
   - IQR e método de Tukey  
   - Correlação
-- Complemento do texto técnico para o relatório acadêmico.
+
 
 ## 📅 Semana 3 (15–21/11) — Consolidação dos Resultados
-- Produção dos gráficos finais.
+- Análise dos gráficos gerados e verificação.
 - Seleção de amostras reais para demonstrar outliers detectados.
 - Revisão dos CSVs e dos registros seriais.
 
+## Gráficos da variáveis:
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Temp.png" alt="Temperatura" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/UmidadeAr.png" alt="Umidade do Ar" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/USolo.png" alt="Umidade do Solo" width="300"/>
+</div>
+
+## Correlação da variáveis: 
+
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/correlacao_UmidadeAr_Temp.png" alt="Umidade do ar vs Temperatura" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/correlacao_UmidadeAr_USolo.png" alt="Umidade do Ar vs Umidade do Solo" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/correlacao_USolo_Temp.png" alt="Umidade do Solo vs Temperatura" width="300"/>
+</div>
+
+---
 ## 📅 Semana 4 (22–30/11) — Publicação e Documentação
 - Finalização do repositório no GitHub.
 - Inserção do Diário de Bordo na Wiki.
