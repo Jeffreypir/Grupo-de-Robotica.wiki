@@ -18,5 +18,5 @@ flowchart TD
     A[Finalizar Testes] --> B[Revisar Código]
     B --> C[Gerar Documentação no GitHub]
     C --> D[Criar Gráficos Finais e Análises]
-    D --> E[Preparar Apresentação]
-    E --> F[Entrega do Projeto]
+    D --> E[Preparar Apresentações]
+    E --> F[Entrega dos Projetos]
