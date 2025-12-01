@@ -2,6 +2,7 @@
 
 ### 📌 Página Inicial
 - [🏠 Bem-vindos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki)
+- [📘 Diários de bordo dos projetos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/_new#-p%C3%A1gina-de-apresenta%C3%A7%C3%A3o-dos-di%C3%A1rios-de-bordo)
 
 ### 🧪 Introdução e Conceitos
 - [📚 Introdução](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Introdu%C3%A7%C3%A3o)
@@ -29,7 +30,7 @@
   - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Animatr%C3%B4nico#estrutura-de-funcionamento)
 
 #### 🔸 Analizador de Solo Arduino 
-- [📘 Diário de bordo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-Bordo#-introdu%C3%A7%C3%A3o-do-projeto)
+
 - [📐 Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-design-e-circuitos)
 - [💻 Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-programa%C3%A7%C3%A3o)
   - [📦 Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Analizador-de-Solo-Arduino#-bibliotecas-vari%C3%A1veis-e-macros)
