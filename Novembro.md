@@ -1,6 +1,6 @@
 <div align="justify">
 
-# NOVEMBRO – Revisão, Otimização e Finalização
+## NOVEMBRO – Revisão, Otimização e Finalização
 
 ## 📅 Semana 1 (01–07/11) — Revisão Final do projeto
 - Otimização de memória.
