@@ -1,4 +1,4 @@
-# 🌱 Introdução do Projeto
+## 🌱 Introdução do Projeto
 
 <div align="justify">
 
@@ -18,10 +18,10 @@ Analisar como o Arduino pode integrar diferentes áreas do conhecimento através
 
 ## 🧭 Registro 
 
-- [📅 Agosto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Agosto#-agosto--pesquisa-arquitetura-e-primeiros-testes)
-- [📅 Setembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Setembro#-setembro--coleta-diagn%C3%B3stico-e-valida%C3%A7%C3%A3o)
-- [📅 Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro#-outubro--an%C3%A1lise-gr%C3%A1ficos-e-valida%C3%A7%C3%A3o-cient%C3%ADfica)
-- [📅 Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#-novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
+- [📅 Agosto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Agosto-%E2%80%90-Projetos-Inderdisciplinares#-agosto--in%C3%ADcio-dos-projetos-e-primeiras-estruturas)
+- [📅 Setembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Setembro-%E2%80%90-Projetos-Interdisciplinares)
+- [📅 Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro-%E2%80%90-Projetos-Interdisciplinares)
+- [📅 Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro-%E2%80%90-Projeto-Interdisciplanares)
 
 
 ##📊 Resultados 
