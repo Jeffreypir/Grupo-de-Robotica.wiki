@@ -28,7 +28,7 @@ Cada diário registra semanalmente o progresso dos projetos, incluindo:
 
 ## 🌐 Acesse Também
 
-* [🔎 Wiki do Projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/) — Documentação completa, tutoriais e registros dos projetos.
+* [🔎 Wiki do Projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/) — Documentação completa, tutoriais, circuitos e programação.
 
 
 ---
