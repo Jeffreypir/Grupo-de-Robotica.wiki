@@ -4,7 +4,7 @@
 <div align="justify">
 
 ## 📌 Atividades do Mês
-- Construção final da mão robótica sustentável.
+- Construção da mão robótica sustentável.
 - Ajuste dos servos e calibração dos ângulos.
 - Implementação da visão computacional:
   - Rastreamento dos dedos com MediaPipe.
@@ -47,5 +47,6 @@ flowchart TD
 
 
 ```
-
+[⬅️ Voltar para a Diário de Bordo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-bordo-%E2%80%90-Projetos-Interdisciplinares)
+[➡️ Ir para Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro-%E2%80%90-Projetos-Interdisciplinares#-outubro--an%C3%A1lise-de-dados-testes-avan%C3%A7ados-e-integra%C3%A7%C3%A3o)
 </div>
