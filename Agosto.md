@@ -141,4 +141,7 @@ flowchart TD
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/fluxograma1.jpg" alt="Fluxograma do sistema" width="700"/>
 </div>
 
+[⬅️ Voltar para a Página Inicial](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rios-de-Bordo-%E2%80%90-Projetos#-p%C3%A1gina-de-apresenta%C3%A7%C3%A3o-dos-di%C3%A1rios-de-bordo)
+[➡️ Ir para Setembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Setembro#-setembro--coleta-diagn%C3%B3stico-e-valida%C3%A7%C3%A3o)
+
 </div>
