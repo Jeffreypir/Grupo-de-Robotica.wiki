@@ -16,8 +16,19 @@ Cada diário registra semanalmente o progresso dos projetos, incluindo:
 
 ---
 
+
+
 ## 📝 Projetos Registrados
 
 - [📘 Diário de bordo: Uso do arduino em projetos interdisciplinares ](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-bordo-%E2%80%90-Projetos-Interdisciplinares)
 
 - [📘 Diário de bordo:  Analizador de Solo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-Bordo#-introdu%C3%A7%C3%A3o-do-projeto)
+
+---
+
+## 🌐 Acesse Também
+
+* [🔎 Wiki do Projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/) — Documentação completa, tutoriais e registros dos projetos.
+
+
+---
