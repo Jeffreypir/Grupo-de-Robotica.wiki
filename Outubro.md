@@ -67,4 +67,7 @@ flowchart TD
 
 ```
 
+[⬅️ Voltar para página do diário](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-Bordo#-introdu%C3%A7%C3%A3o-do-projeto)
+[➡️ Ir para Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
+
 </div>
