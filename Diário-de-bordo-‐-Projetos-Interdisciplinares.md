@@ -12,9 +12,14 @@ Esses exemplos ilustram como o Arduino pode ser integrado em projetos que unem t
 
 ## 🎯 Objetivo Geral
 
-Analisar como o Arduino pode integrar diferentes áreas do conhecimento através do desenvolvimento de projetos práticos, incluindo uma mão robótica sustentável, um animatrônico interativo e um sistema de monitoramento ambiental, promovendo aprendizagem ativa e interdisciplinar.
+Analisar como o Arduino pode integrar diferentes áreas do conhecimento através do desenvolvimento de projetos, promovendo aprendizagem ativa e interdisciplinar.
 
 ## 📌 Objetivos Específicos
+
+- Analisar como o Arduino integra diferentes áreas.
+- Compreender princípios básicos de eletrônica.
+- Utilizar a tecnologia em conjunto com a sustentabilidade.
+- Aplicar sensores para monitoramento ambiental.
 
 ## 🧭 Registro 
 
