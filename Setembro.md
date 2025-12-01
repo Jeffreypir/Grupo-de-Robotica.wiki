@@ -97,3 +97,6 @@ flowchart TD
     F -->|Moderada| H[Correlação Moderada]
     F -->|Fraca| I[Correlação Fraca]
 ```
+
+[⬅️ Voltar para página do diário](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-Bordo#-introdu%C3%A7%C3%A3o-do-projeto)
+[➡️ Ir para Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro#-outubro--an%C3%A1lise-gr%C3%A1ficos-e-valida%C3%A7%C3%A3o-cient%C3%ADfica)
