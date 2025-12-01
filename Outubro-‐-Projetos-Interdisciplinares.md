@@ -20,3 +20,6 @@ flowchart TD
     C --> D[Calcular Estatísticas]
     D --> E[Plotar Gráficos]
     E --> F[Interpretar Resultados]
+```
+[⬅️ Voltar para a Diário de Bordo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-bordo-%E2%80%90-Projetos-Interdisciplinares)
+[➡️ Ir para Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro-%E2%80%90-Projeto-Interdisciplanares)
