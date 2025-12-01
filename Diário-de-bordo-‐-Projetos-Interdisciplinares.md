@@ -35,6 +35,10 @@ Estudantes desenvolvendo o projeto:
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera1.jpg" alt="Galera 1" width="300"/>
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera2.jpg" alt="Galera 2" width="300"/>
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera3.jpg" alt="Galera 3" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera4.jpg" alt="Galera 4" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera5.jpg" alt="Galera 5" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera6.jpg" alt="Galera 6" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera7.jpg" alt="Galera 7" width="300"/>
 </div>
 
 Fotos dos projetos: 
@@ -44,9 +48,11 @@ Fotos dos projetos:
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoFrente.jpeg" alt="Anima 2" width="200"/>
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoTras.jpeg" alt="Anima 3" width="200"/>
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/CircuitoMao.jpeg" alt="Mao 1" width="200" height="352"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoArduino.jpeg" alt="Mao 2" width="200" height="352/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoEAranha.jpeg" alt="Mao 3" width=200" height="352/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" alt="Analizador 3" width="164" height="352/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoArduino.jpeg" alt="Mao 2" width="200" height="352"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoEAranha.jpeg" alt="Mao 3" width="200" height="352"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo1.jpeg" alt="Analizador 1" width="164" height="352"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo2.jpeg" alt="Analizador 2" width="164" height="352"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" alt="Analizador 3" width="164" height="352"/>
 </div>
 
 ---
