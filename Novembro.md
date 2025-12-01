@@ -41,4 +41,6 @@
 - Inserção do Diário de Bordo na Wiki.
 - Ajustes finais de formatação e apresentação.
 - Projeto considerado concluído, validado e estável.
+
+[⬅️ Voltar para página do diário](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-Bordo#-introdu%C3%A7%C3%A3o-do-projeto)
 </div>
