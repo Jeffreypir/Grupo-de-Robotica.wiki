@@ -28,7 +28,28 @@ Analisar como o Arduino pode integrar diferentes áreas do conhecimento através
 - [📅 Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro-%E2%80%90-Projetos-Interdisciplinares)
 - [📅 Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro-%E2%80%90-Projeto-Interdisciplanares)
 
+## 📑 Evidências
 
+Estudantes desenvolvendo o projeto: 
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera1.jpg" alt="Galera 1" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera2.jpg" alt="Galera 2" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera3.jpg" alt="Galera 3" width="300"/>
+</div>
+
+Fotos dos projetos: 
+
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoPerfil.jpeg" alt="Anima 1" width="200"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoFrente.jpeg" alt="Anima 2" width="200"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoTras.jpeg" alt="Anima 3" width="200"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/CircuitoMao.jpeg" alt="Mao 1" width="200" height="352"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoArduino.jpeg" alt="Mao 2" width="200" height="352/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoEAranha.jpeg" alt="Mao 3" width=200" height="352/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" alt="Analizador 3" width="164" height="352/>
+</div>
+
+---
 ## 📊 Resultados 
 
 Os resultados obtidos a partir da aplicação dos projetos interdisciplinares evidenciaram avanços significativos no desenvolvimento de habilidades técnicas e socioemocionais dos estudantes. A prática com o Arduino permitiu que os participantes compreendessem conceitos fundamentais de programação, circuitos elétricos, sensores e atuadores, de forma contextualizada e aplicada. Observou-se que a abordagem baseada em problemas e prototipagem favoreceu o pensamento crítico, a resolução de desafios e a experimentação como parte do processo de aprendizagem.
