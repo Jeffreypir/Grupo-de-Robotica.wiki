@@ -25,9 +25,6 @@ Aqui você encontrará todo o conteúdo técnico, os conceitos abordados, os sen
 
 - [📚 Introdução aos Conceitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Introdu%C3%A7%C3%A3o)
 - [📡 Sensores: TCRT5000, Ultrassônico, TDS](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensores)
-- [🤖 Robô Wall-E (com Arduino)](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Rob%C3%B4-Wall-E-%E2%80%90-Arduino)
-- [🦾 Animatrônico Sustentável](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Animatr%C3%B4nio)
-- [⚙️ Programas, Circuitos e Estruturas](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o)
 
 ---
 
