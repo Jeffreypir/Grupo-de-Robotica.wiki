@@ -2,7 +2,7 @@
 
 ### 📌 Página Inicial
 - [🏠 Bem-vindos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki)
-- [📘 Diários de bordo dos projetos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/_new#-p%C3%A1gina-de-apresenta%C3%A7%C3%A3o-dos-di%C3%A1rios-de-bordo)
+- [📘 Diários de bordo dos projetos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rios-de-Bordo-%E2%80%90-Projetos#-p%C3%A1gina-de-apresenta%C3%A7%C3%A3o-dos-di%C3%A1rios-de-bordo)
 
 ### 🧪 Introdução e Conceitos
 - [📚 Introdução](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Introdu%C3%A7%C3%A3o)
