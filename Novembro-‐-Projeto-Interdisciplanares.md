@@ -20,3 +20,5 @@ flowchart TD
     C --> D[Criar Gráficos Finais e Análises]
     D --> E[Preparar Apresentações]
     E --> F[Entrega dos Projetos]
+```
+[⬅️ Voltar para a Diário de Bordo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Di%C3%A1rio-de-bordo-%E2%80%90-Projetos-Interdisciplinares)
