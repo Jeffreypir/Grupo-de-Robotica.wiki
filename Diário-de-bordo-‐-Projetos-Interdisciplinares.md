@@ -26,4 +26,7 @@ Analisar como o Arduino pode integrar diferentes áreas do conhecimento através
 
 ## 📊 Resultados 
 
+Os resultados obtidos a partir da aplicação dos projetos interdisciplinares evidenciaram avanços significativos no desenvolvimento de habilidades técnicas e socioemocionais dos estudantes. A prática com o Arduino permitiu que os participantes compreendessem conceitos fundamentais de programação, circuitos elétricos, sensores e atuadores, de forma contextualizada e aplicada. Observou-se que a abordagem baseada em problemas e prototipagem favoreceu o pensamento crítico, a resolução de desafios e a experimentação como parte do processo de aprendizagem.
+Além dos aspectos técnicos, destacou-se o fortalecimento de competências interpessoais, como a cooperação, a comunicação e o trabalho colaborativo. Essa integração de saberes contribuiu para a compreensão da robótica como uma ferramenta transversal, capaz de unir conteúdos de matemática, física, informática e educação ambiental.
+
 </div>
