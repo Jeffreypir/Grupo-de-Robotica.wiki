@@ -24,6 +24,6 @@ Analisar como o Arduino pode integrar diferentes áreas do conhecimento através
 - [📅 Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro-%E2%80%90-Projeto-Interdisciplanares)
 
 
-##📊 Resultados 
+## 📊 Resultados 
 
 </div>
