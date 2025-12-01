@@ -1,4 +1,5 @@
-## Introdução 
+# 🌱 Introdução do Projeto
+
 <div align="justify">
 
 Este trabalho explora a aplicação do Arduino como ferramenta educacional e tecnológica em dois projetos distintos, demonstrando sua versatilidade em diferentes contextos. No primeiro projeto, o Arduino foi utilizado para controlar uma mão robótica sustentável, desenvolvida com materiais recicláveis e acionada por visão computacional, permitindo a reprodução de movimentos humanos em tempo real. O microcontrolador integrou servomotores e sensores, facilitando o aprendizado de automação e programação.
@@ -9,13 +10,20 @@ Além dessas aplicações em robótica, o Arduino também foi utilizado em um si
 
 Esses exemplos ilustram como o Arduino pode ser integrado em projetos que unem tecnologia, sustentabilidade e educação, servindo como uma ferramenta acessível para o desenvolvimento de protótipos funcionais e interdisciplinares.
 
-## Objetivos
+## 🎯 Objetivo Geral
 
 Analisar como o Arduino pode integrar diferentes áreas do conhecimento através do desenvolvimento de projetos práticos, incluindo uma mão robótica sustentável, um animatrônico interativo e um sistema de monitoramento ambiental, promovendo aprendizagem ativa e interdisciplinar.
 
-## Registro
+## 📌 Objetivos Específicos
+
+## 🧭 Registro 
+
+- [📅 Agosto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Agosto#-agosto--pesquisa-arquitetura-e-primeiros-testes)
+- [📅 Setembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Setembro#-setembro--coleta-diagn%C3%B3stico-e-valida%C3%A7%C3%A3o)
+- [📅 Outubro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Outubro#-outubro--an%C3%A1lise-gr%C3%A1ficos-e-valida%C3%A7%C3%A3o-cient%C3%ADfica)
+- [📅 Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#-novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
 
 
-## Resultados 
+##📊 Resultados 
 
 </div>
