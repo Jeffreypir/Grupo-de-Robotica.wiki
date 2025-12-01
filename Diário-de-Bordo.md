@@ -37,6 +37,26 @@ Demonstrar como **sensores acessíveis**, integrados a **técnicas estatísticas
 - [📅 Novembro](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Novembro#-novembro--revis%C3%A3o-otimiza%C3%A7%C3%A3o-e-finaliza%C3%A7%C3%A3o)
 
 ---
+
+## 📑 Evidências
+
+Estudantes desenvolvendo o projeto: 
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera1.jpg" alt="Galera 1" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera2.jpg" alt="Galera 2" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera3.jpg" alt="Galera 3" width="300"/>
+</div>
+
+Fotos do projeto: 
+
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo1.jpeg" alt="Analizador 1" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo2.jpeg" alt="Analizador 2" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" alt="Analizador 3" width="300"/>
+</div>
+
+---
+
 ## 📊 Resultados
  
 Os resultados parciais mostraram variações consistentes na temperatura ao longo do dia e estabilidade relativa na umidade do solo. A análise estatística permitiu identificar tendências diárias e valores atípicos pontuais, evidenciando a confiabilidade dos sensores e a precisão do sistema embarcado. A integração entre hardware acessível e métodos estatísticos demonstrou-se eficaz para monitoramento ambiental replicável, com potencial para aplicações em educação científica, gestão de irrigação e sustentabilidade agrícola.
