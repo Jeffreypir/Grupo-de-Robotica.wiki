@@ -63,4 +63,19 @@ Analisar como o Arduino pode integrar diferentes áreas do conhecimento através
 Os resultados obtidos a partir da aplicação dos projetos interdisciplinares evidenciaram avanços significativos no desenvolvimento de habilidades técnicas e socioemocionais dos estudantes. A prática com o Arduino permitiu que os participantes compreendessem conceitos fundamentais de programação, circuitos elétricos, sensores e atuadores, de forma contextualizada e aplicada. Observou-se que a abordagem baseada em problemas e prototipagem favoreceu o pensamento crítico, a resolução de desafios e a experimentação como parte do processo de aprendizagem.
 Além dos aspectos técnicos, destacou-se o fortalecimento de competências interpessoais, como a cooperação, a comunicação e o trabalho colaborativo. Essa integração de saberes contribuiu para a compreensão da robótica como uma ferramenta transversal, capaz de unir conteúdos de matemática, física, informática e educação ambiental.
 
+---
+
+## 📚 Referências
+
+* SILVA, Leonardo; CARVALHO, Felipe. *Pensando a Robótica na Educação Básica*. Revista de Investigação e Divulgação em Educação Matemática, 2019.
+* CAMARGO, Fausto; DAROS, Thuinie. *A sala de aula digital: estratégias pedagógicas para fomentar o aprendizado ativo, on-line e híbrido.* Penso, 2021.
+* NETO, Arlindo; OLIVEIRA, Yan. *Eletrônica Analógica e Digital Aplicada à IoT.* Alta Books, 2019.
+* DEITEL, Paul; DEITEL, Harvey. *C: Como Programar.* Pearson, 2011.
+* MCROBERTS, Michael. *Arduino: Guia do Programador.* Novatec, 2011.
+* KERNIGHAN, Brian; RITCHIE, Dennis. *The C Programming Language.* Prentice Hall, 1988.
+* STROUSTRUP, Bjarne. *The C++ Programming Language.* Addison-Wesley, 2013.
+* MARTIN, Robert C. *Código Limpo: Habilidades Práticas do Agile Software.* Alta Books, 2019.
+
+---
+
 </div>
