@@ -30,31 +30,31 @@ Analisar como o Arduino pode integrar diferentes áreas do conhecimento através
 
 ## 📑 Evidências
 
-Estudantes desenvolvendo o projeto: 
-<div style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera1.jpg" alt="Galera 1" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera2.jpg" alt="Galera 2" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera3.jpg" alt="Galera 3" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera4.jpg" alt="Galera 4" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera5.jpg" alt="Galera 5" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera6.jpg" alt="Galera 6" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera7.jpg" alt="Galera 7" width="300"/>
+<p><strong>Estudantes desenvolvendo o projeto:</strong></p>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera1.jpg" width="250" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25);" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera2.jpg" width="250" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25);" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera3.jpg" width="250" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25);" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera4.jpg" width="250" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25);" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera5.jpg" width="250" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25);" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera6.jpg" width="250" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25);" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/galera7.jpg" width="250" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25);" />
 </div>
 
+---
+<p><strong>Fotos dos projetos:</strong></p>
 
-Fotos dos projetos: 
-
-
-<div style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoPerfil.jpeg" alt="Anima 1" width="200" height="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoFrente.jpeg" alt="Anima 2" width="200" height="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoTras.jpeg" alt="Anima 3" width="200" height="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/CircuitoMao.jpeg" alt="Mao 1" width="200" height="300">
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoArduino.jpeg" alt="Mao 2" width="200" height="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoEAranha.jpeg" alt="Mao 3" width="200" height="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo1.jpeg" alt="Analizador 1" width="200" height="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo2.jpeg" alt="Analizador 2" width="200" height="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" alt="Analizador 3" width="200" height="300"/>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoPerfil.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoFrente.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/AnimatronicoTras.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/CircuitoMao.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoArduino.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/MaoEAranha.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo1.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo2.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" width="200" height="280" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.25); object-fit: cover;" />
 </div>
 
 ---
