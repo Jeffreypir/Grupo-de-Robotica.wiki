@@ -47,12 +47,14 @@ Estudantes desenvolvendo o projeto:
   <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/galera3.jpg" alt="Galera 3" width="300"/>
 </div>
 
+---
 Fotos do projeto: 
 
 <div style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo1.jpeg" alt="Analizador 1" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo2.jpeg" alt="Analizador 2" width="300"/>
-  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" alt="Analizador 3" width="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo1.jpeg" alt="Analizador 1" width="200" height="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo2.jpeg" alt="Analizador 2" width="200" height="300"/>
+  <img src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Analizador_Solo/AnalizadorSolo3.jpeg" alt="Analizador 3" width="200" height="300"/>
+
 </div>
 
 ---
@@ -60,6 +62,21 @@ Fotos do projeto:
 ## 📊 Resultados
  
 Os resultados parciais mostraram variações consistentes na temperatura ao longo do dia e estabilidade relativa na umidade do solo. A análise estatística permitiu identificar tendências diárias e valores atípicos pontuais, evidenciando a confiabilidade dos sensores e a precisão do sistema embarcado. A integração entre hardware acessível e métodos estatísticos demonstrou-se eficaz para monitoramento ambiental replicável, com potencial para aplicações em educação científica, gestão de irrigação e sustentabilidade agrícola.
+
+---
+
+## 📚 Referências
+
+* SILVA, Leonardo; CARVALHO, Felipe. *Pensando a Robótica na Educação Básica*. Revista de Investigação e Divulgação em Educação Matemática, 2019.
+* CAMARGO, Fausto; DAROS, Thuinie. *A sala de aula digital: estratégias pedagógicas para fomentar o aprendizado ativo, on-line e híbrido.* Penso, 2021.
+* NETO, Arlindo; OLIVEIRA, Yan. *Eletrônica Analógica e Digital Aplicada à IoT.* Alta Books, 2019.
+* DEITEL, Paul; DEITEL, Harvey. *C: Como Programar.* Pearson, 2011.
+* MCROBERTS, Michael. *Arduino: Guia do Programador.* Novatec, 2011.
+* KERNIGHAN, Brian; RITCHIE, Dennis. *The C Programming Language.* Prentice Hall, 1988.
+* STROUSTRUP, Bjarne. *The C++ Programming Language.* Addison-Wesley, 2013.
+* MARTIN, Robert C. *Código Limpo: Habilidades Práticas do Agile Software.* Alta Books, 2019.
+
+---
 
 </div>
 
