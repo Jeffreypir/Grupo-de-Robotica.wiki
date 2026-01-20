@@ -87,6 +87,14 @@ T = (0{,}75 - 0{,}5)\times 100 = 25~^\circ\text{C}
 
 Esta simulação foi criada no Tinkercad Circuits para demonstrar o funcionamento do sensor em ambiente virtual, permitindo testes sem hardware físico.
 
+<a href="https://www.tinkercad.com/things/2pp3MzqItBJ-sensortmp36?sharecode=yrUiBAC32jY7pBIiFBvuJY7pBIiFBvuJFFekjvIsDpg71GW5DdEtFQ">
+  <img 
+    src="https://github.com/Jeffreypir/Grupo-de-Robotica/blob/main/Fotos_Arduino_Ensino/SensorTMP36.png"
+    alt="Abrir simulação no Tinkercad"
+    width="500"
+  >
+</a>
+
 📌 Link da Simulação
 
 [Abrir simulação no Tinkercad](https://www.tinkercad.com/things/2pp3MzqItBJ-sensortmp36?sharecode=yrUiBAC32jY7pBIiFBvuJFFekjvIsDpg71GW5DdEtFQ)
