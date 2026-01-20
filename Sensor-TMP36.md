@@ -92,11 +92,7 @@ Esta simulação foi criada no Tinkercad Circuits para demonstrar o funcionament
 [Abrir simulação no Tinkercad](https://www.tinkercad.com/things/2pp3MzqItBJ-sensortmp36?sharecode=yrUiBAC32jY7pBIiFBvuJFFekjvIsDpg71GW5DdEtFQ)
 
 ---
-<iframe 
-  src="https://www.tinkercad.com/things/2pp3MzqItBJ-sensortmp36?sharecode=yrUiBAC32jY7pBIiFBvuJFFekjvIsDpg71GW5DdEtFQ"
-  width="100%" 
-  height="600">
-</iframe>
+
 
 
 
