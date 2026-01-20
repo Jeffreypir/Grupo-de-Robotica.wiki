@@ -83,6 +83,13 @@ T = (0{,}75 - 0{,}5)\times 100 = 25~^\circ\text{C}
   Em ( 0 °C ), a tensão de saída já é **0,5 V**, garantindo leitura positiva mesmo para temperaturas negativas.
 
 ---
+🔬 Simulação do Sensor (Tinkercad)
+
+Esta simulação foi criada no Tinkercad Circuits para demonstrar o funcionamento do sensor em ambiente virtual, permitindo testes sem hardware físico.
+
+📌 Link da Simulação
+
+[Abrir simulação no Tinkercad](https://www.tinkercad.com/things/2pp3MzqItBJ-sensortmp36?sharecode=yrUiBAC32jY7pBIiFBvuJFFekjvIsDpg71GW5DdEtFQ)
 
 
 
