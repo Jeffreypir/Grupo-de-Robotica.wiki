@@ -80,7 +80,7 @@ T = (0{,}75 - 0{,}5)\times 100 = 25~^\circ\text{C}
   Cada aumento de **1 °C** provoca um aumento de **0,01 V** na saída.
 
 * **Offset de 500 mV**
-  Em ( 0~^\circ\text{C} ), a tensão de saída já é **0,5 V**, garantindo leitura positiva mesmo para temperaturas negativas.
+  Em ( 0 °C ), a tensão de saída já é **0,5 V**, garantindo leitura positiva mesmo para temperaturas negativas.
 
 ---
 
