@@ -120,9 +120,8 @@ sequenceDiagram
     end
     HC-SR04->>Arduino: Pulso ECHO (proporcional à distância)
     Note right of Arduino: `pulseIn()` mede o tempo de resposta
-
+```
 ### 🔬 Simulação do Sensor
+Um simulação do sensor pode ser encontrada no link abaixo:
 
 [▶️ Abrir simulação interativa no Tinkercad](https://www.tinkercad.com/things/8srqs2aSiMx-projetodetectordistanciaparte1)
-
-```
