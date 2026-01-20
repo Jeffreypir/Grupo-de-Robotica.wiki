@@ -14,7 +14,7 @@
     - [🎨 Cor TCS230/TCS3200](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensor-Cor-TCS230)
     - [💧 TDS V1.0](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/TDS-v1.0)
       - [🌊 TDS e Poluição Marinha](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Tds-Polui%C3%A7%C3%A3o-Marinha)
-    -[🌡️ TMP36](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensor-TMP36)
+    - [🌡️ TMP36](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensor-TMP36)
 
 ### 🤖 Projetos
 
