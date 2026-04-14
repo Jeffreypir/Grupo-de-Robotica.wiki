@@ -57,3 +57,5 @@
 
 #### 🔸 Visão computacional com embarcados: projeto alarme
 - [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe)
+#### 🔸 Gramática e sintaxe na engenharia de prompts
+- [Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-gram%C3%A1tica-e-sintaxe-na-engenharia-de-prompts)
