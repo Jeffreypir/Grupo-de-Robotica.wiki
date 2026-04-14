@@ -12,7 +12,7 @@
 
 | 🧠 Como LLMs Processam Texto | 📊 Impacto na Qualidade | ⚡ Eficiência de Tokens |
 |:---------------------------:|:----------------------:|:----------------------:|
-| Modelos usam atenção e embeddings para entender relações entre palavras | Estudos mostram que prompts gramaticalmente corretos têm **até 40% mais precisão** | Boa sintaxe reduz número de tokens, diminuindo custos e latência |
+| <div align="left"> Modelos usam atenção e embeddings para entender relações entre palavras </div> | <div align="left"> Estudos mostram que prompts gramaticalmente corretos têm **até 40% mais precisão** </div> | <div align="left"> Boa sintaxe reduz número de tokens, diminuindo custos e latência </div>|
 
 ### Fluxo do Prompt Eficaz
 
@@ -28,8 +28,8 @@ Prompt Bem Estruturado → Parse Correto → Embeddings Precisos → Atenção F
 
 | ❌ Ruim (Sem pontuação) | ✅ Bom (Com pontuação) |
 |:----------------------:|:----------------------:|
-| "analise os dados de vendas do mês passado e me diga se aumentou ou diminuiu compare com o mês anterior e também me mostre os produtos que mais venderam e os que menos venderam" | "Analise os dados de vendas do mês passado. Responda:<br>1. O volume aumentou ou diminuiu? Compare com o mês anterior.<br>2. Quais foram os 5 produtos mais vendidos?<br>3. Quais foram os 5 produtos menos vendidos?" |
-| **Problema:** O modelo não identifica claramente as sub-tarefas | **Benefício:** Estrutura clara, cada instrução é processada separadamente |
+| <div align="left">"analise os dados de vendas do mês passado e me diga se aumentou ou diminuiu compare com o mês anterior e também me mostre os produtos que mais venderam e os que menos venderam"</div> | <div align="left">"Analise os dados de vendas do mês passado. Responda:<br>1. O volume aumentou ou diminuiu? Compare com o mês anterior.<br>2. Quais foram os 5 produtos mais vendidos?<br>3. Quais foram os 5 produtos menos vendidos?"</div> |
+| <div align="left">**Problema:** O modelo não identifica claramente as sub-tarefas</div> | <div align="left">**Benefício:** Estrutura clara, cada instrução é processada separadamente</div> ||
 
 ### 2️⃣ Tempo Verbal e Modo
 
@@ -46,8 +46,8 @@ Prompt Bem Estruturado → Parse Correto → Embeddings Precisos → Atenção F
 
 | ❌ Ambiguidade | ✅ Especificidade |
 |:--------------:|:-----------------:|
-| "Crie resumo de documento" | "Crie um resumo executivo do documento 'relatorio_financeiro_Q4.pdf'" |
-| *Qual documento? Que tipo de resumo?* | *Claro, específico, acionável* |
+|<div align="left">"Crie resumo de documento" </div> | <div align="left">"Crie um resumo executivo do documento 'relatorio_financeiro_Q4.pdf'"</div> |
+| <div align="left">*Qual documento? Que tipo de resumo?*</div> | <div align="left">*Claro, específico, acionável*</div>|
 
 ### 4️⃣ Conjunções e Conectivos
 
@@ -80,8 +80,8 @@ Prompt Bem Estruturado → Parse Correto → Embeddings Precisos → Atenção F
 
 | ❌ Estrutura confusa | ✅ Estrutura SVO padrão |
 |:--------------------:|:-----------------------:|
-| "Os relatórios de vendas do trimestre passado analisar você vai" | "Você vai analisar os relatórios de vendas do trimestre passado" |
-| *Ordem invertida confunde o parser do modelo* | *Ordem direta = processamento mais eficiente* |
+|<div align="left">"Os relatórios de vendas do trimestre passado analisar você vai"</div> |<div align="left"> "Você vai analisar os relatórios de vendas do trimestre passado" </div>|
+|<div align="left"> *Ordem invertida confunde o parser do modelo* </div> | <div align="left">*Ordem direta = processamento mais eficiente*</div> |
 
 ### 📏 Tamanho de Frases e Parágrafos
 
@@ -127,20 +127,20 @@ Com base nos dados abaixo, realize as seguintes operações:
 
 | ❌ Prompt Ruim | ✅ Prompt Bom |
 |:--------------:|:-------------:|
-| "faz email cliente reclamou atraso pedido" | "Escreva um e-mail profissional para um cliente que está reclamando de atraso na entrega do pedido #12345. O tom deve ser empático e a mensagem deve incluir um pedido de desculpas e uma solução." |
-| *Resultado: Resposta incoerente ou incompleta* | *Resultado: E-mail completo, estruturado, profissional* |
+| <div align="left"> "faz email cliente reclamou atraso pedido" </div> | <div align="left"> "Escreva um e-mail profissional para um cliente que está reclamando de atraso na entrega do pedido #12345. O tom deve ser empático e a mensagem deve incluir um pedido de desculpas e uma solução." </div>|
+| <div align="left"> *Resultado: Resposta incoerente ou incompleta* </div> | <div align="left"> *Resultado: E-mail completo, estruturado, profissional* </div> |
 
 ### Cenário 2: Análise de Dados
 
 | ❌ Ruim | ✅ Bom |
 |:-------:|:------:|
-| "dados vendas mês o que mostra" | "Com base na tabela de vendas abaixo, identifique: (1) o mês com maior faturamento, (2) o produto mais vendido, e (3) a tendência geral (crescimento, queda ou estabilidade). Justifique cada resposta com números." |
+|<div align="left"> "dados vendas mês o que mostra" </div> | <div align="left"> "Com base na tabela de vendas abaixo, identifique: (1) o mês com maior faturamento, (2) o produto mais vendido, e (3) a tendência geral (crescimento, queda ou estabilidade). Justifique cada resposta com números." </div> |
 
 ### Cenário 3: Geração de Código
 
 | ❌ Ruim | ✅ Bom |
 |:-------:|:------:|
-| "faz função soma lista" | "Crie uma função em Python chamada 'somar_elementos' que recebe uma lista de números inteiros e retorna a soma de todos os elementos. Inclua type hints, docstring e um exemplo de uso." |
+|<div align="left"> "faz função soma lista" </div> | <div align="left"> "Crie uma função em Python chamada 'somar_elementos' que recebe uma lista de números inteiros e retorna a soma de todos os elementos. Inclua type hints, docstring e um exemplo de uso." </div> |
 
 ---
 
