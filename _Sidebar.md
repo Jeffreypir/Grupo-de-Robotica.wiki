@@ -56,4 +56,4 @@
   - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/M%C3%A3o-Rob%C3%B3tica-Sustent%C3%A1vel#-estrutura-de-funcionamento)
 
 #### 🔸 Visão computacional com embarcados: projeto alarme
-- [📐 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe)
+- [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe)
