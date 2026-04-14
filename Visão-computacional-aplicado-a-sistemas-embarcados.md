@@ -314,9 +314,9 @@ projeto-alarme/
 
 Este projeto está sob licença MIT. Sinta-se livre para usar, modificar e distribuir.
 
----
+**📸 Instagram:** [@jefferson.0_1](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1) | **📅 Versão:** 1.0 | **🚀 Projeto de Alarme com MediaPipe**
 
-**📧 Contanto:** Seu Email | **📅 Versão:** 1.0 | **🚀 Projeto de Alarme com MediaPipe**
+---
 
 *Documentação completa para implementação do sistema de detecção de sonolência*
 
