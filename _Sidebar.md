@@ -54,3 +54,6 @@
 - [💻 Programação](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Programa%C3%A7%C3%A3o-Analizador-de-%C3%81gua#-programa%C3%A7%C3%A3o)
   - [📦 Bibliotecas, Variáveis e Macros](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/M%C3%A3o-Rob%C3%B3tica-Sustent%C3%A1vel#-bibliotecas-vari%C3%A1veis-e-macros)
   - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/M%C3%A3o-Rob%C3%B3tica-Sustent%C3%A1vel#-estrutura-de-funcionamento)
+
+#### Visão computacional com embarcados: projeto alarme
+- [📐 Design e Circuitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe)
