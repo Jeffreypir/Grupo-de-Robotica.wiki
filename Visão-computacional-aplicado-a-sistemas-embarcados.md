@@ -144,7 +144,7 @@ void loop() {
 
 ---
 
-## 🐍 Código Python Completo
+## 🐍 Código Python
 
 > ⚠️ **Importante:** Altere a porta serial `'COM3'` para a porta do seu Arduino (ex: `'COM4'`, `'/dev/ttyUSB0'` no Linux).
 
