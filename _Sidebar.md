@@ -57,7 +57,8 @@
 
 #### 🔸 Visão computacional com embarcados: projeto alarme
 - [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe)
-   - [🏗️ Arquitetura do Sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados/_edit#%EF%B8%8F-arquitetura-do-sistema)
+
+   - [🏗️ Arquitetura do Sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#%EF%B8%8F-arquitetura-do-sistema)
 
   - [📦 Instalação das Bibliotecas](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados/_edit#-instala%C3%A7%C3%A3o-das-bibliotecas)
 
