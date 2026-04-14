@@ -65,5 +65,13 @@
   
   - [🐍 Código Python](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados/_edit#-c%C3%B3digo-python)
   - [⚙️ Parâmetros Ajustáveis](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados/_edit#%EF%B8%8F-par%C3%A2metros-ajust%C3%A1veis)
+
 #### 🔸 Gramática e sintaxe na engenharia de prompts
 - [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-gram%C3%A1tica-e-sintaxe-na-engenharia-de-prompts)
+  - [🎯 Por que Gramática e Sintaxe Importam para IA?](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-por-que-gram%C3%A1tica-e-sintaxe-importam-para-ia)
+  - [📖 Elementos Gramaticais que Transformam Prompts](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-elementos-gramaticais-que-transformam-prompts)
+  - [🏗️ Estrutura Sintática para Prompts Eficazes](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#%EF%B8%8F-estrutura-sint%C3%A1tica-para-prompts-eficazes)
+  - [⚖️ Comparação Direta: Antes e Depois](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#%EF%B8%8F-compara%C3%A7%C3%A3o-direta-antes-e-depois)
+  - [🤖 Automação com Prompts Estruturados](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-automa%C3%A7%C3%A3o-com-prompts-estruturados)
+  - [📊 Gerenciamento de Prompts em Escala](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-gerenciamento-de-prompts-em-escala)
+  - [⭐ Melhores Práticas: Gramática e Sintaxe](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-melhores-pr%C3%A1ticas-gram%C3%A1tica-e-sintaxe)
