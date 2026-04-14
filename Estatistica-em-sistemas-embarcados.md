@@ -77,7 +77,7 @@ float calcularDesvioPadrao(float samples[], float media, byte n) {
 | Q1 (25º percentil) | Q2 (Mediana - 50º percentil) | Q3 (75º percentil) | IQR (Intervalo Interquartil) |
 |:------------------:|:---------------------------:|:------------------:|:---------------------------:|
 | Valor abaixo do qual estão 25% dos dados | Valor central do conjunto ordenado | Valor abaixo do qual estão 75% dos dados | Medida de dispersão robusta (resistente a outliers) |
-| **Q₁ = x₍ₙ/₄₎** | **Q₂ = x₍ₙ₊₁/₂₎** (se n ímpar)<br>**ou**<br>**(x₍ₙ/₂₎ + x₍ₙ/₂₊₁₎)/2** (se n par) | **Q₃ = x₍₃ₙ/₄₎** | **IQR = Q₃ - Q₁** |
+| $Q_1 = x_{\left(\frac{n}{4}\right)}$ |$Q_2 = x_{\left(\frac{n+1}{2}\right)} \, \text{se n é par} \, \text{ou} \, x_{\left(\frac{n+1}{2}\right)} $  | **Q₃ = x₍₃ₙ/₄₎** | **IQR = Q₃ - Q₁** |
 
 > ✅ **Vantagem no Arduino:** Cálculos otimizados com pouca memória, usando Bubble Sort para ordenação dos arrays (n máximo = 8).
 
