@@ -90,16 +90,19 @@ pip install mediapipe
 pip install pyserial
 pip install numpy
 pip install scipy
+```
 
+```bash
 # Caso queira usar o gerenciado de pacotes de sua distribuição
 # Sistemas derivados do debian 
 sudo apt update && apt upgrade 
 sudo apt install python-nome_pacote
+```
 
+```bash
 # Sistemas derivados do arch linux 
 sudo pacman -S python-nome_pacote
 ```
-
 ### Passos para instalação
 
 | Passo | Ação |
