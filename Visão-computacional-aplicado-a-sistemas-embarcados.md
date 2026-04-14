@@ -91,7 +91,7 @@ pip install pyserial
 pip install numpy
 pip install scipy
 
-# Caso não queira usar o gerenciado de pacotes de sua distribuição
+# Caso queira usar o gerenciado de pacotes de sua distribuição
 # Sistemas derivados do debian 
 sudo apt update && apt upgrade 
 sudo apt install python-nome_pacote
