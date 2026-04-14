@@ -1,4 +1,4 @@
-# 🚨 Sistema de Alarme com MediaPipe
+# 🚨 Sistema de Alarme com MediaPipe e Arduino
 
 **Detecção de Sonolência + Alarme Arduino** | `v1.0` | `Python + Arduino + MediaPipe`
 
@@ -90,6 +90,14 @@ pip install mediapipe
 pip install pyserial
 pip install numpy
 pip install scipy
+
+# Caso não queira usar o gerenciado de pacotes de sua distribuição
+# Sistemas derivados do debian 
+sudo apt update && apt upgrade 
+sudo apt install python-nome_pacote
+
+# Sistemas derivados do arch linux 
+sudo pacman -S python-nome_pacote
 ```
 
 ### Passos para instalação
@@ -312,13 +320,11 @@ projeto-alarme/
 
 ## 📄 Licença
 
-Este projeto está sob licença MIT. Sinta-se livre para usar, modificar e distribuir.
+**📜 Licença GPL-3.0:** Este projeto está sob licença GNU General Public License v3.0. Você pode usar, modificar e distribuir, desde que mantenha a mesma licença e os créditos ao autor original.
 
 **📸 Instagram:** [@jefferson.0_1](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1) | **📅 Versão:** 1.0 | **🚀 Projeto de Alarme com MediaPipe**
 
 ---
-
-*Documentação completa para implementação do sistema de detecção de sonolência*
 
 
 
