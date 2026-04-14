@@ -26,7 +26,7 @@ $$
 \bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i = \frac{x_1 + x_2 + \cdots + x_n}{n}
 $$
 
-*Onde  $\bar{x}$ é a média, $x_i$ são os valores e $n$ o número de observações*
+Onde  $\bar{x}$ é a média, $x_i$ são os valores e $n$ o número de observações
 
 </div>
 
