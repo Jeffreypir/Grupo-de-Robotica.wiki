@@ -50,6 +50,36 @@ Arduino Uno          Buzzer
 ```
 
 ---
+## 🏗️ Arquitetura do Sistema
+
+```mermaid
+flowchart TB
+    subgraph Entrada
+        A[Webcam] --> B[Captura de Frame]
+    end
+    
+    subgraph Processamento
+        B --> C[MediaPipe Face Mesh]
+        C --> D[Detectar Pontos dos Olhos]
+        D --> E[Calcular EAR]
+        E --> F{EAR < Limiar?}
+    end
+    
+    subgraph Decisão
+        F -->|Sim| G[Incrementar Contador]
+        F -->|Não| H[Zerar Contador]
+        G --> I{Contador >= Frames?}
+        I -->|Sim| J[Ativar Alarme]
+        I -->|Não| K[Continuar Monitorando]
+        H --> K
+    end
+    
+    subgraph Saída
+        J --> L[Enviar '1' via Serial]
+        L --> M[Buzzer Arduino Liga]
+        K --> B
+    end
+```
 
 ## 📦 Instalação das Bibliotecas
 
@@ -241,6 +271,30 @@ arduino.close()
 
 > 💡 **Dica:** Aumente `FRAMES_FECHADOS` para evitar falsos positivos com piscadas normais (piscada dura ~3-4 frames).
 
+---
+
+## 📈 Fluxo de Detecção de Sonolência
+```mermaid
+stateDiagram-v2
+    [*] --> Monitorando
+    
+    Monitorando --> OlhosAbertos: EAR >= Limiar
+    OlhosAbertos --> Monitorando: Frame Seguinte
+    
+    Monitorando --> ContagemPiscada: EAR < Limiar
+    ContagemPiscada --> ContagemPiscada: EAR < Limiar<br/>Contador++
+    ContagemPiscada --> Monitorando: EAR >= Limiar<br/>Contador < Frames
+    
+    ContagemPiscada --> SonolenciaDetectada: Contador >= Frames
+    SonolenciaDetectada --> AlarmeAtivado: Envia '1' para Arduino
+    
+    AlarmeAtivado --> Monitorando: EAR >= Limiar<br/>Envia '0' para Arduino
+    
+    note right of SonolenciaDetectada
+        Frames padrão: 15
+        (~0.5 segundos a 30fps)
+    end note
+```
 ---
 
 ## 🧪 Como Testar o Sistema
