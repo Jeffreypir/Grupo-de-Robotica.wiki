@@ -270,31 +270,6 @@ arduino.close()
 | `max_num_faces` | 1 | Número máximo de faces detectadas |
 
 > 💡 **Dica:** Aumente `FRAMES_FECHADOS` para evitar falsos positivos com piscadas normais (piscada dura ~3-4 frames).
-
----
-
-## 📈 Fluxo de Detecção de Sonolência
-```mermaid
-stateDiagram-v2
-    [*] --> Monitorando
-    
-    Monitorando --> OlhosAbertos: EAR >= Limiar
-    OlhosAbertos --> Monitorando: Frame Seguinte
-    
-    Monitorando --> ContagemPiscada: EAR < Limiar
-    ContagemPiscada --> ContagemPiscada: EAR < Limiar<br/>Contador++
-    ContagemPiscada --> Monitorando: EAR >= Limiar<br/>Contador < Frames
-    
-    ContagemPiscada --> SonolenciaDetectada: Contador >= Frames
-    SonolenciaDetectada --> AlarmeAtivado: Envia '1' para Arduino
-    
-    AlarmeAtivado --> Monitorando: EAR >= Limiar<br/>Envia '0' para Arduino
-    
-    note right of SonolenciaDetectada
-        Frames padrão: 15
-        (~0.5 segundos a 30fps)
-    end note
-```
 ---
 
 ## 🧪 Como Testar o Sistema
