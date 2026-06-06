@@ -1,6 +1,6 @@
-# 🚨 Sistema de Alarme com MediaPipe e Arduino
+# 🚨 Sistema de Alarme com MediaPipe, Arduino e Sensor biométrico
 
-**Detecção de Sonolência + Alarme Arduino** | `v1.0` | `Python + Arduino + MediaPipe`
+**Detecção de Sonolência + Alarme Arduino** | `v1.0` | `Python + Arduino + MediaPipe + sensor biométrico`
 
 ---
 
