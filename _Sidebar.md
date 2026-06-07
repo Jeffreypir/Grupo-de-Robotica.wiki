@@ -56,11 +56,13 @@
 
 #### 🔸 Visão computacional com embarcados: projeto alarme
 - [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe-e-arduino)
+   - [🧮 Fundamentos Matemáticos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe-e-arduino)
+   - [🔧 Hardware Necessário](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-hardware-necess%C3%A1rio)
    - [🏗️ Arquitetura do Sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#%EF%B8%8F-arquitetura-do-sistema)
   - [📦 Instalação das Bibliotecas](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-instala%C3%A7%C3%A3o-das-bibliotecas)
   - [🟢 Código do Arduino](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-c%C3%B3digo-do-arduino)
   - [🐍 Código Python](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-c%C3%B3digo-python)
-  - [⚙️ Parâmetros Ajustáveis](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#%EF%B8%8F-par%C3%A2metros-ajust%C3%A1veis)
+  - [⚙️ Parâmetros Ajustáveis para os testes](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#%EF%B8%8F-par%C3%A2metros-ajust%C3%A1veis-para-os-testes)
 
 #### 🔸 Gramática e sintaxe na engenharia de prompts
 - [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-gram%C3%A1tica-e-sintaxe-na-engenharia-de-prompts)
