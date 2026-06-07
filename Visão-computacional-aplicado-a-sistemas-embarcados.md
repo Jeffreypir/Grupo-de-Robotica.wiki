@@ -314,7 +314,7 @@ flowchart LR
 | Parâmetro | Valor Padrão | Efeito |
 |-----------|--------------|--------|
 | `EAR_THRESHOLD` | 0.25 | Quanto menor, mais fechado precisa estar o olho para contar |
-| `FRAMES_FECHADOS` | 15 | ≈ 0,5 s a 30 fps — aumentar reduz falsos positivos |
+| `FRAMES_FECHADOS` | 15 | ≈ 0,5 s a 30 fps — aumentar pode reduzir falsos positivos |
 | `BPM_MIN` | 50 | Abaixo → bradycardia, alerta fisiológico |
 | `BPM_MAX` | 120 | Acima → taquicardia, alerta fisiológico |
 | `SPO2_MIN` | 94 | Abaixo → hipóxia, alerta fisiológico |
