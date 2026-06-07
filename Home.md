@@ -24,7 +24,7 @@ Aqui você encontrará todo o conteúdo técnico, os conceitos abordados, os sen
 > Use o menu lateral ou clique abaixo para explorar nossa Wiki:
 
 - [📚 Introdução aos Conceitos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Introdu%C3%A7%C3%A3o)
-- [📡 Sensores: TCRT5000, Ultrassônico, TDS](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensores)
+- [📡 Sensores](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Sensores)
 
 ---
 
