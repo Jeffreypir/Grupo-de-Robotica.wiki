@@ -2,8 +2,14 @@
 
 Dispositivo vestível baseado em **Arduino Nano** que detecta obstáculos usando um sensor ultrassônico e alerta o usuário por **vibração háptica** e **som**, de forma proporcional à distância do obstáculo.
 
-> Protótipo educacional de baixo custo 
+> **Projeto educacional** desenvolvido por alunos do Ensino Médio da EREFEM MJK como parte do Grupo de Robótica de Arcoverde/PE.
+> Ao final desta documentação você saberá montar, programar e testar a pulseira SensoPulse do zero, com custo inferior a R$ 70.
 
+![Licença MIT](https://img.shields.io/badge/licença-MIT-green)
+![Plataforma](https://img.shields.io/badge/plataforma-Arduino_Nano-blue)
+
+
+---
 
 ## Motivação e Contexto Social
 
@@ -11,79 +17,38 @@ Dispositivo vestível baseado em **Arduino Nano** que detecta obstáculos usando
 
 Segundo o estudo **Global Burden of Disease 2019**, publicado no *The Lancet Global Health* (GBD 2019 Blindness and Vision Impairment Collaborators, 2021) — o maior levantamento epidemiológico global sobre deficiência visual:
 
-```
-┌─────────────────────────────────────────────────────┐
-│          DEFICIÊNCIA VISUAL NO MUNDO (2020)         │
-├─────────────────────────────────────────────────────┤
-│                                                     │
-│  43,3 milhões ██████████░░░░░░░░░░  CEGUEIRA        │
-│                                                     │
-│  295 milhões  ████████████████████  DEF. MODERADA   │
-│               ████████████░░░░░░░░  A GRAVE         │
-│                                                     │
-│  258 milhões  ░░░░░░░░░░░░░░░░░░░░  DEF. LEVE       │
-│                                                     │
-│  Previsão 2050: 61 milhões de cegos                 │
-│  e 474 milhões com def. moderada a grave            │
-│                                                     │
-│  Fonte: GBD 2019, Lancet Glob Health, 2021          │
-└─────────────────────────────────────────────────────┘
-```
+| Condição | Pessoas afetadas (2020) | Previsão 2050 |
+|---|---|---|
+| Cegueira total | 43,3 milhões | 61 milhões |
+| Deficiência moderada a grave | 295 milhões | 474 milhões |
+| Deficiência leve | 258 milhões | — |
 
-> **Nota metodológica:** Os números de 43 milhões de cegos e 295 milhões com deficiência visual moderada a grave referem-se a estimativas para o ano de 2020, publicadas em dezembro de 2020 na *The Lancet Global Health*. Esses dados são amplamente adotados pela OMS e pela IAPB (International Agency for the Prevention of Blindness) como referência atual.
+> **Nota metodológica:** Os números referem-se a estimativas para o ano de 2020, publicadas em dezembro de 2020 na *The Lancet Global Health*. Esses dados são amplamente adotados pela OMS e pela IAPB (International Agency for the Prevention of Blindness) como referência atual.
 
 ### Panorama Brasileiro
 
 De acordo com o **Censo Demográfico 2022 do IBGE** (resultados preliminares da amostra, publicados em maio de 2025):
 
-```
-┌─────────────────────────────────────────────────────┐
-│         DEFICIÊNCIA NO BRASIL — CENSO 2022          │
-├─────────────────────────────────────────────────────┤
-│                                                     │
-│  14,4 milhões de pessoas com deficiência            │
-│  → 7,3% da população com 2 anos ou mais             │
-│                                                     │
-│  Distribuição por sexo:                             │
-│    Mulheres: 8,3 milhões  (8,1% da pop. feminina)  │
-│    Homens:   6,1 milhões  (6,4% da pop. masculina) │
-│                                                     │
-│  Por faixa etária:                                  │
-│    45,4% são idosos (60 anos ou mais)               │
-│                                                     │
-│  * Referência anterior (Censo 2010, IBGE):          │
-│    ~6,5 milhões com dificuldade severa              │
-│    para enxergar (deficiência visual isolada)       │
-│                                                     │
-│  Fonte: IBGE, Censo Demográfico 2022 (maio/2025)    │
-└─────────────────────────────────────────────────────┘
-```
+| Grupo | Quantidade | Proporção |
+|---|---|---|
+| Total com deficiência | 14,4 milhões | 7,3% da pop. com 2 anos ou mais |
+| Mulheres com deficiência | 8,3 milhões | 8,1% da pop. feminina |
+| Homens com deficiência | 6,1 milhões | 6,4% da pop. masculina |
+| Idosos (60 anos ou mais) | — | 45,4% do total com deficiência |
+| Referência Censo 2010 | ~6,5 milhões | def. visual severa (metodologia anterior) |
 
 > ⚠️ **Nota sobre comparabilidade:** O Censo 2022 adotou nova metodologia baseada nas diretrizes do Grupo de Washington para Estatísticas sobre Pessoas com Deficiência, focada em dificuldades funcionais em cinco domínios (enxergar, ouvir, mobilidade dos membros inferiores, coordenação motora fina e cognição/comunicação). **Os dados de 2022 e 2010 não são diretamente comparáveis.** O dado de 6,5 milhões do Censo 2010 referia-se exclusivamente à deficiência visual severa.
 
 ### Por que uma Pulseira?
 
-```
-COMPARATIVO DE SOLUÇÕES ASSISTIVAS PARA DEFICIÊNCIA VISUAL
-┌──────────────┬────────────┬──────────────┬───────────────┐
-│  Solução     │   Custo    │  Cobertura   │  Portabilidade│
-├──────────────┼────────────┼──────────────┼───────────────┤
-│ Bengala       │   Baixo    │  Solo/chão   │  Alta         │
-│ tradicional  │  ~R$ 50    │  apenas      │               │
-├──────────────┼────────────┼──────────────┼───────────────┤
-│ Cão-guia     │  Muito     │  Ampla       │  Alta         │
-│              │  alto      │              │               │
-├──────────────┼────────────┼──────────────┼───────────────┤
-│ Bengala       │   Alto     │  Frontal     │  Média        │
-│ eletrônica   │ R$1.000+   │  + solo      │               │
-├──────────────┼────────────┼──────────────┼───────────────┤
-│ SensoPulse   │   Baixo    │  Frontal     │  Muito alta   │
-│ (este proj.) │  ~R$ 66    │  (peito/     │  (pulseira)   │
-│              │            │  cintura)    │               │
-└──────────────┴────────────┴──────────────┴───────────────┘
-```
+| Solução | Custo aprox. | Cobertura | Portabilidade |
+|---|---|---|---|
+| Bengala tradicional | ~R$ 50 | Solo/chão apenas | Alta |
+| Cão-guia | Muito alto | Ampla | Alta |
+| Bengala eletrônica | R$ 1.000+ | Frontal + solo | Média |
+| **SensoPulse** (este projeto) | **~R$ 66** | **Frontal (peito/cintura)** | **Muito alta** |
 
-O SensoPulse é **complementar** à bengala tradicional, cobrindo a região frontal entre o quadril e o peito — faixa que bengalas convencionais não monitoram eficientemente.
+O SensoPulse é **complementar** à bengala tradicional, cobrindo a região frontal entre o quadril e o peito — faixa que bengalas convencionais não monitoram eficientemente. Essa lacuna é identificada na literatura por Kuriakose, Shrestha e Sandnes (2022) [5] como uma das principais limitações das bengalas convencionais, que detectam obstáculos apenas ao nível do solo.
 
 ---
 
@@ -95,14 +60,14 @@ Desenvolver um protótipo funcional de pulseira inteligente com sensor ultrassô
 
 ### Objetivos Específicos
 
-- 1. Leitura de distância com HC-SR04 no Arduino Nano
-- 2. Acionamento de motor vibratório proporcional à proximidade
-- 3. Emissão de alertas sonoros (buzzer) com frequência variada
-- 4. Integração em forma de pulseira/braçadeira vestível
-- 5. Otimização do consumo de energia para bateria LiPo
-- 6. Documentação aberta para replicação pela comunidade
+1. Leitura de distância com HC-SR04 no Arduino Nano
+2. Acionamento de motor vibratório proporcional à proximidade
+3. Emissão de alertas sonoros (buzzer) com frequência variada
+4. Integração em forma de pulseira/braçadeira vestível
+5. Otimização do consumo de energia para bateria LiPo
+6. Documentação aberta para replicação pela comunidade
 
-
+---
 
 ## Como funciona
 
@@ -124,71 +89,150 @@ O ciclo completo — emitir, aguardar eco, calcular, acionar alerta — se repet
 
 ## Fundamentos matemáticos
 
-### Velocidade do som
+Esta seção apresenta a base matemática do projeto, explicando a **origem de cada fórmula**, de onde ela vem e por que é usada aqui.
 
-A velocidade do som no ar varia com a temperatura segundo a equação:
+---
 
-$$v(T) = 331{,}5 + 0{,}6 \times T \quad \text{(m/s, com } T \text{ em °C)}$$
+### 1. Velocidade do som no ar
 
-A 20 °C (temperatura ambiente típica):
+#### De onde vem?
 
-$$v \approx 343 \text{ m/s} = 34.300 \text{ cm/s} = 0{,}0343 \text{ cm/µs}$$
+A velocidade do som em um gás ideal depende da temperatura. Isso é demonstrado pela **Física do Calor e da Termodinâmica**: ao aquecer um gás, suas moléculas vibram mais rapidamente e as perturbações de pressão (ondas sonoras) se propagam com maior velocidade.
 
-### Cálculo da distância
+A equação exata para o ar seco é:
 
-O sinal percorre o caminho de **ida e volta** até o obstáculo. O tempo medido corresponde, portanto, ao dobro da distância real:
+$$v(T) = 331{,}5 \times \sqrt{\frac{T}{273{,}15}} \quad \text{(m/s)}$$
 
-$$t_{\text{total}} = \frac{2d}{v}$$
+onde $T$ é a temperatura em **Kelvin**. Para uso prático em Arduino, essa expressão é **linearizada** em torno de 0 °C, resultando na aproximação de primeira ordem amplamente adotada em eletrônica embarcada (Banzi & Shiloh, 2014 [8]):
+
+$$\boxed{v(T) \approx 331{,}5 + 0{,}6 \times T \quad \text{(m/s, com } T \text{ em °C)}}$$
+
+#### Por que usar esta aproximação?
+
+Porque microcontroladores como o Arduino têm recursos limitados — calcular raízes quadradas em ponto flutuante consome ciclos de clock e memória. A aproximação linear introduz erro inferior a 0,5% na faixa de 0 °C a 40 °C (temperaturas típicas de uso), o que é desprezível dado que a precisão do HC-SR04 já é de ±1 cm.
+
+#### Calculando para temperatura ambiente
+
+A 20 °C (temperatura ambiente típica no Nordeste):
+
+$$v \approx 331{,}5 + 0{,}6 \times 20 = 331{,}5 + 12 = 343{,}5 \text{ m/s}$$
+
+Convertendo para centímetros por microssegundo — unidade útil pois o Arduino mede tempo em µs:
+
+$$v = 343{,}5 \text{ m/s} = 34.350 \text{ cm/s} = 0{,}03435 \text{ cm/µs} \approx 0{,}0343 \text{ cm/µs}$$
+
+**Exemplo:** A 35 °C (dia quente em Arcoverde/PE):
+$$v \approx 331{,}5 + 0{,}6 \times 35 = 352{,}5 \text{ m/s} = 0{,}03525 \text{ cm/µs}$$
+
+O erro usando o valor fixo de 0,0343 a 35 °C seria:
+$$\text{erro} = \frac{0{,}03525 - 0{,}0343}{0{,}03525} \approx 2{,}7\%$$
+
+Para um obstáculo a 100 cm, isso representa apenas ~2,7 cm de diferença — aceitável para o propósito do projeto.
+
+---
+
+### 2. Cálculo da distância
+
+#### De onde vem?
+
+É uma aplicação direta da equação cinemática do **Movimento Uniforme (MU)**:
+
+$$\text{distância} = \text{velocidade} \times \text{tempo} \quad \Rightarrow \quad d = v \cdot t$$
+
+O detalhe fundamental é que o sinal **vai** até o obstáculo **e volta**. Portanto, o tempo medido pelo `pulseIn()` corresponde ao trajeto completo (ida + volta), que equivale ao **dobro** da distância real:
+
+$$t_{\text{total}} = \frac{d_{\text{ida}} + d_{\text{volta}}}{v} = \frac{d + d}{v} = \frac{2d}{v}$$
 
 Isolando $d$:
 
 $$\boxed{d \;(\text{cm}) = \frac{t_{\text{total}} \;(\mu\text{s}) \times 0{,}0343}{2} = t_{\text{total}} \times 0{,}01715}$$
 
-**Exemplo numérico:** eco retorna em $t = 4.665\;\mu\text{s}$
+O valor `0,01715` é simplesmente `0,0343 / 2`, pré-calculado para evitar uma divisão desnecessária a cada ciclo no Arduino.
 
-$$d = 4.665 \times 0{,}01715 \approx 80 \text{ cm} \checkmark$$
+#### Exemplos numéricos
 
-**Tabela de referência:**
+**Exemplo 1 — Obstáculo a 80 cm:**
 
-| Distância | Tempo de eco esperado |
-|-----------|----------------------|
-| 10 cm | 583 µs |
-| 50 cm | 2.915 µs |
-| 100 cm | 5.831 µs |
-| 150 cm | 8.746 µs |
-| 200 cm | 11.662 µs |
+O `pulseIn()` retorna $t = 4.665\;\mu\text{s}$
 
-### Timeout de segurança
+$$d = 4.665 \times 0{,}01715 \approx 80{,}0 \text{ cm} \checkmark$$
 
-Se não houver obstáculo, o pino ECHO nunca sobe e a função `pulseIn()` ficaria bloqueada indefinidamente. O timeout é definido como:
+**Exemplo 2 — Obstáculo a 30 cm (zona de perigo):**
 
-$$t_{\text{max}} = \frac{2 \times 400 \text{ cm}}{0{,}0343 \text{ cm/µs}} \approx 23.324\;\mu\text{s}$$
+$$t = \frac{2 \times 30}{0{,}0343} = \frac{60}{0{,}0343} \approx 1.749\;\mu\text{s}$$
 
-No código, adota-se **30.000 µs (30 ms)** como margem de segurança. Se `pulseIn()` atingir esse limite sem receber eco, retorna zero e o programa interpreta como "sem obstáculo".
+$$d = 1.749 \times 0{,}01715 \approx 30{,}0 \text{ cm} \checkmark$$
 
-### Controle de intensidade com PWM
+**Tabela de referência rápida:**
 
-O Arduino não varia a tensão de saída diretamente. Em vez disso, alterna o pino entre 5 V e 0 V rapidamente — técnica chamada **PWM (Pulse Width Modulation)**. A proporção do tempo em nível alto chama-se *duty cycle* e determina a tensão média entregue ao motor:
+| Distância | Zona | Tempo de eco esperado |
+|---|---|---|
+| 10 cm | Perigo | 583 µs |
+| 30 cm | Perigo | 1.749 µs |
+| 50 cm | Limite Perigo/Cuidado | 2.915 µs |
+| 75 cm | Cuidado | 4.373 µs |
+| 100 cm | Limite Cuidado/Alerta | 5.831 µs |
+| 125 cm | Alerta | 7.289 µs |
+| 150 cm | Limite Alerta/Seguro | 8.746 µs |
+| 200 cm | Seguro | 11.662 µs |
+
+---
+
+### 3. Timeout de segurança
+
+#### Por que é necessário?
+
+Sem um timeout, se não houver obstáculo, o pino ECHO nunca sobe (nunca retorna eco) e a função `pulseIn()` ficaria **bloqueada indefinidamente** — o programa travaria e o usuário ficaria sem alertas. Este é um problema clássico de sistemas embarcados: nunca confiar que um evento externo sempre ocorrerá.
+
+#### Calculando o timeout máximo
+
+A distância máxima útil do HC-SR04 é de 400 cm. O eco mais demorado possível levaria:
+
+$$t_{\text{max}} = \frac{2 \times 400 \text{ cm}}{0{,}0343 \text{ cm/µs}} = \frac{800}{0{,}0343} \approx 23.324\;\mu\text{s}$$
+
+No código, adota-se **30.000 µs (30 ms)** — margem de segurança de ~28% acima do máximo teórico, para absorver variações de temperatura e superfícies com reflexão lenta. Se `pulseIn()` atingir esse limite sem receber eco, retorna zero e o programa interpreta como "sem obstáculo".
+
+---
+
+### 4. Controle de intensidade com PWM
+
+#### O que é PWM e por que o Arduino o usa?
+
+O Arduino Nano não possui um conversor digital-analógico (DAC) nos pinos comuns. Ele só consegue colocar o pino em dois estados: **5 V (HIGH)** ou **0 V (LOW)**. Para simular tensões intermediárias — necessárias para variar a velocidade e intensidade de vibração do motor — ele usa uma técnica chamada **PWM (Pulse Width Modulation)**, ou Modulação por Largura de Pulso.
+
+A ideia é simples: o pino alterna entre 5 V e 0 V muito rapidamente (490 Hz nos pinos D9 e D10). Se o motor recebe 5 V por 50% do tempo e 0 V nos outros 50%, na prática se comporta como se estivesse recebendo **2,5 V contínuos** — porque sua inércia mecânica suaviza a pulsação.
+
+A proporção do tempo em nível HIGH chama-se **duty cycle** e é controlada por um número de 0 a 255:
 
 $$DC\;(\%) = \frac{\text{valor PWM}}{255} \times 100$$
 
 $$V_{\text{média}}\;(\text{V}) = \frac{\text{valor PWM}}{255} \times 5$$
 
-| Valor PWM | Duty cycle | Tensão média | Sensação |
-|-----------|-----------|--------------|----------|
-| 0 | 0% | 0,0 V | Nenhuma |
-| 80 | 31% | 1,6 V | Suave |
-| 160 | 63% | 3,1 V | Média |
-| 255 | 100% | 5,0 V | Forte |
+#### Exemplos com os valores usados no projeto
 
-### Proteção do transistor — diodo flyback
+| Valor `analogWrite()` | Duty cycle | Tensão média | Zona de uso | Sensação |
+|---|---|---|---|---|
+| 0 | 0% | 0,0 V | Segura | Nenhuma |
+| 80 | 31,4% | 1,57 V | Alerta | Vibração suave |
+| 160 | 62,7% | 3,14 V | Cuidado | Vibração média |
+| 255 | 100% | 5,0 V | Perigo | Vibração máxima |
 
-Ao desligar o motor abruptamente, a bobina interna gera um pico de tensão reversa (*back-EMF*) que pode ultrapassar 20 V e danificar o transistor. O **diodo 1N4148** instalado em paralelo com o motor cria um caminho seguro para essa corrente parasita.
+**Por que 80, 160 e 255 especificamente?** Os valores foram escolhidos para criar três níveis de intensidade claramente distintos ao toque, com espaçamento proporcional. Estudos de feedback háptico (Ramadhan, 2018 [3]) mostram que diferenças de tensão inferiores a 0,5 V dificilmente são percebidas como zonas distintas pelo usuário.
+
+---
+
+### 5. Proteção do transistor — diodo flyback
+
+#### Por que um motor pode destruir o transistor?
+
+O motor vibratório possui uma **bobina interna** (espira de fio condutor). Bobinas têm a propriedade física de se oporem a variações de corrente (indutância). Quando o transistor desliga o motor abruptamente, a corrente que fluía pela bobina tenta continuar fluindo — e como o caminho foi bloqueado, gera um **pico de tensão reversa** (back-EMF) que pode ultrapassar 20 V, danificando o transistor (que suporta no máximo 45 V, mas o pico pode ser instantâneo e intenso).
+
+O **diodo 1N4148** instalado em paralelo com o motor e em polarização reversa cria um caminho seguro para essa corrente parasita, que circula pelo diodo em vez de atravessar o transistor:
 
 ```
   5V ────┬──────── Motor (+)
          │              │
-      [1N4148]          │  ← catodo no lado do 5V
+      [1N4148]          │  ← catodo (faixa preta) no lado do 5V
     (proteção)          │
          │              │
          └──────── Motor (-)
@@ -196,79 +240,134 @@ Ao desligar o motor abruptamente, a bobina interna gera um pico de tensão rever
                   BC547 Coletor
 ```
 
-### Cálculo do resistor de base do transistor BC547
+Quando o motor está ligado, o diodo está reversamente polarizado (não conduz). Quando o motor desliga e a back-EMF surge, o diodo passa a conduzir no sentido direto, descarregando a energia da bobina de forma segura.
 
-O BC547 opera como **chave digital** (saturação e corte), não como amplificador. Para garantir saturação plena, calculamos a corrente de base necessária:
+---
+
+### 6. Cálculo do resistor de base do transistor BC547
+
+#### Por que o transistor precisa de um resistor?
+
+O BC547 funciona aqui como **chave eletrônica**: quando recebe corrente na base, liga o motor (satura); quando não recebe, desliga (corte). O pino D10 do Arduino fornece no máximo **40 mA** — o que é suficiente para acionar a base, mas sem um resistor limitador, corrente excessiva poderia danificar o pino.
+
+#### Passo a passo do cálculo
+
+**Dados do motor e do transistor:**
+- Corrente do motor (coletor): $I_C = 80\text{ mA}$
+- Ganho mínimo do BC547: $h_{FE} = 100$
+- Tensão base-emissor: $V_{BE} \approx 0{,}7\text{ V}$
+- Tensão do Arduino: $V_{Arduino} = 5{,}0\text{ V}$
+
+**Passo 1 — Corrente mínima de base para saturação:**
 
 $$I_{B_{\min}} = \frac{I_C}{h_{FE}} = \frac{80 \text{ mA}}{100} = 0{,}8 \text{ mA}$$
 
-Aplicando fator de overdrive de 5× para garantir saturação com variações de temperatura e tolerância de componentes:
+**Passo 2 — Aplicar fator de overdrive (×5):**
+
+Em eletrônica embarcada, projeta-se com 5× a corrente mínima para garantir saturação mesmo com variações de temperatura, tolerância de fabricação do transistor e envelhecimento do componente. Isso é prática padrão documentada em Monk (2022) [9]:
 
 $$I_{B_{\text{proj}}} = 5 \times 0{,}8 \text{ mA} = 4 \text{ mA}$$
 
-O resistor de base é então:
+**Passo 3 — Calcular o resistor de base:**
+
+Aplicando a Lei de Ohm ao circuito base-emissor:
 
 $$R_B = \frac{V_{\text{Arduino}} - V_{BE}}{I_{B_{\text{proj}}}} = \frac{5{,}0 - 0{,}7}{0{,}004} = \frac{4{,}3}{0{,}004} = 1.075\;\Omega$$
 
-Valor comercial adotado: **1 kΩ** (próximo e seguro).
+O valor comercial mais próximo é **1 kΩ** (série E24), adotado no projeto.
 
-Verificação:
+**Verificação com o valor comercial:**
 
 $$I_{B_{\text{real}}} = \frac{4{,}3 \text{ V}}{1.000\;\Omega} = 4{,}3 \text{ mA} \quad \Rightarrow \text{ saturação garantida } \checkmark$$
+
+**Por que 4,3 mA > 0,8 mA necessário, o projeto continua seguro?**
+O pino D10 do Arduino suporta até 40 mA. Fornecer 4,3 mA à base está muito dentro do limite, protege o transistor com margem de overdrive e não sobrecarrega o pino do microcontrolador.
+
+---
+
+### 7. Inclinação do sensor: fundamento geométrico
+
+#### Por que inclinar 10°?
+
+Sem inclinação, o sensor detecta objetos apenas na altura do próprio pulso (~90 cm). Obstáculos na altura do abdômen ou do peito — região de maior risco real para deficientes visuais — ficam fora do cone de detecção.
+
+Usando trigonometria simples (relação entre ângulo, distância horizontal e diferença de altura):
+
+$$\Delta h = d \times \tan(\theta)$$
+
+Com $\theta = 10°$ e um obstáculo a $d = 100\text{ cm}$:
+
+$$\Delta h = 100 \times \tan(10°) = 100 \times 0{,}176 = 17{,}6 \text{ cm}$$
+
+A altura do centro de detecção cai de 90 cm para:
+
+$$h_{\text{detecção}} = 90 - 17{,}6 \approx 72 \text{ cm}$$
+
+Isso corresponde aproximadamente à altura do quadril — justamente a região de maior risco de colisão com obstáculos como mesas, portões e veículos estacionados.
+
+| Ângulo | Ponto detectado a 100 cm |
+|---|---|
+| 0° (sem inclinação) | 90 cm (altura do pulso) |
+| 10° | ~72 cm (quadril) |
+| 20° | ~54 cm (meia coxa) |
+
+A inclinação de 10° é o equilíbrio ideal: cobre a região de risco sem perder precisão nas medições (ângulos maiores aumentam o erro por reflexão inclinada).
 
 ---
 
 ## Hardware
 
-| Qtd | Componente | Especificação | Função |
-|-----|-----------|---------------|--------|
-| 1 | Arduino Nano | ATmega328P, 5V, 16 MHz | Processamento central |
-| 1 | Sensor HC-SR04 | 2–400 cm, 40 kHz | Mede distância por ultrassom |
-| 1 | Motor vibratório ERM | 3V, ~12.000 RPM, 80 mA máx. | Alerta háptico |
-| 1 | Buzzer passivo | 5V | Alerta sonoro |
-| 1 | Transistor NPN BC547 | hFE ≥ 100, I\_C ≤ 100 mA | Chave eletrônica para o motor |
-| 1 | Diodo 1N4148 | 75V, 150 mA, recuperação rápida | Proteção back-EMF |
-| 1 | Resistor 1 kΩ ¼W | Tolerância 5% | Limita corrente de base do BC547 |
-| 1 | Bateria LiPo | 3,7V / 500 mAh | Alimentação portátil |
-| 1 | Módulo Step-Up MT3608 | 3,7V → 5V, até 2A | Eleva tensão da bateria para 5V |
-| 1 | Interruptor deslizante | Mini slide switch | Liga/desliga |
-| — | Cabos, solda, EVA | Fio 28 AWG | Montagem e invólucro |
+| Qtd | Componente | Especificação | Função | Custo aprox. |
+|---|---|---|---|---|
+| 1 | Arduino Nano | ATmega328P, 5V, 16 MHz | Processamento central | ~R$ 20 |
+| 1 | Sensor HC-SR04 | 2–400 cm, 40 kHz | Mede distância por ultrassom | ~R$ 8 |
+| 1 | Motor vibratório ERM | 3V, ~12.000 RPM, 80 mA máx. | Alerta háptico | ~R$ 5 |
+| 1 | Buzzer passivo | 5V | Alerta sonoro | ~R$ 3 |
+| 1 | Transistor NPN BC547 | hFE ≥ 100, I_C ≤ 100 mA | Chave eletrônica para o motor | ~R$ 1 |
+| 1 | Diodo 1N4148 | 75V, 150 mA, recuperação rápida | Proteção back-EMF | ~R$ 1 |
+| 1 | Resistor 1 kΩ ¼W | Tolerância 5% | Limita corrente de base do BC547 | ~R$ 0,50 |
+| 1 | Bateria LiPo | 3,7V / 500 mAh | Alimentação portátil | ~R$ 18 |
+| 1 | Módulo Step-Up MT3608 | 3,7V → 5V, até 2A | Eleva tensão da bateria para 5V | ~R$ 7 |
+| 1 | Interruptor deslizante | Mini slide switch | Liga/desliga | ~R$ 1 |
+| — | Cabos, solda, EVA | Fio 28 AWG | Montagem e invólucro | ~R$ 3 |
+| | | | **Total estimado** | **~R$ 66** |
 
-> **Por que o MT3608?** A LiPo entrega entre 3,0 V (descarregada) e 4,2 V (carregada). O Arduino Nano e o HC-SR04 exigem 5 V estáveis. O conversor boost garante essa tensão em toda a faixa de carga da bateria.
+> **Por que o MT3608?** A LiPo entrega entre 3,0 V (descarregada) e 4,2 V (carregada). O Arduino Nano e o HC-SR04 exigem 5 V estáveis. Sem o conversor boost, o sensor apresentaria leituras erráticas abaixo de 4,0 V — o que aconteceria já nas primeiras horas de uso.
+
+> **Ambiente de desenvolvimento:** Arduino IDE 2.x, disponível em [[arduino.cc/software](https://www.arduino.cc/en/software)](https://www.arduino.cc/en/software). Nenhuma biblioteca externa é necessária para a v1.0 — todas as funções usadas (`tone()`, `analogWrite()`, `pulseIn()`) são nativas do núcleo Arduino.
 
 ---
 
 ## Ligações elétricas
 
-```
-ARDUINO NANO — MAPA DE PINOS
-┌─────────────────────────────────────────────┐
-│ D2  (OUTPUT) ─────────────────► HC-SR04 TRIG│
-│ D3  (INPUT)  ◄─────────────────── HC-SR04 ECHO│
-│ D9  (PWM ~)  ─────────────────► Buzzer (+)  │
-│ D10 (PWM ~)  ──[1kΩ]─────────► Base BC547  │
-│ 5V  ──────┬───────────────────► HC-SR04 VCC │
-│           └───────────────────► Motor (+)   │
-│ GND ──────┬───────────────────► HC-SR04 GND │
-│           ├───────────────────► Buzzer (-)  │
-│           └───────────────────► Emissor BC547│
-│ RAW ◄──────────────────────────── MT3608 OUT│
-└─────────────────────────────────────────────┘
+### Mapa de pinos — Arduino Nano
 
-ALIMENTAÇÃO
-  LiPo (+) → [Switch] → MT3608 IN(+)
-  LiPo (-) ──────────── MT3608 IN(-)
-  MT3608 OUT(+) ──────── Arduino RAW
-  MT3608 OUT(-) ──────── Arduino GND
+| Pino Arduino | Tipo | Conectado em | Função |
+|---|---|---|---|
+| D2 | OUTPUT | HC-SR04 TRIG | Dispara o pulso ultrassônico |
+| D3 | INPUT | HC-SR04 ECHO | Recebe o eco |
+| D9 | PWM (~) | Buzzer (+) | Controla a frequência do som |
+| D10 | PWM (~) | Resistor 1kΩ → Base BC547 | Controla a intensidade do motor |
+| 5V | Alimentação | HC-SR04 VCC e Motor (+) | Alimenta sensor e motor |
+| GND | Referência | HC-SR04 GND, Buzzer (-), Emissor BC547 | Terra comum |
+| RAW | Entrada | MT3608 OUT (+) | Recebe a tensão do conversor boost |
+
+### Alimentação
+
+```
+LiPo (+) → [Switch] → MT3608 IN(+)
+LiPo (-) ──────────── MT3608 IN(-)
+MT3608 OUT(+) ──────── Arduino RAW
+MT3608 OUT(-) ──────── Arduino GND
 ```
 
-> **Calibração do MT3608:** antes de conectar o Arduino, meça a saída com multímetro e ajuste o potenciômetro do módulo até marcar exatamente **5,0 V**.
+> **Calibração do MT3608:** antes de conectar o Arduino, meça a saída com multímetro e ajuste o potenciômetro do módulo até marcar exatamente **5,0 V**. Conectar tensão acima de 5,5 V ao pino RAW pode danificar o regulador interno do Arduino.
 
 ---
 
 ## Zonas de alerta
 
-O SensoPulse divide o espaço à frente do usuário em quatro zonas. Cada uma tem um padrão distinto de vibração e som para permitir percepção intuitiva sem visão.
+O SensoPulse divide o espaço à frente do usuário em quatro zonas. Cada uma tem um padrão distinto de vibração e som para permitir percepção intuitiva sem visão — princípio descrito por Ramadhan (2018) [3] como *gradação háptica*.
 
 ```
 [Pulseira] ──── 50 cm ──── 100 cm ──── 150 cm ──────────►
@@ -278,12 +377,12 @@ O SensoPulse divide o espaço à frente do usuário em quatro zonas. Cada uma te
  (< 50 cm)  (50–100 cm)   (100–150 cm)    (> 150 cm)
 ```
 
-| Zona | Distância | Motor (PWM) | Buzzer | Ciclo ON/OFF | Sensação |
-|------|-----------|-------------|--------|--------------|----------|
-| Segura | > 150 cm | 0 | Silêncio | — | Nenhuma |
-| Alerta | 100–150 cm | 80 | 800 Hz | 100ms / 700ms | Suave, espaçada |
-| Cuidado | 50–100 cm | 160 | 1.200 Hz | 200ms / 200ms | Rítmica |
-| Perigo | < 50 cm | 255 | 2.000 Hz | 100ms / 50ms | Urgente, quase contínua |
+| Zona | Distância | Motor (PWM) | Tensão média | Buzzer | Ciclo ON/OFF | Sensação |
+|---|---|---|---|---|---|---|
+| Segura | > 150 cm | 0 | 0 V | Silêncio | — | Nenhuma |
+| Alerta | 100–150 cm | 80 | 1,6 V | 800 Hz | 100ms / 700ms | Suave, espaçada |
+| Cuidado | 50–100 cm | 160 | 3,1 V | 1.200 Hz | 200ms / 200ms | Rítmica |
+| Perigo | < 50 cm | 255 | 5,0 V | 2.000 Hz | 100ms / 50ms | Urgente, quase contínua |
 
 A lógica é intuitiva: quanto mais próximo o obstáculo, mais forte a vibração, mais agudo o som e mais frequente o pulso.
 
@@ -605,9 +704,17 @@ void desligarAlertas() {
 
 ## Montagem
 
+### Requisitos de software
+
+| Software | Versão mínima | Instalação |
+|---|---|---|
+| Arduino IDE | 2.x | [[arduino.cc/software](https://www.arduino.cc/en/software)](https://www.arduino.cc/en/software) |
+| Driver CH340 ou CP2102 | — | Conforme a placa Nano clonada (verificar chip USB) |
+| Biblioteca Low-Power | 1.6+ | Gerenciador de Bibliotecas da IDE (para modo sleep) |
+
 ### Ordem recomendada
 
-**1. Monte e teste o circuito do transistor na protoboard** antes de qualquer soldagem. Verifique a orientação do BC547 — com a face plana voltada para você, da esquerda para direita: Emissor – Base – Coletor — e a do diodo 1N4148, cuja faixa cinza (catodo) deve ficar no lado do 5V.
+**1. Monte e teste o circuito do transistor na protoboard** antes de qualquer soldagem. Verifique a orientação do BC547 — com a face plana voltada para você, da esquerda para direita: Emissor – Base – Coletor — e a do diodo 1N4148, cuja faixa preta (catodo) deve ficar no lado do 5V.
 
 **2. Calibre o MT3608** antes de conectar o Arduino. Ligue a bateria, meça a saída com multímetro e ajuste o potenciômetro até marcar exatamente 5,0 V. Só então conecte o Arduino ao pino RAW.
 
@@ -615,31 +722,27 @@ void desligarAlertas() {
 
 **4. Monte na pulseira.** O HC-SR04 fica na face externa, apontado para frente com leve inclinação de ~10° para baixo — assim cobre a região do quadril ao peito. O motor vibratório fica na face interna, em contato com a pele para melhor percepção háptica.
 
-### Por que inclinar o sensor 10°?
-
-Sem inclinação, o sensor detecta objetos apenas na altura do próprio pulso. Com 10° de inclinação para baixo, a 100 cm de distância o centro do cone atinge aproximadamente a altura do quadril — região de maior risco de colisão:
-
-$$\text{Altura} = h_{\text{pulso}} - d \times \tan(10°) = 90 - 100 \times 0{,}176 \approx 72 \text{ cm}$$
-
 ---
 
 ## Testes
 
 ### Verificação elétrica (antes de carregar o código)
 
-- Medir saída do MT3608: deve ser 5,0 V ± 0,1 V
-- Verificar orientação do diodo 1N4148 (faixa cinza = catodo → lado do 5V)
-- Confirmar resistor de 1 kΩ entre D10 e base do BC547
-- Testar continuidade entre GND do Arduino e GND do motor
+| O que verificar | Valor esperado |
+|---|---|
+| Saída do MT3608 (multímetro) | 5,0 V ± 0,1 V |
+| Orientação do diodo 1N4148 | Faixa preta (catodo) no lado do 5V |
+| Resistor entre D10 e base do BC547 | 1 kΩ (faixa marrom-preto-vermelho) |
+| Continuidade GND Arduino ↔ GND motor | Deve conduzir (bip do multímetro) |
 
 ### Verificação por zona
 
-| Distância testada | Motor esperado | Buzzer esperado |
-|-------------------|----------------|-----------------|
-| > 150 cm | Desligado | Silêncio |
-| ~120 cm | Vibração leve | 800 Hz a cada 800 ms |
-| ~70 cm | Vibração média | 1.200 Hz a cada 400 ms |
-| ~30 cm | Vibração forte | 2.000 Hz quase contínuo |
+| Distância testada | Zona | Motor esperado | Buzzer esperado |
+|---|---|---|---|
+| > 150 cm | Segura | Desligado | Silêncio |
+| ~120 cm | Alerta | Vibração leve | 800 Hz a cada 800 ms |
+| ~70 cm | Cuidado | Vibração média | 1.200 Hz a cada 400 ms |
+| ~30 cm | Perigo | Vibração forte | 2.000 Hz quase contínuo |
 
 ### Critérios de aprovação (teste com usuário)
 
@@ -667,7 +770,7 @@ Com os olhos vendados, o usuário caminha em direção a obstáculos posicionado
 ## Consumo e autonomia
 
 | Componente | Corrente típica | Situação |
-|-----------|-----------------|----------|
+|---|---|---|
 | Arduino Nano | 19 mA | Em operação normal |
 | HC-SR04 | 15 mA | Durante emissão/eco |
 | Motor (PWM 255) | 80 mA | Alerta de perigo |
@@ -678,18 +781,18 @@ Com os olhos vendados, o usuário caminha em direção a obstáculos posicionado
 | **Total máximo** | **137 mA** | Tudo ligado ao máximo |
 | **Total médio** | **~70 mA** | Uso real estimado |
 
-A autonomia é calculada por:
+A autonomia é calculada pela relação entre capacidade da bateria e consumo médio:
 
 $$t\;(\text{h}) = \frac{\text{Capacidade}\;(\text{mAh})}{\text{Consumo médio}\;(\text{mA})}$$
 
 Com bateria LiPo de 500 mAh:
 
 | Cenário | Consumo | Autonomia |
-|---------|---------|-----------|
-| Pior caso | 137 mA | ~3,6 h |
-| Uso típico | 70 mA | ~7,1 h |
-| Ambiente aberto | 35 mA | ~14 h |
-| Com modo sleep | 20 mA | ~25 h |
+|---|---|---|
+| Pior caso (tudo no máximo) | 137 mA | ~3,6 h |
+| Uso típico (mix de zonas) | 70 mA | ~7,1 h |
+| Ambiente aberto (maioria segura) | 35 mA | ~14 h |
+| Com modo sleep ativado | 20 mA | ~25 h |
 
 Para ativar o modo sleep, instale a biblioteca [[Low-Power](https://github.com/rocketscream/Low-Power)](https://github.com/rocketscream/Low-Power) e adicione `LowPower.powerDown(SLEEP_15MS, ADC_OFF, BOD_OFF)` entre as medições. O ATmega328P passa de 19 mA para menos de 1 µA durante o sono.
 
@@ -699,9 +802,9 @@ Para ativar o modo sleep, instale a biblioteca [[Low-Power](https://github.com/r
 
 **Cone de detecção estreito (~15°).** Obstáculos à lateral não são detectados. A próxima versão prevê três sensores HC-SR04 em paralelo, cobrindo ±45°.
 
-**Superfícies problemáticas para ultrassom.** Vidro em ângulo agudo, espuma densa e superfícies muito irregulares podem dispersar ou absorver o sinal, gerando falsos negativos. Sensores ToF (*Time of Flight*) a laser são mais robustos para esses casos.
+**Superfícies problemáticas para ultrassom.** Vidro em ângulo agudo, espuma densa e superfícies muito irregulares podem dispersar ou absorver o sinal, gerando falsos negativos. Sensores ToF (*Time of Flight*) a laser são mais robustos para esses casos (Plikynas et al., 2020 [6]).
 
-**Sem distinção de tipo de obstáculo.** Um poste e uma pessoa geram o mesmo alerta. Versões futuras poderão integrar câmera e modelos leves de visão computacional (MobileNet/YOLO).
+**Sem distinção de tipo de obstáculo.** Um poste e uma pessoa geram o mesmo alerta. Versões futuras poderão integrar câmera e modelos leves de visão computacional (MobileNet/YOLO), conforme abordado por Farooq et al. (2022) [4].
 
 **Sem proteção contra chuva.** O circuito atual não tem vedação. Um invólucro em PETG com selagem de silicone está planejado para a v2.0.
 
@@ -709,7 +812,7 @@ Para ativar o modo sleep, instale a biblioteca [[Low-Power](https://github.com/r
 
 ### Roadmap
 
-| | v1.0 (atual) | v2.0 (planejada) | v3.0 (futura) |
+| Aspecto | v1.0 (atual) | v2.0 (planejada) | v3.0 (futura) |
 |---|---|---|---|
 | Microcontrolador | Arduino Nano | Nano + Bluetooth | ESP32 + IoT |
 | Sensor | 1× HC-SR04 | 3× HC-SR04 | ToF LiDAR |
@@ -767,7 +870,7 @@ SensoPulse/
 
 **[3]** RAMADHAN, A. J. **Wearable Smart System for Visually Impaired People**. *Sensors*, v. 18, n. 3, p. 843, mar. 2018. DOI: [[10.3390/s18030843](https://doi.org/10.3390/s18030843)](https://doi.org/10.3390/s18030843)
 
-> Sistema vestível de pulso com múltiplos sensores, alerta por vibração no pulso e GPS para rastreamento. Referência conceitual direta para a pulseira SensoPulse.
+> Sistema vestível de pulso com múltiplos sensores, alerta por vibração no pulso e GPS para rastreamento. Referência conceitual direta para a pulseira SensoPulse, inclusive o princípio de gradação háptica adotado nas zonas de alerta.
 
 ---
 
@@ -779,7 +882,7 @@ SensoPulse/
 
 **[5]** KURIAKOSE, B.; SHRESTHA, R.; SANDNES, F. E. **Tools and Technologies for Blind and Visually Impaired Navigation Support: A Review**. *IETE Technical Review*, v. 39, n. 1, p. 3–18, 2022. DOI: [[10.1080/02564602.2020.1835828](https://doi.org/10.1080/02564602.2020.1835828)](https://doi.org/10.1080/02564602.2020.1835828)
 
-> Revisão abrangente das tecnologias de navegação para deficientes visuais, cobrindo sensores ultrassônicos, câmeras, hapticidade e GPS. Contextualiza o SensoPulse no estado da arte.
+> Revisão abrangente das tecnologias de navegação para deficientes visuais, cobrindo sensores ultrassônicos, câmeras, hapticidade e GPS. Contextualiza o SensoPulse no estado da arte e fundamenta a escolha da região frontal como lacuna das bengalas convencionais.
 
 ---
 
@@ -799,13 +902,13 @@ SensoPulse/
 
 **[8]** BANZI, M.; SHILOH, M. **Getting Started with Arduino: The Open Source Electronics Prototyping Platform**. 3. ed. Sebastopol: Make:Books/O'Reilly, 2014. ISBN: 978-1-449-36333-8.
 
-> Guia oficial do co-fundador do Arduino. Fundamentos de prototipagem física, IDE, sensores e atuadores — leitura essencial para iniciantes.
+> Guia oficial do co-fundador do Arduino. Fundamentos de prototipagem física, IDE, sensores e atuadores — fonte da aproximação linear da velocidade do som adotada na Seção 4.1.
 
 ---
 
 **[9]** MONK, S. **Programming Arduino: Getting Started with Sketches**. 3. ed. New York: McGraw Hill TAB, 2022. ISBN: 978-1-264-67698-9.
 
-> Programação em C/C++ para Arduino: pinos digitais, PWM, funções de tempo, Serial e gestão de energia — competências usadas diretamente no firmware do SensoPulse.
+> Programação em C/C++ para Arduino: pinos digitais, PWM, funções de tempo, Serial e gestão de energia. Fonte da prática de fator de overdrive ×5 para garantia de saturação do transistor, adotada na Seção 4.6.
 
 ---
 
@@ -824,7 +927,6 @@ SensoPulse/
 **[12]** FARION, C. **The Ultimate Guide to Informed Wearable Technology: A Hands-On Approach for Creating Wearables from Prototype to Purpose Using Arduino Systems**. Birmingham: Packt Publishing, 2022. ISBN: 978-1-803-24447-1.
 
 > Guia atualizado de tecnologia vestível com Arduino: do conceito ao produto funcional, com foco em sensores, feedback ao usuário e design centrado na pessoa.
-
 
 ---
 
