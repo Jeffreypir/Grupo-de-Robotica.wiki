@@ -126,7 +126,7 @@ A saturação de oxigênio é estimada pela razão de absorções nos dois compr
 
 $$R = \frac{AC_{660}/DC_{660}}{AC_{880}/DC_{880}}$$
 
-$$\text{SpO}_2 \approx 110 - 25 \cdot R \quad (%)$$
+$$\text{SpO}_2 \approx 110 - 25 \cdot R $$
 
 Onde $AC$ é a componente pulsátil e $DC$ é a componente contínua do sinal. Valores normais: SpO₂ ≥ 95%.
 
@@ -229,7 +229,7 @@ flowchart TB
         C --> D[Extrair pontos dos olhos\nRight: 33,133,155,154,153,145\nLeft: 362,263,387,386,385,373]
         D --> E["Calcular EAR\n= (||P2-P6||+||P3-P5||) / 2||P1-P4||"]
         PY[Receber BPM e SpO₂\nvia PySerial] --> F
-        E --> F{{"⚖️ Verificar limiares\nEAR < 0.25 por 15 frames?\nBPM fora do range?\nSpO₂ < 94%?"}}
+        E --> F{{"Verificar limiares\nEAR < 0.25 por 15 frames?\nBPM fora do range?\nSpO₂ < 94%?"}}
     end
 
     subgraph Decisão
@@ -279,7 +279,7 @@ Arduino IDE → Gerenciador de Bibliotecas → buscar "Adafruit MAX30105" → In
 
 ```mermaid
 flowchart LR
-    P1[1️⃣ Instalar\nPython 3.8+] --> P2[2️⃣ Instalar\npip]
+    P1[1️⃣ Instalar\nPython 3.11+] --> P2[2️⃣ Instalar\npip]
     P2 --> P3[3️⃣ Instalar\nbibliotecas Python]
     P3 --> P4[4️⃣ Instalar\nbiblioteca Arduino]
     P4 --> P5[5️⃣ Conectar\nArduino + MAX30102]
@@ -309,7 +309,7 @@ flowchart LR
 
 ---
 
-## ⚙️ Parâmetros Ajustáveis
+## ⚙️ Parâmetros Ajustáveis para os testes
 
 | Parâmetro | Valor Padrão | Efeito |
 |-----------|--------------|--------|
@@ -381,10 +381,11 @@ projeto-alarme/
 
 **📜 Licença GPL-3.0:** Este projeto está sob licença GNU General Public License v3.0. Você pode usar, modificar e distribuir, desde que mantenha a mesma licença e os créditos ao autor original.
 
-**📸 Instagram:** [[@jefferson.0_1](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1)](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1) | **📅 Versão:** 1.1 | **🚀 Projeto de Alarme com MediaPipe, Arduino e Sensor Biométrico**
+**📸 Instagram:** [@jefferson.0_1](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1) | **📅 Versão:** 1.0 | **🚀 Projeto de Alarme com MediaPipe + Arduino + Sensor Biométrico**
 
 ---
 
 > **Referências:**
 > SOUKUPOVÁ, Tereza; ČECH, Jan. Real-time eye blink detection using facial landmarks. *Computer Vision Winter Workshop*, 2016.
+
 > MAXIM INTEGRATED. *MAX30102 Datasheet: High-Sensitivity Pulse Oximeter and Heart-Rate Sensor*. Rev. 4, 2016.
