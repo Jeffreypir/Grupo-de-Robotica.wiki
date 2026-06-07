@@ -254,7 +254,7 @@ flowchart TB
 ### Requisitos do sistema para execução do projeto
 
 ```bash
-# Instalar todas as bibliotecas necessárias
+# Instalar todas as bibliotecas necessárias no Windows/Linux com pip
 pip install opencv-python mediapipe pyserial numpy scipy
 ```
 
