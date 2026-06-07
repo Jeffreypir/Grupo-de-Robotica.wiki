@@ -2,31 +2,149 @@
 
 **Detecção de Sonolência + Alarme Arduino** | `v1.0` | `Python + Arduino + MediaPipe + sensor biométrico`
 
----
 
 ## 📖 Visão Geral do Projeto
 
-Sistema de alarme inteligente que utiliza **visão computacional** e **MediaPipe** para detectar quando uma pessoa está com os olhos fechados por tempo prolongado (sonolência) e ativa um alarme sonoro via Arduino.
+Sistema de alarme inteligente que utiliza **visão computacional** e **MediaPipe** para detectar quando uma pessoa está com os olhos fechados por tempo prolongado (sonolência) e ativa um alarme sonoro via Arduino. O sensor biométrico **MAX30102** complementa o sistema medindo frequência cardíaca (BPM) e saturação de oxigênio no sangue (SpO₂), tornando os alertas mais confiáveis.
 
 ### 🎯 Aplicações
-- Segurança de motoristas
+- Segurança de motoristas de ônibus e veículos de grande porte
+- Monitoramento de operadores de máquinas industriais
 - Monitoramento infantil
-- Sistemas de vigilância
-- Operadores de máquinas
+- Sistemas de vigilância e saúde ocupacional
 
 ### ⚙️ Tecnologias
-- Python 3.8+
-- MediaPipe (Google)
-- OpenCV
-- Arduino
-- PySerial
+- Python 3.11+
+- MediaPipe (Google) — 468 landmarks faciais
+- OpenCV — processamento de vídeo
+- Arduino — microcontrolador embarcado
+- PySerial — comunicação serial Python ↔ Arduino
+- MAX30102 — sensor de pulso e SpO₂ via I2C
 
 ### 📊 Método EAR (Eye Aspect Ratio)
-- 468 pontos faciais
-- Detecção em tempo real
-- Baixo consumo de CPU
+- 468 pontos faciais mapeados em tempo real
+- Detecção baseada em geometria analítica (distância euclidiana)
+- Baixo consumo de CPU — viável em hardware de baixo custo
 
-> 💡 **Como funciona:** O MediaPipe detecta 468 pontos no rosto, calcula a proporção entre altura e largura dos olhos (EAR). Quando EAR fica abaixo do limiar por muitos frames consecutivos, o alarme é ativado.
+> 💡 **Como funciona:** O MediaPipe detecta 468 pontos no rosto. A partir de 6 pontos específicos de cada olho, calcula-se a proporção EAR (razão entre altura e largura). Quando o EAR fica abaixo de um limiar por frames consecutivos, o sistema interpreta sonolência e aciona o alarme via Arduino. O MAX30102 monitora simultaneamente BPM e SpO₂ para detecção precoce de fadiga fisiológica.
+
+---
+
+## 🧮 Fundamentos Matemáticos
+
+Esta seção explica a base matemática do sistema e os conceitos utilizados.
+
+### 📐 Distância Euclidiana
+
+Todos os cálculos do sistema dependem da **distância euclidiana** entre pontos no plano, que mede o comprimento do segmento de reta entre dois pontos:
+
+$$d(P_i, P_j) = \sqrt{(x_j - x_i)^2 + (y_j - y_i)^2}$$
+
+Onde $P_i = (x_i, y_i)$ e $P_j = (x_j, y_j)$ são coordenadas de pixels na imagem.
+
+**Exemplo numérico:** se $P_1 = (120, 80)$ e $P_2 = (140, 95)$:
+
+$$d = \sqrt{(140-120)^2 + (95-80)^2} = \sqrt{400 + 225} = \sqrt{625} = 25 \text{ pixels}$$
+
+---
+
+### 👁️ Cálculo do EAR (Eye Aspect Ratio)
+
+O **EAR** (Eye Aspect Ratio) foi proposto por Soukupová e Čech (2016) para quantificar o grau de abertura do olho usando 6 pontos faciais:
+
+```
+         P2      P3
+          •      •
+    P1 •              • P4
+          •      •
+         P6      P5
+```
+
+| Ponto | Descrição |
+|-------|-----------|
+| P1, P4 | Cantos horizontal esquerdo e direito |
+| P2, P3 | Pontos verticais superiores |
+| P5, P6 | Pontos verticais inferiores |
+
+A fórmula do EAR combina as distâncias verticais e horizontais numa razão adimensional:
+
+$$\text{EAR} = \frac{\|P_2 - P_6\| + \|P_3 - P_5\|}{2 \cdot \|P_1 - P_4\|}$$
+
+Expandindo com a fórmula da distância euclidiana:
+
+$$\text{EAR} = \frac{\sqrt{(x_6-x_2)^2+(y_6-y_2)^2} + \sqrt{(x_5-x_3)^2+(y_5-y_3)^2}}{2\cdot\sqrt{(x_4-x_1)^2+(y_4-y_1)^2}}$$
+
+**Por que dividir por 2?** Para normalizar: cada olho tem 2 medidas verticais mas apenas 1 horizontal. A divisão garante que o EAR seja comparável entre rostos de tamanhos diferentes (invariância de escala).
+
+#### Interpretação dos valores
+
+| Situação | EAR típico | Interpretação |
+|----------|-----------|---------------|
+| Olho totalmente aberto | ≈ 0,30 – 0,40 | Estado normal |
+| Piscada rápida | < 0,20 por 3–4 frames | Fisiológico, ignorado |
+| Olho semicerrado | ≈ 0,20 – 0,25 | Atenção |
+| Olho fechado (sonolência) | < 0,25 por ≥ 15 frames | **Alarme ativado** |
+
+```
+EAR
+ 0,40 │▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  ← olho aberto (normal)
+ 0,30 │▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+ 0,25 │- - - - - - - - - -  ← LIMIAR (EAR_THRESHOLD)
+ 0,20 │        ██ piscada
+ 0,10 │████████              ← sonolência detectada
+ 0,00 └────────────────────▶ frames
+```
+
+#### O EAR no código Python
+#### A ser implementada
+
+```python
+# Código aqui
+```
+
+---
+
+### ❤️ Sensor MAX30102 — Fotopletismografia (PPG)
+
+O MAX30102 usa o princípio da **fotopletismografia (PPG)**: emite LEDs vermelho (660 nm) e infravermelho (880 nm) através do tecido e mede a luz refletida. A absorção varia com o volume de sangue em cada batimento cardíaco.
+
+#### Cálculo do BPM
+
+O firmware Arduino detecta picos no sinal PPG e calcula:
+
+$$\text{BPM} = \frac{60}{\Delta t}$$
+
+onde $\Delta t$ é o intervalo em segundos entre dois picos consecutivos.
+
+**Exemplo:** se dois batimentos ocorrem com $\Delta t = 0{,}75\,s$:
+
+$$\text{BPM} = \frac{60}{0{,}75} = 80 \text{ batimentos por minuto}$$
+
+#### Cálculo do SpO₂ (Lei de Beer-Lambert)
+
+A saturação de oxigênio é estimada pela razão de absorções nos dois comprimentos de onda:
+
+$$R = \frac{AC_{660}/DC_{660}}{AC_{880}/DC_{880}}$$
+
+$$\text{SpO}_2 \approx 110 - 25 \cdot R \quad (%)$$
+
+Onde $AC$ é a componente pulsátil e $DC$ é a componente contínua do sinal. Valores normais: SpO₂ ≥ 95%.
+
+---
+
+### 🔗 Integração Multimodal — Lógica de Decisão
+
+O sistema combina dois indicadores independentes. O alerta é ativado quando **qualquer condição** for satisfeita:
+
+$$\text{Alerta} = \underbrace{(\text{EAR} < \theta_{\text{EAR}} \;\text{por}\; n \geq N_{\text{frames}})}_{\text{sonolência visual}} \;\vee\; \underbrace{(\text{BPM} < \text{BPM}_{\min} \;\vee\; \text{SpO}_2 < \text{SpO}_{2\min})}_{\text{fadiga fisiológica}}$$
+
+| Parâmetro | Símbolo | Valor padrão |
+|-----------|---------|-------------|
+| Limiar EAR | $\theta_{\text{EAR}}$ | 0,25 |
+| Frames mínimos | $N_{\text{frames}}$ | 15 |
+| BPM mínimo | $\text{BPM}_{\min}$ | 50 |
+| BPM máximo | $\text{BPM}_{\max}$ | 120 |
+| SpO₂ mínima | $\text{SpO}_{2\min}$ | 94% |
 
 ---
 
@@ -37,236 +155,156 @@ Sistema de alarme inteligente que utiliza **visão computacional** e **MediaPipe
 | Arduino | Uno/Nano/Mega | 1 |
 | Buzzer | 5V ativo ou passivo | 1 |
 | Webcam | USB 720p/1080p | 1 |
-| Jumpers | Macho-fêmea | 3 |
+| Sensor biométrico | MAX30102 | 1 |
+| Jumpers | Macho-fêmea | 6 |
 | Protoboard | 400 pontos | 1 |
 | Computador | Windows/Linux/Mac | 1 |
 
 ### 🔌 Esquema de Ligação
 
+**Buzzer:**
 ```
 Arduino Uno          Buzzer
     D8      --------  Positivo (+)
     GND     --------  Negativo (-)
 ```
 
+**Sensor MAX30102 (I2C):**
+```
+Arduino Uno          MAX30102
+    5V      --------  VIN
+    GND     --------  GND
+    A4 (SDA)--------  SDA
+    A5 (SCL)--------  SCL
+```
+
+```mermaid
+graph LR
+    subgraph Arduino Uno
+        D8[Pino D8]
+        GND1[GND]
+        VIN[5V]
+        SDA[A4 SDA]
+        SCL[A5 SCL]
+    end
+
+    subgraph Buzzer
+        BP[+ Positivo]
+        BN[- Negativo]
+    end
+
+    subgraph MAX30102
+        MP[VIN]
+        MG[GND]
+        MS[SDA]
+        MC[SCL]
+    end
+
+    D8 -->|sinal PWM| BP
+    GND1 --> BN
+    VIN --> MP
+    GND1 --> MG
+    SDA <-->|I2C| MS
+    SCL -->|I2C clock| MC
+```
+
 ---
+
 ## 🏗️ Arquitetura do Sistema
 
 ```mermaid
 flowchart TB
     subgraph Entrada
-        A[Webcam] --> B[Captura de Frame]
+        A[📷 Webcam] --> B[Captura de Frame]
+        S[🔴 MAX30102] --> |BPM / SpO₂ via I2C| ARD
     end
-    
-    subgraph Processamento
-        B --> C[MediaPipe Face Mesh]
-        C --> D[Detectar Pontos dos Olhos]
-        D --> E[Calcular EAR]
-        E --> F{EAR < Limiar?}
+
+    subgraph Arduino["🟢 Arduino"]
+        ARD[Lê MAX30102\nCalcula BPM e SpO₂] --> |Serial USB| PY
+        ARD --> BUZ[🔊 Buzzer]
     end
-    
+
+    subgraph Processamento["🐍 Python"]
+        B --> C[MediaPipe Face Mesh\n468 landmarks]
+        C --> D[Extrair pontos dos olhos\nRight: 33,133,155,154,153,145\nLeft: 362,263,387,386,385,373]
+        D --> E["Calcular EAR\n= (||P2-P6||+||P3-P5||) / 2||P1-P4||"]
+        PY[Receber BPM e SpO₂\nvia PySerial] --> F
+        E --> F{{"⚖️ Verificar limiares\nEAR < 0.25 por 15 frames?\nBPM fora do range?\nSpO₂ < 94%?"}}
+    end
+
     subgraph Decisão
-        F -->|Sim| G[Incrementar Contador]
-        F -->|Não| H[Zerar Contador]
-        G --> I{Contador >= Frames?}
-        I -->|Sim| J[Ativar Alarme]
-        I -->|Não| K[Continuar Monitorando]
+        F -->|Sim| G[Incrementar contador]
+        F -->|Não| H[Zerar contador]
+        G --> I{{Contador ≥ N_frames?}}
+        I -->|Sim| J[🚨 Ativar Alarme]
+        I -->|Não| K[Continuar]
         H --> K
     end
-    
+
     subgraph Saída
-        J --> L[Enviar '1' via Serial]
-        L --> M[Buzzer Arduino Liga]
+        J --> L["Enviar '1' via Serial"]
+        L --> BUZ
         K --> B
     end
 ```
 
+---
+
 ## 📦 Instalação das Bibliotecas
+### Requisitos do sistema para execução do projeto
 
 ```bash
 # Instalar todas as bibliotecas necessárias
-pip install opencv-python
-pip install mediapipe
-pip install pyserial
-pip install numpy
-pip install scipy
+pip install opencv-python mediapipe pyserial numpy scipy
 ```
 
 ```bash
-# Caso queira usar o gerenciado de pacotes de sua distribuição
-# Sistemas derivados do debian 
-sudo apt update && apt upgrade 
-sudo apt install python-nome_pacote
+# Sistemas derivados do Debian/Ubuntu
+sudo apt update && sudo apt upgrade
+sudo apt install python3-opencv python3-numpy python3-serial
 ```
 
 ```bash
-# Sistemas derivados do arch linux 
-sudo pacman -S python-nome_pacote
+# Sistemas derivados do Arch Linux
+sudo pacman -S python-opencv python-numpy python-pyserial
 ```
+
+**Biblioteca Arduino para o MAX30102:**
+
+```
+Arduino IDE → Gerenciador de Bibliotecas → buscar "Adafruit MAX30105" → Instalar
+```
+
 ### Passos para instalação
 
-| Passo | Ação |
-|-------|------|
-| 1 | Instalar Python 3.8+ |
-| 2 | Instalar pip |
-| 3 | Instalar bibliotecas |
-| 4 | Conectar Arduino |
-| 5 | Executar script |
+```mermaid
+flowchart LR
+    P1[1️⃣ Instalar\nPython 3.8+] --> P2[2️⃣ Instalar\npip]
+    P2 --> P3[3️⃣ Instalar\nbibliotecas Python]
+    P3 --> P4[4️⃣ Instalar\nbiblioteca Arduino]
+    P4 --> P5[5️⃣ Conectar\nArduino + MAX30102]
+    P5 --> P6[6️⃣ Gravar sketch\nno Arduino]
+    P6 --> P7[7️⃣ Executar\nscript Python]
+```
 
 ---
 
 ## 🟢 Código do Arduino
+### A ser implementado no decorrer do projeto
 
 ```cpp
-/*
- * Sistema de Alarme com Detecção de Sonolência
- * Arduino: Controla o buzzer baseado nos comandos recebidos via Serial
- */
-
-const int BUZZER_PIN = 8;      // Pino do buzzer
-
-void setup() {
-  Serial.begin(9600);          // Inicia comunicação serial
-  pinMode(BUZZER_PIN, OUTPUT); // Define pino como saída
-  digitalWrite(BUZZER_PIN, LOW);
-}
-
-void loop() {
-  if (Serial.available() > 0) {
-    char comando = Serial.read();
-    
-    if (comando == '1') {
-      tone(BUZZER_PIN, 2600);  // Liga alarme (2600 Hz)
-    } 
-    else if (comando == '0') {
-      noTone(BUZZER_PIN);      // Desliga alarme
-    }
-  }
-}
+// Código aqui
 ```
 
 ---
 
 ## 🐍 Código Python
+### A ser implementado no decorrer do projeto
 
 > ⚠️ **Importante:** Altere a porta serial `'COM3'` para a porta do seu Arduino (ex: `'COM4'`, `'/dev/ttyUSB0'` no Linux).
 
 ```python
-import cv2
-import mediapipe as mp
-import numpy as np
-import serial
-import time
-from scipy.spatial import distance as dist
-
-# === CONFIGURAÇÕES ===
-PORTA_ARDUINO = 'COM3'      # Altere para sua porta
-EAR_THRESHOLD = 0.25        # Limiar do olho fechado
-FRAMES_FECHADOS = 15        # Frames consecutivos para alarme
-
-# === INICIALIZAÇÃO ===
-arduino = serial.Serial(PORTA_ARDUINO, 9600)
-time.sleep(2)
-
-mp_face_mesh = mp.solutions.face_mesh
-face_mesh = mp_face_mesh.FaceMesh(
-    static_image_mode=False,
-    max_num_faces=1,
-    min_detection_confidence=0.5,
-    min_tracking_confidence=0.5
-)
-
-# Índices dos olhos (MediaPipe)
-RIGHT_EYE = [33, 133, 155, 154, 153, 145]
-LEFT_EYE = [362, 263, 387, 386, 385, 373]
-
-def eye_aspect_ratio(eye_points, landmarks):
-    """Calcula o EAR (Eye Aspect Ratio)"""
-    p1 = landmarks[eye_points[0]]
-    p2 = landmarks[eye_points[1]]
-    p3 = landmarks[eye_points[2]]
-    p4 = landmarks[eye_points[3]]
-    p5 = landmarks[eye_points[4]]
-    p6 = landmarks[eye_points[5]]
-    
-    vertical1 = dist.euclidean(p2, p4)
-    vertical2 = dist.euclidean(p3, p5)
-    horizontal = dist.euclidean(p1, p6)
-    
-    ear = (vertical1 + vertical2) / (2.0 * horizontal)
-    return ear
-
-# Variáveis de controle
-fechados_counter = 0
-alarme_ativado = False
-cap = cv2.VideoCapture(0)
-
-print("Sistema de Detecção de Sonolência Ativado")
-print("Pressione 'q' para sair")
-
-while True:
-    ret, frame = cap.read()
-    if not ret:
-        break
-    
-    frame = cv2.flip(frame, 1)
-    rgb_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-    results = face_mesh.process(rgb_frame)
-    
-    if results.multi_face_landmarks:
-        landmarks = results.multi_face_landmarks[0]
-        h, w = frame.shape[:2]
-        
-        landmarks_points = []
-        for landmark in landmarks.landmark:
-            x = int(landmark.x * w)
-            y = int(landmark.y * h)
-            landmarks_points.append((x, y))
-        
-        left_ear = eye_aspect_ratio(LEFT_EYE, landmarks_points)
-        right_ear = eye_aspect_ratio(RIGHT_EYE, landmarks_points)
-        ear = (left_ear + right_ear) / 2.0
-        
-        # Desenha olhos
-        for eye_points in [LEFT_EYE, RIGHT_EYE]:
-            for point_idx in eye_points:
-                cv2.circle(frame, landmarks_points[point_idx], 2, (0, 255, 0), -1)
-        
-        cv2.putText(frame, f"EAR: {ear:.2f}", (10, 30),
-                   cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2)
-        
-        # Verifica sonolência
-        if ear < EAR_THRESHOLD:
-            fechados_counter += 1
-            cv2.putText(frame, "ATENCAO: Olhos Fechados!", (10, 60),
-                       cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 255), 2)
-            
-            if fechados_counter >= FRAMES_FECHADOS and not alarme_ativado:
-                arduino.write(b'1')
-                alarme_ativado = True
-                cv2.putText(frame, "!!! ALARME ATIVADO !!!", (50, 100),
-                           cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 3)
-        else:
-            fechados_counter = max(0, fechados_counter - 1)
-            if alarme_ativado:
-                arduino.write(b'0')
-                alarme_ativado = False
-        
-        cv2.putText(frame, f"Frames: {fechados_counter}/{FRAMES_FECHADOS}",
-                   (10, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
-    else:
-        fechados_counter = 0
-        if alarme_ativado:
-            arduino.write(b'0')
-            alarme_ativado = False
-    
-    cv2.imshow("Detector de Sonolencia", frame)
-    if cv2.waitKey(1) & 0xFF == ord('q'):
-        break
-
-cap.release()
-cv2.destroyAllWindows()
-arduino.close()
+# Código aqui
 ```
 
 ---
@@ -275,36 +313,55 @@ arduino.close()
 
 | Parâmetro | Valor Padrão | Efeito |
 |-----------|--------------|--------|
-| `EAR_THRESHOLD` | 0.25 | Quanto menor, mais fechado precisa estar o olho |
-| `FRAMES_FECHADOS` | 15 | Tempo em frames (15 frames ≈ 0.5s a 30fps) |
-| `min_detection_confidence` | 0.5 | Confiança mínima da detecção (0-1) |
-| `max_num_faces` | 1 | Número máximo de faces detectadas |
+| `EAR_THRESHOLD` | 0.25 | Quanto menor, mais fechado precisa estar o olho para contar |
+| `FRAMES_FECHADOS` | 15 | ≈ 0,5 s a 30 fps — aumentar reduz falsos positivos |
+| `BPM_MIN` | 50 | Abaixo → bradycardia, alerta fisiológico |
+| `BPM_MAX` | 120 | Acima → taquicardia, alerta fisiológico |
+| `SPO2_MIN` | 94 | Abaixo → hipóxia, alerta fisiológico |
+| `min_detection_confidence` | 0.5 | Confiança mínima da detecção facial (0–1) |
+| `max_num_faces` | 1 | Número máximo de rostos monitorados |
 
-> 💡 **Dica:** Aumente `FRAMES_FECHADOS` para evitar falsos positivos com piscadas normais (piscada dura ~3-4 frames).
+> 💡 **Dica:** Piscadas normais duram ~3–4 frames. Mantenha `FRAMES_FECHADOS` ≥ 15 para evitar falsos alarmes.
+
 ---
 
 ## 🧪 Como Testar o Sistema
 
+```mermaid
+flowchart LR
+    T1["✅ Passo 1\nTestar Arduino\nEnviar 1 → buzzer toca\nEnviar 0 → buzzer para"]
+    T2["✅ Passo 2\nTestar Webcam\nRodar Python sem Arduino\nVer detecção facial"]
+    T3["✅ Passo 3\nTestar MAX30102\nColocar dedo no sensor\nVer BPM no Serial Monitor"]
+    T4["✅ Passo 4\nTeste Completo\nFechar olhos > 0,5 s\nAlarme deve soar"]
+
+    T1 --> T2 --> T3 --> T4
+```
+
 ### ✅ Passo 1: Testar Arduino
-Grave o código no Arduino e abra o Serial Monitor. Envie `'1'` - o buzzer deve tocar. Envie `'0'` - deve parar.
+Grave o código no Arduino e abra o Serial Monitor (9600 baud). Envie `'1'` — o buzzer deve tocar. Envie `'0'` — deve parar.
 
 ### ✅ Passo 2: Testar Webcam
-Execute o script Python sem o Arduino conectado para ver se a detecção facial funciona.
+Execute o script Python sem o Arduino conectado para verificar se a detecção facial e o cálculo do EAR funcionam corretamente.
 
-### ✅ Passo 3: Teste Completo
-Conecte o Arduino, execute o script e feche os olhos por 1 segundo. O alarme deve tocar.
+### ✅ Passo 3: Testar MAX30102
+Coloque o dedo no sensor e observe no Serial Monitor valores como `BPM:72,SPO2:98`. Confirme leituras estáveis antes de integrar.
+
+### ✅ Passo 4: Teste Completo
+Conecte tudo, execute o script Python e feche os olhos por mais de 0,5 segundo. O alarme deve soar. Ao abrir os olhos, deve parar automaticamente.
 
 ---
 
-## 🔧 Solução de Problemas
+## 🔧 Possíveis Problemas e Soluções 
 
 | Problema | Possível Causa | Solução |
 |----------|----------------|---------|
-| Porta não encontrada | Porta serial incorreta | No Windows: Verifique em "Gerenciador de Dispositivos" → Portas COM<br>No Linux: `ls /dev/ttyUSB*` ou `/dev/ttyACM*` |
-| MediaPipe não detecta rosto | Iluminação ruim ou rosto muito longe | Melhore a iluminação, aproxime-se da câmera (30-70cm) |
-| Alarme não desliga | EAR nunca sobe acima do limiar | Ajuste `EAR_THRESHOLD` para um valor maior (ex: 0.28) |
-| Falso alarme ao piscar | `FRAMES_FECHADOS` muito baixo | Aumente `FRAMES_FECHADOS` para 20-25 |
-| Erro de permissão na porta | Usuário sem acesso serial | Linux: `sudo usermod -a -G dialout $USER`<br>Windows: Execute como administrador |
+| Porta não encontrada | Porta serial incorreta | Windows: Gerenciador de Dispositivos → Portas COM; Linux: `ls /dev/ttyUSB*` ou `ls /dev/ttyACM*` |
+| MediaPipe não detecta rosto | Iluminação ruim ou distância excessiva | Melhore iluminação; posicione rosto a 30–70 cm |
+| Alarme não desliga | EAR sempre abaixo do limiar | Aumente `EAR_THRESHOLD` para 0.28 |
+| Falso alarme ao piscar | `FRAMES_FECHADOS` muito baixo | Aumente para 20–25 |
+| MAX30102 não encontrado | Fiação I2C incorreta | Verifique SDA → A4 e SCL → A5 no Uno |
+| BPM zerado ou errático | Dedo mal posicionado | Mantenha dedo imóvel sobre o sensor; aguarde 5 s |
+| Erro de permissão na porta | Usuário sem acesso serial | Linux: `sudo usermod -a -G dialout $USER`; Windows: Execute como administrador |
 
 ---
 
@@ -313,23 +370,21 @@ Conecte o Arduino, execute o script e feche os olhos por 1 segundo. O alarme dev
 ```
 projeto-alarme/
 ├── arduino/
-│   └── alarme.ino          # Código do Arduino
+│   └── alarme_biometrico.ino     # Arduino: buzzer + MAX30102
 ├── python/
-│   └── detector_sonolencia.py  # Script principal
-└── README.md               # Esta documentação
+│   └── detector_sonolencia.py    # Script principal Python
+└── README.md                     # Esta documentação
 ```
-
 ---
 
 ## 📄 Licença
 
 **📜 Licença GPL-3.0:** Este projeto está sob licença GNU General Public License v3.0. Você pode usar, modificar e distribuir, desde que mantenha a mesma licença e os créditos ao autor original.
 
-**📸 Instagram:** [@jefferson.0_1](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1) | **📅 Versão:** 1.0 | **🚀 Projeto de Alarme com MediaPipe e Arduino**
+**📸 Instagram:** [[@jefferson.0_1](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1)](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1) | **📅 Versão:** 1.1 | **🚀 Projeto de Alarme com MediaPipe, Arduino e Sensor Biométrico**
 
 ---
 
-
-
-
-
+> **Referências:**
+> SOUKUPOVÁ, Tereza; ČECH, Jan. Real-time eye blink detection using facial landmarks. *Computer Vision Winter Workshop*, 2016.
+> MAXIM INTEGRATED. *MAX30102 Datasheet: High-Sensitivity Pulse Oximeter and Heart-Rate Sensor*. Rev. 4, 2016.
