@@ -338,16 +338,16 @@ flowchart LR
 ```
 
 ### ✅ Passo 1: Testar Arduino
-Grave o código no Arduino e abra o Serial Monitor (9600 baud). Envie `'1'` — o buzzer deve tocar. Envie `'0'` — deve parar.
+Gravar o código no Arduino e abri o Serial Monitor (9600 baud). Envie `'1'` — o buzzer deve tocar. Envie `'0'` — deve parar.
 
 ### ✅ Passo 2: Testar Webcam
 Execute o script Python sem o Arduino conectado para verificar se a detecção facial e o cálculo do EAR funcionam corretamente.
 
 ### ✅ Passo 3: Testar MAX30102
-Coloque o dedo no sensor e observe no Serial Monitor valores como `BPM:72,SPO2:98`. Confirme leituras estáveis antes de integrar.
+Colocar  o dedo/braço no sensor e observe no Serial Monitor valores como `BPM:72,SPO2:98`. Confirme leituras estáveis antes de integrar.
 
 ### ✅ Passo 4: Teste Completo
-Conecte tudo, execute o script Python e feche os olhos por mais de 0,5 segundo. O alarme deve soar. Ao abrir os olhos, deve parar automaticamente.
+Conecte tudo, executar o script Python e feche os olhos por mais de 0,5 segundo. O alarme deve soar. Ao abrir os olhos, deve parar automaticamente.
 
 ---
 
