@@ -73,3 +73,5 @@
   - [🤖 Automação com Prompts Estruturados](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-automa%C3%A7%C3%A3o-com-prompts-estruturados)
   - [📊 Gerenciamento de Prompts em Escala](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-gerenciamento-de-prompts-em-escala)
   - [⭐ Melhores Práticas: Gramática e Sintaxe](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-melhores-pr%C3%A1ticas-gram%C3%A1tica-e-sintaxe)
+
+- [Pulseira Assistiva](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/SensoPulse-%E2%80%94-Pulseira-Assistiva#1-vis%C3%A3o-geral)
