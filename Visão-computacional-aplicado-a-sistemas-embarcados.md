@@ -386,6 +386,23 @@ projeto-alarme/
 ---
 
 > **Referências:**
-> SOUKUPOVÁ, Tereza; ČECH, Jan. Real-time eye blink detection using facial landmarks. *Computer Vision Winter Workshop*, 2016.
 
-> MAXIM INTEGRATED. *MAX30102 Datasheet: High-Sensitivity Pulse Oximeter and Heart-Rate Sensor*. Rev. 4, 2016.
+> BLUM, Jeremy. Explorando o Arduino: ferramentas e técnicas para engenharia prática. 2. ed. São Paulo: Novatec, 2021.
+
+> BRADSKI, Gary; KAEHLER, Adrian. Learning OpenCV 3: computer vision in C++ with the OpenCV library. Sebastopol: O'Reilly Media, 2017.
+
+> MAXIM INTEGRATED. MAX30102 Datasheet: High-Sensitivity Pulse Oximeter and Heart-Rate Sensor. Rev. 4, 2016.
+
+> MCKINNEY, Wes. Python para análise de dados: tratamento de dados com Pandas, NumPy e IPython. 2. ed. São Paulo: Novatec, 2018.
+
+> MONK, Simon. Programando com Arduino: começando com sketches. 2. ed. Porto Alegre: Bookman, 2017.
+
+> OBSERVATÓRIO NACIONAL DE SEGURANÇA VIÁRIA. Quem somos. Disponível em: https://www.onsv.org.br/sobre-nos/institucional. Acesso em: 2 jun. 2026.
+
+> SOUKUPOVÁ, Tereza; ČECH, Jan. Real-time eye blink detection using facial landmarks. In: COMPUTER VISION WINTER WORKSHOP, 21., 2016, Rimske Toplice. Anais [...]. Ljubljana: Slovenian Pattern Recognition Society, 2016.
+
+> STROUSTRUP, Bjarne. A linguagem de programação C++. 4. ed. Porto Alegre: Bookman, 2014.
+
+> SWEIGART, Al. Automatize tarefas maçantes com Python: programação prática para iniciantes. 2. ed. São Paulo: Novatec, 2021.
+
+WORLD ECONOMIC FORUM. The Future of Jobs Report 2025. Genebra: WEF, 8 jan. 2025. Disponível em: https://www.weforum.org/publications/the-future-of-jobs-report-2025. Acesso em: 3 jun. 2026.
