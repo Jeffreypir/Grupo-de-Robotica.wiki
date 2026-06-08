@@ -5,7 +5,7 @@
 
 ## 📖 Visão Geral do Projeto
 
-Sistema de alarme inteligente que utiliza **visão computacional** e **MediaPipe** para detectar quando uma pessoa está com os olhos fechados por tempo prolongado (sonolência) e ativa um alarme sonoro via Arduino. O sensor biométrico **MAX30102** complementa o sistema medindo frequência cardíaca (BPM) e saturação de oxigênio no sangue (SpO₂), tornando os alertas mais confiáveis.
+Sistema de alarme inteligente que utiliza **visão computacional** e **MediaPipe** para detectar quando uma pessoa está com os olhos fechados por tempo prolongado (sonolência) e ativa um alarme sonoro via Arduino. O sensor biométrico **MAX30102** complementa o sistema medindo frequência cardíaca (BPM) e saturação de oxigênio no sangue (SpO₂), tornando os alertas mais confiáveis. Essa página foi desenvolvida com o intuito de ser um esqueleto estrutural contendo esquemas de montagem e referencial teórico que subsidiarão a construção  e implementação do projeto.
 
 ### 🎯 Aplicações
 - Segurança de motoristas de ônibus e veículos de grande porte
