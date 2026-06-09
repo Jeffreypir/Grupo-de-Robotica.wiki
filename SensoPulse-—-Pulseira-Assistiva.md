@@ -2,8 +2,12 @@
 
 Dispositivo vestível baseado em **Arduino Nano** que detecta obstáculos usando um sensor ultrassônico e alerta o usuário por **vibração háptica** e **som**, de forma proporcional à distância do obstáculo.
 
-> **Projeto educacional** desenvolvido por alunos do Ensino Médio da EREFEM MJK como parte do Grupo de Robótica de Arcoverde/PE.
-> Ao final desta documentação você saberá montar, programar e testar a pulseira SensoPulse do zero.
+> **Projeto educacional** desenvolvido para estudantes do Ensino Médio como parte do Grupo de Robótica .
+> A finalidade dessa documentação é montar, programar e testar a pulseira SensoPulse do zero.
+
+> Autor: Jefferson Bezerra dos Santos
+
+
 
 [![Licença GPL v3](https://img.shields.io/badge/licença-GPLv3-green)](https://www.gnu.org/licenses/gpl-3.0.html)
 ![Plataforma](https://img.shields.io/badge/plataforma-Arduino_Nano-blue)
