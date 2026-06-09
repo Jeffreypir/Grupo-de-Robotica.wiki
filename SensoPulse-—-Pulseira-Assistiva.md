@@ -932,7 +932,12 @@ SensoPulse/
 
 ## Licença
 
-Este projeto está licenciado sob a **Licença MIT** — sinta-se livre para usar, modificar e distribuir com os devidos créditos.
+Este projeto está licenciado sob os termos da **GNU General Public License v3.0 (GPL-3.0)**.
+
+Você pode usar, modificar e redistribuir este software, desde que mantenha a mesma licença em trabalhos derivados e disponibilize o código-fonte.
+
+Para mais detalhes, consulte o arquivo LICENSE ou acesse:
+https://www.gnu.org/licenses/gpl-3.0.html
 
 ---
 
