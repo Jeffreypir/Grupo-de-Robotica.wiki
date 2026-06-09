@@ -3,9 +3,9 @@
 Dispositivo vestível baseado em **Arduino Nano** que detecta obstáculos usando um sensor ultrassônico e alerta o usuário por **vibração háptica** e **som**, de forma proporcional à distância do obstáculo.
 
 > **Projeto educacional** desenvolvido por alunos do Ensino Médio da EREFEM MJK como parte do Grupo de Robótica de Arcoverde/PE.
-> Ao final desta documentação você saberá montar, programar e testar a pulseira SensoPulse do zero, com custo inferior a R$ 70.
+> Ao final desta documentação você saberá montar, programar e testar a pulseira SensoPulse do zero.
 
-![Licença MIT](https://img.shields.io/badge/licença-MIT-green)
+[![Licença GPL v3](https://img.shields.io/badge/licença-GPLv3-green)](https://www.gnu.org/licenses/gpl-3.0.html)
 ![Plataforma](https://img.shields.io/badge/plataforma-Arduino_Nano-blue)
 
 
@@ -204,7 +204,9 @@ A ideia é simples: o pino alterna entre 5 V e 0 V muito rapidamente (490 Hz nos
 
 A proporção do tempo em nível HIGH chama-se **duty cycle** e é controlada por um número de 0 a 255:
 
-$$DC\;(\%) = \frac{\text{valor PWM}}{255} \times 100$$
+```math
+DC\;(\%) = \frac{\text{valor PWM}}{255} \times 100
+```
 
 $$V_{\text{média}}\;(\text{V}) = \frac{\text{valor PWM}}{255} \times 5$$
 
@@ -556,7 +558,7 @@ flowchart LR
 /*
  * SensoPulse — Pulseira Assistiva para Deficientes Visuais
  * Hardware : Arduino Nano (ATmega328P) + HC-SR04 + Motor + Buzzer
- * Versão   : 1.0.0  |  Licença: MIT
+ * Versão   : 1.0.0  |  Licença: GPL-3
  *
  * ZONAS:
  *   > 150 cm  → SEGURA  — sem alerta
@@ -565,138 +567,11 @@ flowchart LR
  *     < 50    → PERIGO  — vibração forte + 2000 Hz
  */
 
-// ── Pinos ─────────────────────────────────────────────────────
-const int TRIG_PIN   = 2;   // OUTPUT: dispara pulso ultrassônico
-const int ECHO_PIN   = 3;   // INPUT:  recebe o eco
-const int BUZZER_PIN = 9;   // PWM (~): frequência do buzzer
-const int MOTOR_PIN  = 10;  // PWM (~): intensidade do motor
-
-// ── Limiares de distância (cm) ────────────────────────────────
-const int ZONA_SEGURA = 150;
-const int ZONA_ALERTA = 100;
-const int ZONA_PERIGO = 50;
-
-// ── Intensidades do motor — PWM 0–255 ─────────────────────────
-// V_média = (PWM / 255) × 5 V
-const int MOTOR_FRACO  = 80;   // ≈ 1,6 V  →  31% duty cycle
-const int MOTOR_MEDIO  = 160;  // ≈ 3,1 V  →  63% duty cycle
-const int MOTOR_FORTE  = 255;  //   5,0 V  → 100% duty cycle
-
-long duracao;
-int  distanciaCm;
-
-// ════════════════════════════════════════════════════════════════
-void setup() {
-  pinMode(TRIG_PIN,   OUTPUT);
-  pinMode(ECHO_PIN,   INPUT);
-  pinMode(BUZZER_PIN, OUTPUT);
-  pinMode(MOTOR_PIN,  OUTPUT);
-
-  Serial.begin(9600);
-  Serial.println("SensoPulse v1.0 — Inicializado");
-
-  // Dois pulsos curtos confirmam que o dispositivo está pronto
-  for (int i = 0; i < 2; i++) {
-    analogWrite(MOTOR_PIN, MOTOR_FORTE);
-    tone(BUZZER_PIN, 1000, 100);
-    delay(150);
-    analogWrite(MOTOR_PIN, 0);
-    delay(100);
-  }
+// Aqui ficará a programação a ser desenvolvida
+void setup(){
 }
 
-// ════════════════════════════════════════════════════════════════
-void loop() {
-  distanciaCm = medirDistancia();
-
-  Serial.print("Distância: ");
-  Serial.println(distanciaCm > 0 ? String(distanciaCm) + " cm" : "Sem eco.");
-
-  if      (distanciaCm <= 0 || distanciaCm > ZONA_SEGURA) desligarAlertas();
-  else if (distanciaCm > ZONA_ALERTA)                      alertaLeve();
-  else if (distanciaCm > ZONA_PERIGO)                      alertaModerado();
-  else                                                      alertaPerigo();
-}
-
-// ════════════════════════════════════════════════════════════════
-//  FUNÇÕES
-// ════════════════════════════════════════════════════════════════
-
-/**
- * medirDistancia()
- * Aciona o HC-SR04 e converte o tempo de eco em centímetros.
- *
- * Fórmula: d (cm) = duração (µs) × 0,0343 / 2
- *   0,0343 = velocidade do som em cm/µs (≈ 20 °C)
- *   ÷ 2    = o sinal percorre IDA + VOLTA
- *
- * Retorna: distância em cm, ou -1 se não houver eco.
- */
-int medirDistancia() {
-  digitalWrite(TRIG_PIN, LOW);
-  delayMicroseconds(2);
-
-  digitalWrite(TRIG_PIN, HIGH);
-  delayMicroseconds(10);      // pulso de 10 µs exigido pelo HC-SR04
-  digitalWrite(TRIG_PIN, LOW);
-
-  // Timeout de 30.000 µs evita travamento sem obstáculo
-  duracao = pulseIn(ECHO_PIN, HIGH, 30000);
-
-  if (duracao == 0) return -1;
-
-  return (int)(duracao * 0.0343 / 2);
-}
-
-/**
- * alertaLeve() — Zona 100–150 cm
- * Vibração suave + 800 Hz · Ciclo: 100ms ON / 700ms OFF
- * Sensação: "atenção, algo à frente"
- */
-void alertaLeve() {
-  analogWrite(MOTOR_PIN, MOTOR_FRACO);
-  tone(BUZZER_PIN, 800);
-  delay(100);
-  noTone(BUZZER_PIN);
-  analogWrite(MOTOR_PIN, 0);
-  delay(700);
-}
-
-/**
- * alertaModerado() — Zona 50–100 cm
- * Vibração média + 1200 Hz · Ciclo: 200ms ON / 200ms OFF
- * Sensação: "cuidado, obstáculo próximo"
- */
-void alertaModerado() {
-  analogWrite(MOTOR_PIN, MOTOR_MEDIO);
-  tone(BUZZER_PIN, 1200);
-  delay(200);
-  noTone(BUZZER_PIN);
-  analogWrite(MOTOR_PIN, 0);
-  delay(200);
-}
-
-/**
- * alertaPerigo() — Zona < 50 cm
- * Vibração forte + 2000 Hz · Ciclo: 100ms ON / 50ms OFF
- * Sensação: "PARE! Obstáculo muito próximo!"
- */
-void alertaPerigo() {
-  analogWrite(MOTOR_PIN, MOTOR_FORTE);
-  tone(BUZZER_PIN, 2000);
-  delay(100);
-  noTone(BUZZER_PIN);
-  delay(50);
-}
-
-/**
- * desligarAlertas() — Zona segura ou sem eco
- * Desliga motor e buzzer completamente.
- */
-void desligarAlertas() {
-  analogWrite(MOTOR_PIN, 0);
-  noTone(BUZZER_PIN);
-  delay(200);
+void loop(){
 }
 ```
 
