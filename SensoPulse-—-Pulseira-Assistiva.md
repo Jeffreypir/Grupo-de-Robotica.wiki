@@ -8,9 +8,9 @@ Dispositivo vestível baseado em **Arduino Nano** que detecta obstáculos usando
 > Autor: Jefferson Bezerra dos Santos
 
 
-
-[![Licença GPL v3](https://img.shields.io/badge/licença-GPLv3-green)](https://www.gnu.org/licenses/gpl-3.0.html)
-![Plataforma](https://img.shields.io/badge/plataforma-Arduino_Nano-blue)
+[![Licença GPL v3](https://img.shields.io/badge/licença-GPLv3-green?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0.html)
+![Plataforma](https://img.shields.io/badge/plataforma-Arduino_Nano%40-blue?style=for-the-badge)
+[![📸 Instagram](https://img.shields.io/badge/Instagram-%40jefferson.0__1-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jefferson.0_1?igsh=ZDdkdzRndXJsN3U1)
 
 
 ---
