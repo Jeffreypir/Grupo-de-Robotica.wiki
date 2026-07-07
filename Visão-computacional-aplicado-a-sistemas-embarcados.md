@@ -412,4 +412,4 @@ projeto-alarme/
 
 > SWEIGART, Al. Automatize tarefas maçantes com Python: programação prática para iniciantes. 2. ed. São Paulo: Novatec, 2021.
 
-WORLD ECONOMIC FORUM. The Future of Jobs Report 2025. Genebra: WEF, 8 jan. 2025. Disponível em: https://www.weforum.org/publications/the-future-of-jobs-report-2025. Acesso em: 3 jun. 2026.
+> WORLD ECONOMIC FORUM. The Future of Jobs Report 2025. Genebra: WEF, 8 jan. 2025. Disponível em: https://www.weforum.org/publications/the-future-of-jobs-report-2025. Acesso em: 3 jun. 2026.
