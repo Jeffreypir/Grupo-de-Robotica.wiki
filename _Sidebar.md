@@ -76,7 +76,7 @@
   - [⭐ Melhores Práticas: Gramática e Sintaxe](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-melhores-pr%C3%A1ticas-gram%C3%A1tica-e-sintaxe)
 
 #### 🔸 Microclimas com Arduino
-- [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-sobre-o-projeto)
+- [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#monitoramento-de-temperatura-e-umidade-do-ar-com-arduino-e-estat%C3%ADstica)
   - [🏗️ Arquitetura do sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#%EF%B8%8F-arquitetura-do-sistema)
   - [📁 Estrutura](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-estrutura)
   - [⚙️ Materiais utilizados](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#%EF%B8%8F-materiais-utilizados)
