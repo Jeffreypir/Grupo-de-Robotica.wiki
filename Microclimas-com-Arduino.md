@@ -79,7 +79,7 @@ microclimas_em_foco/
 - Bateria/fonte portátil por kit
 - Python 3 com `pandas`, `numpy`, `matplotlib`, `pyserial`
 
-## 🔬 Metodologia resumida
+## 🔬 Metodologia 
 
 1. **Mapeamento**: seleção de 3 a 5 pontos com microclimas distintos (sala comum, pátio coberto, área externa, biblioteca, corredor).
 2. **Montagem e programação**: circuito Arduino + DHT11 + SD, com buffer circular e gravação estruturada em CSV.
