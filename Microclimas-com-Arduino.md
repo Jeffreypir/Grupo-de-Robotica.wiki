@@ -119,4 +119,6 @@ Projeto desenvolvido pelo Grupo de Robótica, sob orientação do professor Jeff
 
 ## 📄 Licença
 
-Este projeto está licenciado sob os termos da licença MIT — veja o arquivo [[LICENSE](https://claude.ai/chat/LICENSE)](LICENSE) para detalhes.
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
+
+Este projeto está licenciado sob os termos da licença **GPL v3** — veja o link acima para detalhes.
