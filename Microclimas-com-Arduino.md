@@ -1,12 +1,11 @@
 
-**Monitoramento de Temperatura e Umidade do Ar com Arduino e Estatística**
+## Monitoramento de Temperatura e Umidade do Ar com Arduino e Estatística
 
 Projeto de Educação Ambiental e STEAM desenvolvido pelo Grupo de Robótica.
 
 ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?logo=arduino&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Pandas%20%7C%20NumPy%20%7C%20Matplotlib-3776AB?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
