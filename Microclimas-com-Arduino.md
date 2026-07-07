@@ -90,7 +90,7 @@ microclimas_em_foco/
 
 ### 📘 Diário de bordo
 
-A ser adicionado
+*Nesta seção adicionados os diários de bordo.*
 
 ## 📊 Resultados esperados
 
