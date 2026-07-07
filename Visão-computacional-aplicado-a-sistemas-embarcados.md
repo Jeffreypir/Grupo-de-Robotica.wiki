@@ -30,6 +30,8 @@ Sistema de alarme inteligente que utiliza **visão computacional** e **MediaPipe
 
 ---
 
+## 🧭 Metodologia 
+
 ## 🧮 Fundamentos Matemáticos
 
 Esta seção explica a base matemática do sistema e os conceitos utilizados.
@@ -376,6 +378,11 @@ projeto-alarme/
 └── README.md                     # Esta documentação
 ```
 ---
+
+## 📓 Diário de bordo
+
+*Seção dos diários de bordo.*
+
 
 ## 📄 Licença
 
