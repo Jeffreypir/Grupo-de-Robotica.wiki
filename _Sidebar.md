@@ -74,4 +74,17 @@
   - [📊 Gerenciamento de Prompts em Escala](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-gerenciamento-de-prompts-em-escala)
   - [⭐ Melhores Práticas: Gramática e Sintaxe](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-melhores-pr%C3%A1ticas-gram%C3%A1tica-e-sintaxe)
 
+#### 🔸 Microclimas com Arduino
+- [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-sobre-o-projeto)
+ - [🏗️ Arquitetura do sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#%EF%B8%8F-arquitetura-do-sistema)
+ - [📁 Estrutura](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-estrutura)
+ - [⚙️ Materiais utilizados](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#%EF%B8%8F-materiais-utilizados)
+ - [🔬 Metodologia](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-metodologia)
+ - [📘 Diário de bordo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-di%C3%A1rio-de-bordo)
+ - [🟢 Código do Arduino](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-c%C3%B3digo-do-arduino)
+ - [🐍 Código Python](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-c%C3%B3digo-python)
+ - [📊 Resultados esperados](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-resultados-esperados)
+ - [📚 Referências](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-refer%C3%AAncias)
+ - [📄 Licença](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Microclimas-com-Arduino#-licen%C3%A7a)
+
 - [Pulseira Assistiva](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/SensoPulse-%E2%80%94-Pulseira-Assistiva#1-vis%C3%A3o-geral)
