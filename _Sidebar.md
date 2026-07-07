@@ -63,6 +63,7 @@
   - [🟢 Código do Arduino](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-c%C3%B3digo-do-arduino)
   - [🐍 Código Python](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-c%C3%B3digo-python)
   - [⚙️ Parâmetros Ajustáveis para os testes](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#%EF%B8%8F-par%C3%A2metros-ajust%C3%A1veis-para-os-testes)
+  - [📓 Diário de bordo](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-di%C3%A1rio-de-bordo)
 
 #### 🔸 Gramática e sintaxe na engenharia de prompts
 - [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Engenharia-de-promps#-gram%C3%A1tica-e-sintaxe-na-engenharia-de-prompts)
