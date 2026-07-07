@@ -55,7 +55,7 @@
   - [🔁 Estrutura de Funcionamento](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/M%C3%A3o-Rob%C3%B3tica-Sustent%C3%A1vel#-estrutura-de-funcionamento)
 
 #### 🔸 Visão computacional com embarcados: projeto alarme
-- [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe-e-arduino)
+- [📖 Visão geral do projeto](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe-arduino-e-sensor-biom%C3%A9trico)
    - [🧮 Fundamentos Matemáticos](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-sistema-de-alarme-com-mediapipe-e-arduino)
    - [🔧 Hardware Necessário](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#-hardware-necess%C3%A1rio)
    - [🏗️ Arquitetura do Sistema](https://github.com/Jeffreypir/Grupo-de-Robotica/wiki/Vis%C3%A3o-computacional-aplicado-a-sistemas-embarcados#%EF%B8%8F-arquitetura-do-sistema)
