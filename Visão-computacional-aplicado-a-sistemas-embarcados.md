@@ -383,6 +383,256 @@ projeto-alarme/
 
 *Seção dos diários de bordo.*
 
+# Conteúdo Técnico dos Módulos
+## Programação e Robótica — Agosto e Setembro
+
+> Observação: os diagramas abaixo usam sintaxe **Mermaid**. Eles renderizam automaticamente em GitHub, GitLab, Obsidian, VS Code (extensão Markdown Preview Mermaid) e Notion. Se abrir em um leitor que não suporta Mermaid, o código ainda é legível como estrutura de blocos e setas.
+
+---
+
+## MÓDULO 1 — Fundamentos da Programação e da Robótica
+**Semanas 1 e 2**
+
+### 1. Diagrama de conceitos
+
+```mermaid
+graph TD
+    A[Fundamentos] --> B[Lógica de programação]
+    A --> C[Robótica básica]
+    B --> B1[Variáveis e tipos de dados]
+    B --> B2[Condicionais - if/else]
+    B --> B3[Laços de repetição - for/while]
+    B --> B4[Algoritmos e fluxogramas]
+    C --> C1[Sensores]
+    C --> C2[Atuadores]
+    C --> C3[Sistemas ciber-físicos]
+    C --> C4[Entrada -> Processamento -> Saída]
+```
+
+### 2. Matemática envolvida
+- **Lógica booleana:** operadores E (AND), OU (OR), NÃO (NOT) — base das estruturas condicionais.
+- **Sistema binário:** conversão decimal ↔ binário, já que todo processamento digital opera em 0s e 1s.
+- **Aritmética básica:** operadores (+, −, ×, ÷, %) usados em variáveis e contadores de laços.
+- **Plano cartesiano (x, y):** introdução à ideia de posição e deslocamento, essencial para pensar em movimento de robôs.
+- **Ângulos (graus):** noção inicial de rotação, usada mais tarde em servos e sensores.
+
+### 3. Linguagens de programação
+- **Pseudocódigo** — para estruturar o raciocínio lógico antes de programar.
+- **Programação em blocos** (ex.: Scratch ou Blockly) — introdução visual à lógica sequencial.
+- **Python (introdução)** — sintaxe básica: variáveis, `print()`, `input()`, `if/else`, `for`, `while`.
+
+### 4. Exemplos de código e explicações
+
+**Exemplo 1 — Variáveis, condicional e laço (Python):**
+```python
+# Contador simples com decisão
+temperatura = 28
+
+if temperatura > 30:
+    print("Está muito quente!")
+elif temperatura > 20:
+    print("Temperatura agradável.")
+else:
+    print("Está frio.")
+
+# Laço de repetição: simula 5 "leituras de sensor"
+for leitura in range(1, 6):
+    print(f"Leitura {leitura}: sensor OK")
+```
+**Explicação:** a variável `temperatura` guarda um valor numérico. O bloco `if/elif/else` é a estrutura condicional — só um dos três blocos é executado, dependendo do valor. O `for` repete a ação 5 vezes, contando de 1 a 5 (`range(1, 6)`); é a mesma lógica usada depois para repetir a leitura de um sensor real no Arduino.
+
+**Exemplo 2 — Pseudocódigo de um algoritmo de robótica:**
+```text
+INÍCIO
+  LER valor_do_sensor
+  SE valor_do_sensor > limite ENTÃO
+      LIGAR atuador
+  SENÃO
+      DESLIGAR atuador
+  FIM SE
+FIM
+```
+**Explicação:** antes de programar em qualquer linguagem, o pseudocódigo ajuda a planejar a lógica: ler uma entrada (sensor), decidir com uma condição e agir sobre uma saída (atuador). Esse é exatamente o padrão *entrada → processamento → saída* que será usado com hardware real no Módulo 2.
+
+### 5. Circuito
+Não há circuito físico neste módulo — o foco é conceitual. Pode-se usar simuladores (ex. Tinkercad Circuits) para primeiro contato visual com componentes.
+
+### 6. Material utilizado
+- Computador ou notebook com acesso à internet
+- Editor de blocos (Scratch/Blockly) e/ou Python instalado (ou uso via navegador, ex. Replit)
+- Apostila/slides de fundamentos de lógica
+- Quadro branco ou lousa para fluxogramas
+- Kit de robótica educacional básico (opcional, para manipulação física de conceitos)
+
+---
+
+## MÓDULO 2 — Arduino, Buzzer, Sensor Biométrico e Comunicação Serial
+**Semanas 3 e 4**
+
+### 1. Diagrama de conceitos
+
+```mermaid
+graph TD
+    A[Arduino Uno] --> B[Pinos digitais]
+    A --> C[Pinos analógicos]
+    A --> D[Comunicação Serial - UART]
+    B --> B1[Buzzer - saída PWM/digital]
+    C --> C1[Sensor biométrico - leitura analógica]
+    D --> D1[Monitor Serial / Python via pySerial]
+    B1 --> E[Sinal sonoro]
+    C1 --> F[Sinal de pulso/batimento]
+    F --> D
+    E --> D
+```
+
+### 2. Diagrama do circuito
+
+```mermaid
+graph LR
+    USB[Cabo USB] --- ARD[Arduino Uno]
+    ARD -- "Pino 8 (digital)" --> BUZ[Buzzer]
+    ARD -- "GND" --> BUZ
+    ARD -- "5V" --> SEN[Sensor de pulso biométrico]
+    ARD -- "GND" --> SEN
+    SEN -- "Pino A0 (analógico)" --> ARD
+    ARD -- "TX/RX Serial" --> PC[Computador]
+```
+
+**Tabela de conexões (pinos):**
+
+| Componente | Pino no Arduino | Tipo de sinal |
+|---|---|---|
+| Buzzer (+) | Pino digital 8 | Digital/PWM |
+| Buzzer (−) | GND | — |
+| Sensor biométrico (sinal) | Pino analógico A0 | Analógico (0–1023) |
+| Sensor biométrico (VCC) | 5V | Alimentação |
+| Sensor biométrico (GND) | GND | — |
+| Comunicação com PC | USB (TX/RX internos) | Serial (UART) |
+
+### 3. Matemática envolvida
+- **Lei de Ohm (V = R × I):** entender tensão, corrente e resistência no circuito.
+- **Conversão analógico-digital (ADC):** o Arduino Uno tem resolução de 10 bits → valores de 0 a 1023 representando 0 a 5V. Fórmula: `Tensão = (leitura / 1023) × 5V`.
+- **Frequência e período do som (buzzer):** `T = 1/f` (período em segundos = 1 dividido pela frequência em Hz); o buzzer emite som variando a frequência do pulso digital.
+- **PWM (Modulação por largura de pulso):** duty cycle em porcentagem = tempo em nível alto ÷ período total × 100.
+- **Taxa de amostragem (sensor biométrico):** quantas leituras por segundo são feitas para detectar picos de pulso (batimentos por minuto — BPM), envolvendo cálculo de intervalos de tempo entre picos.
+- **Baud rate (comunicação serial):** velocidade de transmissão em bits por segundo (ex. 9600 bps), usada para calcular o tempo aproximado de envio de dados.
+
+### 4. Linguagens de programação
+- **C/C++ (Arduino IDE / Wiring)** — linguagem usada para programar o microcontrolador (`setup()`, `loop()`, `pinMode()`, `analogRead()`, `digitalWrite()`, `Serial.begin()`, `Serial.print()`).
+- **Python (pySerial)** — leitura dos dados enviados pela porta serial do Arduino no computador.
+
+### 5. Material utilizado
+- Placa Arduino Uno (ou compatível)
+- Cabo USB tipo A/B
+- Buzzer piezoelétrico (ativo ou passivo)
+- Sensor biométrico de pulso (ex. Pulse Sensor ou similar)
+- Protoboard (placa de ensaio)
+- Jumpers macho-macho e macho-fêmea
+- Resistores (conforme necessidade do sensor/buzzer)
+- Computador com Arduino IDE instalado
+
+---
+
+## MÓDULO 3 — Visão Computacional com Python e MediaPipe
+**Semanas 5 e 6**
+
+### 1. Diagrama de conceitos e pipeline
+
+```mermaid
+graph LR
+    A[Webcam] --> B[Captura de frame - OpenCV]
+    B --> C[Pré-processamento da imagem]
+    C --> D[Detecção de landmarks - MediaPipe]
+    D --> E[Extração de coordenadas x,y,z]
+    E --> F[Cálculo geométrico - ângulos e distâncias]
+    F --> G[Ação/resposta - ex. contagem, alerta, controle]
+```
+
+### 2. Matemática envolvida
+- **Coordenadas cartesianas (x, y) e espaciais (x, y, z):** cada landmark (ponto de referência, ex. articulação da mão ou rosto) é representado por coordenadas normalizadas (0 a 1) relativas ao frame da imagem.
+- **Distância euclidiana:** `d = √((x2−x1)² + (y2−y1)²)`, usada para medir a distância entre dois pontos-chave (ex. entre dedos).
+- **Trigonometria (ângulos entre pontos):** cálculo de ângulo entre três pontos usando o produto escalar (`cosθ = (A·B)/(|A||B|)`), aplicado por exemplo para medir a flexão de um cotovelo ou joelho.
+- **Vetores:** subtração de coordenadas para obter vetores direcionais entre landmarks.
+- **Normalização:** conversão de coordenadas relativas (0 a 1) para pixels reais (`x_pixel = x_normalizado × largura_do_frame`).
+- **Matrizes de transformação (introdução):** usadas internamente pelo MediaPipe para mapear landmarks 3D — bom momento para introduzir a ideia de transformação linear.
+
+### 3. Linguagens de programação
+- **Python** — linguagem principal do módulo.
+- **Bibliotecas:**
+  - `OpenCV` (`cv2`) — captura e manipulação de imagens/vídeo.
+  - `MediaPipe` — detecção de landmarks (mãos, rosto, pose).
+  - `NumPy` — operações matemáticas com vetores e arrays.
+
+### 4. Circuito
+Não há circuito eletrônico neste módulo — o processamento ocorre via software. Caso o projeto integre um retorno físico (ex. LED, som), o circuito será apresentado no Módulo 4 (integração).
+
+### 5. Material utilizado
+- Computador com webcam (interna ou USB)
+- Python 3 instalado
+- Bibliotecas: OpenCV, MediaPipe, NumPy (via `pip install`)
+- Ambiente de desenvolvimento (VS Code, Jupyter ou similar)
+- Boa iluminação no ambiente (para melhor precisão da detecção)
+
+---
+
+## MÓDULO 4 — Integração, Projeto Final e Apresentação
+**Semanas 7 e 8**
+
+### 1. Diagrama de conceitos (arquitetura geral do projeto)
+
+```mermaid
+graph TD
+    A[Webcam] --> B[Python + OpenCV + MediaPipe]
+    B --> C[Cálculo de landmarks/ângulos]
+    C --> D{Condição atendida?}
+    D -- Sim --> E[Envio via Serial - pySerial]
+    D -- Não --> B
+    E --> F[Arduino recebe comando]
+    F --> G[Buzzer emite som]
+    F --> H[Atuador/LED responde]
+```
+
+### 2. Diagrama do circuito integrado
+
+```mermaid
+graph LR
+    PC[Computador - Python/MediaPipe] -- "Serial USB" --> ARD[Arduino Uno]
+    ARD -- "Pino 8" --> BUZ[Buzzer]
+    ARD -- "Pino A0" --> SEN[Sensor biométrico]
+    ARD -- "Pino 9 (opcional)" --> LED[LED indicador]
+    ARD --- FONTE[Alimentação 5V via USB]
+```
+
+### 3. Matemática envolvida (consolidação)
+- **Lógica condicional composta:** combinação de condições (ex. `SE ângulo > X E pulso > Y ENTÃO...`) usando operadores lógicos.
+- **Cálculo de ângulos e distâncias (Módulo 3)** aplicado em tempo real para decidir quando acionar o Arduino.
+- **Conversão e sincronização de taxas:** a taxa de captura de vídeo (frames por segundo) precisa ser compatibilizada com a taxa de comunicação serial (baud rate) para evitar atrasos.
+- **PWM e duty cycle (Módulo 2)** aplicados ao acionamento de atuadores conforme os dados vindos da visão computacional.
+- **Estatística básica (opcional):** média móvel dos últimos valores lidos (sensor ou landmarks) para suavizar ruído nas leituras.
+
+### 4. Linguagens de programação
+- **Python** — processamento de visão computacional e lógica de decisão, comunicação serial com `pySerial`.
+- **C/C++ (Arduino)** — recebimento de comandos via serial e acionamento de buzzer/atuadores.
+- **Integração:** protocolo simples de comunicação (ex. envio de caracteres ou números via `Serial.write()` / `Serial.read()`) definido em conjunto pelos dois lados do sistema.
+
+### 5. Material utilizado
+- Todo o material dos Módulos 2 e 3 (Arduino, buzzer, sensor biométrico, protoboard, jumpers, computador com webcam)
+- Cabo USB para conexão Arduino–computador
+- LED e resistor (opcional, para indicação visual adicional)
+- Estrutura/case para organizar o protótipo final (caixa, suporte impresso em 3D, papelão, etc.)
+- Slides ou cartazes para a apresentação final
+- Roteiro de apresentação (o que mostrar, ordem da demonstração, tempo de fala)
+
+---
+
+## Resumo comparativo dos módulos
+
+| Módulo | Foco | Linguagem(ns) | Hardware | Matemática-chave |
+|---|---|---|---|---|
+| 1 | Lógica e fundamentos | Blocos / Python (intro) | Nenhum (opcional: kit básico) | Lógica booleana, binário, plano cartesiano |
+| 2 | Eletrônica e Arduino | C/C++ (Arduino) | Arduino, buzzer, sensor biométrico | Lei de Ohm, ADC, PWM, frequência |
+| 3 | Visão computacional | Python (OpenCV, MediaPipe) | Webcam | Vetores, distância euclidiana, trigonometria |
+| 4 | Integração final | Python + C/C++ | Tudo integrado | Lógica composta, sincronização, PWM aplicado |
 
 
 ## 📄 Licença
