@@ -384,6 +384,7 @@ projeto-alarme/
 *Seção dos diários de bordo.*
 
 
+
 ## 📄 Licença
 
 **📜 Licença GPL-3.0:** Este projeto está sob licença GNU General Public License v3.0. Você pode usar, modificar e distribuir, desde que mantenha a mesma licença e os créditos ao autor original.
