@@ -1,4 +1,3 @@
-
 # SensoPulse — Pulseira Assistiva para Deficientes Visuais
 
 Dispositivo vestível baseado em **Arduino Nano** que detecta obstáculos usando um sensor ultrassônico e alerta o usuário por **vibração háptica**, **som** e **luz (LED)**, com a intensidade da vibração **proporcional à distância** do obstáculo.
@@ -27,7 +26,6 @@ Dispositivo vestível baseado em **Arduino Nano** que detecta obstáculos usando
 | Pausa do `loop()` | `delay(500)` | `delay(50)` (~20 leituras/s) |
 | Cálculo da distância | — | `duração / 58` (divisão inteira, sem ponto flutuante) |
 
-A apostila técnica, com a explicação linha por linha do firmware, está em [`[docs/apostila_firmware.tex](https://claude.ai/chat/docs/apostila_firmware.tex)`](docs/apostila_firmware.tex).
 
 ---
 
@@ -291,7 +289,7 @@ $$I_{B_{\text{proj}}} = 5 \times 0{,}8 \text{ mA} = 4 \text{ mA}$$
 
 **Passo 3 — Resistor de base (Lei de Ohm):**
 
-$$R_B = \frac{5{,}0 - 0{,}7}{0{,}004} = 1.075\;\Omega \;\Rightarrow\; \textbf{1 kΩ (valor comercial, série E24)}$$
+$$R_B = \frac{5{,}0 - 0{,}7}{0{,}004} = 1.075\;\Omega \;\Rightarrow\; 1\,\text{k}\Omega \text{ (valor comercial, série E24)}$$
 
 **Verificação:**
 
@@ -750,7 +748,9 @@ Para ativar o modo sleep, instale a biblioteca [[Low-Power](https://github.com/r
 
 Custo de material por unidade: **R$ 101,50**. Com margem de ~20% para mão de obra e testes, o custo total estimado é de **R$ 121,80**. Para um preço de venda, aplica-se uma margem de 40% a 60%:
 
-$$\text{Preço sugerido} = \text{Custo total} \times (1 + \text{margem}) = 121{,}80 \times 1{,}5 \approx \text{R\$ } 183{,}00$$
+$$\text{Preço sugerido} = \text{Custo total} \times (1 + \text{margem}) = 121{,}80 \times 1{,}5 \approx 182{,}70$$
+
+Ou seja, cerca de **R\$ 183** por unidade.
 
 O valor pode cair em produção em lote ou subir se forem adicionados recursos como recarga USB-C ou invólucro 3D mais elaborado. Os preços são aproximados e variam conforme fornecedor e câmbio.
 
